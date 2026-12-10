@@ -1,0 +1,72 @@
+{
+  "categories": [
+    "nauka",
+    "technologia",
+    "swiat",
+    "gospodarka",
+    "kraj",
+    "ekologia",
+    "historia",
+    "sztuka",
+    "muzyka",
+    "sport",
+    "psychologia"
+  ],
+  "sources": [
+    { "name": "Nauka w Polsce", "url": "https://naukawpolsce.pl/rss.xml", "lang": "pl", "category": "nauka" },
+    { "name": "Kopalnia Wiedzy", "url": "https://kopalniawiedzy.pl/rss", "lang": "pl", "category": "nauka" },
+    { "name": "Crazy Nauka", "url": "https://www.crazynauka.pl/feed/", "lang": "pl", "category": "nauka" },
+    { "name": "Quanta Magazine", "url": "https://www.quantamagazine.org/feed/", "lang": "en", "category": "nauka" },
+    { "name": "ScienceDaily", "url": "https://www.sciencedaily.com/rss/top/science.xml", "lang": "en", "category": "nauka" },
+    { "name": "BBC Science", "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml", "lang": "en", "category": "nauka" },
+
+    { "name": "Spider's Web", "url": "https://spidersweb.pl/feed", "lang": "pl", "category": "technologia" },
+    { "name": "Niebezpiecznik", "url": "https://niebezpiecznik.pl/feed/", "lang": "pl", "category": "technologia" },
+    { "name": "Chip.pl", "url": "https://www.chip.pl/feed", "lang": "pl", "category": "technologia" },
+    { "name": "Ars Technica", "url": "https://feeds.arstechnica.com/arstechnica/index", "lang": "en", "category": "technologia" },
+    { "name": "The Verge", "url": "https://www.theverge.com/rss/index.xml", "lang": "en", "category": "technologia" },
+    { "name": "BBC Technology", "url": "https://feeds.bbci.co.uk/news/technology/rss.xml", "lang": "en", "category": "technologia" },
+
+    { "name": "OKO.press", "url": "https://oko.press/feed", "lang": "pl", "category": "swiat" },
+    { "name": "OSW", "url": "https://www.osw.waw.pl/pl/rss.xml", "lang": "pl", "category": "swiat" },
+    { "name": "The Guardian World", "url": "https://www.theguardian.com/world/rss", "lang": "en", "category": "swiat" },
+    { "name": "BBC World", "url": "https://feeds.bbci.co.uk/news/world/rss.xml", "lang": "en", "category": "swiat" },
+    { "name": "NPR World", "url": "https://feeds.npr.org/1004/rss.xml", "lang": "en", "category": "swiat" },
+    { "name": "DW Top Stories", "url": "https://rss.dw.com/rdf/rss-en-top", "lang": "en", "category": "swiat" },
+
+    { "name": "300Gospodarka", "url": "https://300gospodarka.pl/feed", "lang": "pl", "category": "gospodarka" },
+    { "name": "Obserwator Finansowy", "url": "https://www.obserwatorfinansowy.pl/feed/", "lang": "pl", "category": "gospodarka" },
+    { "name": "MamStartup", "url": "https://mamstartup.pl/feed/", "lang": "pl", "category": "gospodarka" },
+    { "name": "The Guardian Business", "url": "https://www.theguardian.com/uk/business/rss", "lang": "en", "category": "gospodarka" },
+    { "name": "BBC Business", "url": "https://feeds.bbci.co.uk/news/business/rss.xml", "lang": "en", "category": "gospodarka" },
+    { "name": "TechCrunch", "url": "https://techcrunch.com/feed/", "lang": "en", "category": "gospodarka" },
+
+    { "name": "Demagog", "url": "https://demagog.org.pl/feed/", "lang": "pl", "category": "kraj" },
+    { "name": "Notes from Poland", "url": "https://notesfrompoland.com/feed/", "lang": "en", "category": "kraj" },
+    { "name": "The Guardian Europe", "url": "https://www.theguardian.com/world/europe-news/rss", "lang": "en", "category": "kraj" },
+
+    { "name": "Nauka o Klimacie", "url": "https://naukaoklimacie.pl/feed/", "lang": "pl", "category": "ekologia" },
+    { "name": "SmogLab", "url": "https://smoglab.pl/feed/", "lang": "pl", "category": "ekologia" },
+    { "name": "The Guardian Environment", "url": "https://www.theguardian.com/uk/environment/rss", "lang": "en", "category": "ekologia" },
+    { "name": "Mongabay", "url": "https://news.mongabay.com/feed/", "lang": "en", "category": "ekologia" },
+
+    { "name": "Histmag.org", "url": "https://histmag.org/rss.xml", "lang": "pl", "category": "historia" },
+    { "name": "Dzieje.pl", "url": "https://dzieje.pl/rss.xml", "lang": "pl", "category": "historia" },
+    { "name": "WielkaHistoria.pl", "url": "https://wielkahistoria.pl/feed/", "lang": "pl", "category": "historia" },
+    { "name": "Smithsonian History", "url": "https://www.smithsonianmag.com/rss/history/", "lang": "en", "category": "historia" },
+
+    { "name": "Culture.pl", "url": "https://culture.pl/pl/rss.xml", "lang": "pl", "category": "sztuka" },
+    { "name": "Colossal", "url": "https://www.thisiscolossal.com/feed/", "lang": "en", "category": "sztuka" },
+    { "name": "The Guardian Art & Design", "url": "https://www.theguardian.com/artanddesign/rss", "lang": "en", "category": "sztuka" },
+
+    { "name": "The Guardian Music", "url": "https://www.theguardian.com/music/rss", "lang": "en", "category": "muzyka" },
+    { "name": "Pitchfork", "url": "https://pitchfork.com/feed/feed-news/rss", "lang": "en", "category": "muzyka" },
+    { "name": "NPR Music", "url": "https://feeds.npr.org/1039/rss.xml", "lang": "en", "category": "muzyka" },
+
+    { "name": "The Guardian Sport", "url": "https://www.theguardian.com/uk/sport/rss", "lang": "en", "category": "sport" },
+    { "name": "BBC Sport", "url": "https://feeds.bbci.co.uk/sport/rss.xml", "lang": "en", "category": "sport" },
+
+    { "name": "Aeon", "url": "https://aeon.co/feed.rss", "lang": "en", "category": "psychologia" },
+    { "name": "Psyche", "url": "https://psyche.co/feed", "lang": "en", "category": "psychologia" }
+  ]
+}
