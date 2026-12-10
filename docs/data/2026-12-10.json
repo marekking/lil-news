@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-10",
+  "editorial_note": "Dzień dobry! Dziś lecimy od sterowania neuronami światłem i serwerowni na orbicie po bunt Pokolenia Z z winylami w ręku.",
+  "articles": [
+    {
+      "id": "2026-12-10-optogenetyka-mozg",
+      "category": "nauka",
+      "title": "Światłem w neurony — dlaczego optogenetyka zmieniła to, jak rozumiemy mózg i emocje",
+      "hook": "Wyobraź sobie, że możesz włączać i wyłączać konkretne komórki w mózgu dokładnie tak, jak zapala się światło w pokoju.",
+      "paragraphs": [
+        "Przez dekady badanie ludzkiego mózgu przypominało próbę zrozumienia, jak działa komputer, kiedy wolno Ci go tylko słuchać z zewnątrz albo delikatnie szturchać. Przełomem okazała się optogenetyka — technika, za której stworzenie Komitet Noblowski wyróżnił naukowców z dziedziny fizjologii i medycyny. Zaczęło się zaskakująco prosto: od badań nad jednokomórkowymi glonami, które posiadają białka wrażliwe na światło.",
+        "Naukowcy odkryli, że geny odpowiadające za te światłoczułe przełączniki można bezpiecznie przenieść do konkretnych neuronów w mózgu. Dzięki temu wystarczy skierować na nie precyzyjny impuls światła, aby w ułamku sekundy aktywować lub wyciszyć wybraną grupę komórek. W przeciwieństwie do leków, które działają na cały organizm i potrzebują czasu, światło działa punktowo i natychmiastowo.",
+        "Dla neuronauki — w tym polskich zespołów badawczych zajmujących się emocjami i zachowaniem — to był skok w inną epokę. Metoda pozwala sprawdzać, które dokładnie obwody w mózgu odpowiadają za strach, pamięć, empatię czy uzależnienia, a w przyszłości może otworzyć drogę do precyzyjniejszych terapii chorób neurologicznych."
+      ],
+      "source": "Nauka w Polsce",
+      "url": "https://naukawpolsce.pl/",
+      "lang": "pl",
+      "read_time_min": 4,
+      "glossary": {
+        "term": "Optogenetyka",
+        "definition": "Połączenie optyki (światła) i genetyki, pozwalające sterować wybranymi komórkami nerwowymi za pomocą błysków światła."
+      }
+    },
+    {
+      "id": "2026-12-10-starmind-kosmos-ai",
+      "category": "technologia",
+      "title": "Serwerownie w kosmosie? SpaceX dostało zielone światło na pierwsze kroki projektu Starmind",
+      "hook": "Skoro centra danych dla AI pożerają na Ziemi gigantyczne ilości prądu i wody, ktoś wpadł na pomysł, żeby wynieść je na orbitę.",
+      "paragraphs": [
+        "Amerykańska Federalna Komisja Łączności (FCC) wydała warunkową zgodę dla SpaceX na ambitny projekt o nazwie Starmind. Pomysł brzmi jak scenariusz science fiction: docelowo nawet milion małych, zasilanych panelami słonecznymi satelitów na niskiej orbicie okołoziemskiej miałoby działać nie tylko jako przekaźniki internetu, ale jako pływające w kosmosie moduły obliczeniowe dla sztucznej inteligencji.",
+        "Skąd w ogóle taka koncepcja? Dzisiejsze naziemne centra danych potrzebują ogromnych ilości energii elektrycznej i skomplikowanych systemów chłodzenia. W kosmosie słońce świeci niemal bez przerwy, bez chmur i bez nocy na odpowiednio dobranych orbitach, co teoretycznie daje niemal darmowe, czyste źródło zasilania.",
+        "Eksperci studzą jednak entuzjazm i wskazują na ogromne wyzwania inżynieryjne. W próżni wcale nie jest łatwo odprowadzać ciepło z rozgrzanych procesorów, promieniowanie kosmiczne niszczy elektronikę, a milion nowych obiektów na orbicie rodzi poważne pytania o kosmiczne śmieci i zakłócanie obserwacji nieba."
+      ],
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/",
+      "lang": "en",
+      "read_time_min": 5,
+      "glossary": null
+    },
+    {
+      "id": "2026-12-10-centra-danych-ekologia",
+      "category": "ekologia",
+      "title": "Cichy konflikt o ziemię: centra danych kontra przyroda i budowa mieszkań",
+      "hook": "Każde zapytanie do AI i każdy obejrzany film w sieci mają gdzieś na świecie swój bardzo fizyczny adres — i zaczyna brakować na nie miejsca.",
+      "paragraphs": [
+        "W Europie i Wielkiej Brytanii narasta nowy spór polityczno-ekologiczny, o którym rzadko mówi się na pierwszych stronach gazet. Rozwój usług chmurowych i sztucznej inteligencji sprawił, że firmy technologiczne w zawrotnym tempie szukają działek pod ogromne hale serwerowe. Problem w tym, że najlepsze tereny — blisko miast i sieci energetycznych — to często te same miejsca, o które konkurują ochrona przyrody oraz budownictwo mieszkaniowe.",
+        "Samorządy i rządy stoją przed trudnym wyborem. Z jednej strony inwestycje technologiczne przyciągają kapitał i dają krajowi cyfrową niezależność. Z drugiej — gigantyczne obiekty potrafią przeciążać lokalne sieci energetyczne, zużywać miliony litrów wody do chłodzenia i zabierać zielone tereny, co budzi sprzeciw mieszkańców.",
+        "Ten konflikt dobrze pokazuje, jak bardzo świat cyfrowy i fizyczny są ze sobą powiązane. Zielona transformacja nie polega dziś wyłącznie na rezygnacji z węgla — to też szukanie odpowiedzi na pytanie, jak godzić rosnący głód technologii z ograniczoną przestrzenią i zasobami planety."
+      ],
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/uk/environment",
+      "lang": "en",
+      "read_time_min": 4,
+      "glossary": null
+    },
+    {
+      "id": "2026-12-10-polska-gospodarka-zwrot",
+      "category": "gospodarka",
+      "title": "Polska rośnie szybciej niż średnia UE, ale stara recepta na sukces właśnie się kończy",
+      "hook": "Gdy niemiecki przemysł łapie zadyszkę, polska gospodarka radzi sobie zaskakująco dobrze — choć przed nami ważny moment zwrotny.",
+      "paragraphs": [
+        "W europejskich statystykach Polska od lat wypada jak prymus: prognozy wzrostu PKB na poziomie ok. 3–3,3% wyraźnie wyprzedzają ospałą średnią strefy euro. Dystans ekonomiczny, który dzielił nas od Europy Zachodniej dwadzieścia lat temu, skurczył się w sposób, który ekonomiści często podają za wzór udanej transformacji.",
+        "Motorem tego wzrostu są dziś głównie nasze codzienne zakupy oraz inwestycje. Jednocześnie ekonomiści biją na alarm: cały europejski przemysł traci konkurencyjność wobec USA i Chin przez wysokie ceny energii oraz skomplikowane regulacje.",
+        "Dla Polski oznacza to koniec pewnej epoki. Przez dekady naszą główną przewagą były relatywnie niskie koszty pracy — zagranicznym firmom po prostu opłacało się tu otwierać fabryki i biura. Dziś, gdy zarobki rosną, ten model się wyczerpuje. Żeby dalej gonić najbogatszych, Polska musi przestawić się na gospodarkę opartą na własnych technologiach, innowacjach i markach."
+      ],
+      "source": "300Gospodarka",
+      "url": "https://300gospodarka.pl/",
+      "lang": "pl",
+      "read_time_min": 4,
+      "glossary": {
+        "term": "Konwergencja gospodarcza",
+        "definition": "Proces doganiania bogatszych krajów przez gospodarki rozwijające się szybciej niż średnia."
+      }
+    },
+    {
+      "id": "2026-12-10-kopalnia-wujek-kosmos",
+      "category": "kraj",
+      "title": "Z podziemi na Księżyc: dawna kopalnia „Wujek” w Katowicach jako poligon kosmiczny",
+      "hook": "Zanim robot pojedzie na Księżyc albo Marsa, musi przejść testy w miejscu, gdzie nie ma słońca, sygnału GPS ani łatwej drogi powrotu.",
+      "paragraphs": [
+        "Śląska kopalnia „Wujek”, kojarzona dotąd głównie z historią i górnictwem, może zyskać zupełnie nowe, futurystyczne życie. Pojawiła się koncepcja zaadaptowania części jej podziemnej infrastruktury na unikalne w skali Europy centrum symulacji warunków życia i pracy poza Ziemią.",
+        "Dlaczego akurat kopalnia? Głęboko pod ziemią panują warunki zaskakująco zbliżone do tych, z jakimi astronauci i łaziki zmierzą się w księżycowych jaskiniach (tzw. tunelach lawowych). Nie dociera tam światło słoneczne, nie działa GPS, a komunikacja z powierzchnią jest utrudniona. To idealne laboratorium do testowania autonomicznych robotów, zamkniętych systemów obiegu wody i uprawy roślin bez słońca.",
+        "To świetny przykład tego, jak regiony postprzemysłowe mogą wymyślać się na nowo — łącząc swoją unikalną infrastrukturę z jedną z najszybciej rosnących branż świata, w której polskie uczelnie i firmy odgrywają coraz większą rolę."
+      ],
+      "source": "Nauka w Polsce",
+      "url": "https://naukawpolsce.pl/",
+      "lang": "pl",
+      "read_time_min": 3,
+      "glossary": null
+    },
+    {
+      "id": "2026-12-10-ai-muzyka-winyle-genz",
+      "category": "muzyka",
+      "title": "Wirtualne zespoły AI w streamingu i bunt Pokolenia Z: dlaczego winyle znów wygrywają",
+      "hook": "Gdy na Spotify pojawiają się „artyści”, którzy w ogóle nie istnieją, młodzi słuchacze coraz chętniej sięgają po płyty i słuchawki na kablu.",
+      "paragraphs": [
+        "Śledztwo The Guardian zwróciło uwagę na zjawisko, które jeszcze niedawno wydawało się żartem: na dużych platformach streamingowych pojawiły się całkowicie wygenerowane przez AI zespoły (jak The Velvet Sundown), które potrafią nabijać miliony odtworzeń bez żadnego oznaczenia, że za muzyką nie stoi człowiek. Serwisy wciąż nie mają jednego, spójnego systemu oznaczania takich utworów, co wywołało w branży sporą burzę.",
+        "Równolegle widać fascynujący kontrtrend — i napędza go właśnie Pokolenie Z. Coraz więcej młodych ludzi kupuje płyty winylowe, CD, a nawet kasety. Dziennikarze zwracają uwagę, że nie chodzi wyłącznie o modę retro, ale o zmęczenie algorytmiczną papką i nieskończonymi playlistami, w których utwory zlewają się w jedno tło.",
+        "Fizyczna płyta daje coś, czego streaming nie potrafi: prawdziwe posiadanie, okładkę, książeczkę z tekstami i świadome słuchanie całego albumu od pierwszego do ostatniego utworu. W świecie zalanym automatycznie generowanymi treściami analogowa muzyka staje się formą cichego buntu."
+      ],
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/music",
+      "lang": "en",
+      "read_time_min": 5,
+      "glossary": null
+    },
+    {
+      "id": "2026-12-10-sport-psychologia-ai",
+      "category": "sport",
+      "title": "Nie tylko szybkość i celność. Jak AI w sporcie uczy się czytać mowę ciała i psychikę",
+      "hook": "W zawodowym sporcie dawno policzono już każdy przebiegnięty kilometr — teraz analitycy próbują zmierzyć to, co dzieje się w głowie zawodnika.",
+      "paragraphs": [
+        "Dzisiejszy futbol czy tenis to królestwo danych, ale przez lata skupiano się głównie na ciele: tętnie, przyspieszeniu, regeneracji czy statystykach podań. Jak opisuje The Guardian, najbogatsze kluby wchodzą właśnie na kolejny poziom — wykorzystują zaawansowaną analizę wideo i modele AI do badania profilu psychologicznego zawodników podczas gry.",
+        "Systemy analizują setki drobnych, niewerbalnych sygnałów: jak piłkarz reaguje w ułamku sekundy po popełnieniu błędu, jak komunikuje się z drużyną w kryzysowym momencie, czy pod presją unika odpowiedzialności, czy przeciwnie — przejmuje inicjatywę. Te dane coraz częściej wpływają na decyzje o wielomilionowych transferach.",
+        "Jednocześnie zmienia się rola samej psychologii sportu. Zamiast dawnego podejścia opartego wyłącznie na twardej motywacji, coraz większy nacisk kładzie się na zdrowie psychiczne i radzenie sobie z ogromną presją — zwłaszcza u nastoletnich talentów, które trafiają do dorosłego sportu wcześniej niż kiedykolwiek w historii."
+      ],
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/uk/sport",
+      "lang": "en",
+      "read_time_min": 4,
+      "glossary": null
+    }
+  ]
+}
