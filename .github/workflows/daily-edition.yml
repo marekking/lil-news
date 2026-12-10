@@ -1,0 +1,38 @@
+name: Generuj codzienne wydanie Lil' news
+
+on:
+  schedule:
+    # Codziennie o 04:45 UTC (05:45 zimą / 06:45 latem czasu polskiego)
+    - cron: "45 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Pobierz repozytorium
+        uses: actions/checkout@v4
+
+      - name: Ustaw Pythona
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Zainstaluj zależności
+        run: pip install -r engine/requirements.txt
+
+      - name: Wygeneruj dzisiejsze 7 artykułów
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python engine/generate_edition.py
+
+      - name: Zapisz nowe wydanie na GitHub Pages
+        run: |
+          git config user.name "Lil' news Bot"
+          git config user.email "bot@lil-news.local"
+          git add docs/data/
+          git diff --staged --quiet || git commit -m "Wydanie $(date +%Y-%m-%d)"
+          git push
