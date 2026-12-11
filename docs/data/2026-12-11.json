@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-11",
+  "editorial_note": "Cześć! Dzisiaj sprawdzamy, jak sztuczna inteligencja wkracza w matematykę, dlaczego Polska wprowadza spore zmiany w prawie i co słychać w świecie nauki.",
+  "articles": [
+    {
+      "id": "ai-podbija-matematyke",
+      "category": "nauka",
+      "title": "Sztuczna inteligencja przełamuje kolejne bariery w matematyce",
+      "hook": "Algorytmy zaczynają rozwiązywać skomplikowane problemy matematyczne, które przez lata spędzały sen z powiek naukowcom.",
+      "paragraphs": [
+        "Sztuczna inteligencja przestała być już tylko narzędziem do generowania obrazów czy pisania tekstów. Ostatnie tygodnie przyniosły prawdziwą lawinę przełomów w matematyce teoretycznej, gdzie modele AI pomogły rozwiązać otwarte problemy m.in. w topologii, geometrii algebraicznej i teorii liczb.",
+        "Dla wielu matematyków to moment przełomowy. Tradycyjne metody dowodzenia skomplikowanych twierdzeń wymagały lat pracy ludzkiego mózgu, tymczasem nowoczesne systemy potrafią przeszukiwać przestrzenie rozwiązań z niespotykaną dotąd prędkością.",
+        "Eksperci podkreślają jednak, że AI nie zastąpi całkowicie matematyków, ale stanie się potężnym partnerem badawczym, który bierze na siebie najbardziej mechaniczne i żmudne etykiety dowodzenia."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "Teoria liczb": "Dział matematyki czystej zajmujący się własnościami liczb, w szczególności całkowitych."
+      },
+      "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+      "source": "Quanta Magazine",
+      "lang": "en"
+    },
+    {
+      "id": "cyberatak-w-czechach",
+      "category": "technologia",
+      "title": "Poważny cyberatak sparaliżował cyfrowe usługi w Czechach",
+      "hook": "Nasi południowi sąsiedzi zmagają się z awarią systemów rządowych, co pokazuje, jak wrażliwe na ataki stało się nowoczesne państwo.",
+      "paragraphs": [
+        "Czesi doświadczyli potężnego cyberataku, który uderzył w kluczowe systemy administracyjne i aplikacje służące obywatelom do załatwiania spraw urzędowych. W wielu miejscach urzędnicy znaleźli się w sytuacji bez wyjścia, bo tradycyjne procedury zostały wyparte przez cyfrowe okienka.",
+        "Incydent natychmiast wywołał debatę na temat bezpieczeństwa infrastruktury krytycznej i cyfrowej suwerenności państw Europy Środkowej. Choć służby próbują opanować sytuację, skala utrudnień zaskoczyła nawet ekspertów od cyberbezpieczeństwa.",
+        "Wydarzenie to przypomina, jak bardzo nasze codzienne życie i funkcjonowanie państwa zależą od stabilności sieci internetowej oraz odporności systemów informatycznych na zorganizowane ataki."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "Infrastruktura krytyczna": "Systemy i obiekty kluczowe dla funkcjonowania państwa i społeczeństwa, np. energetyka, łączność czy administracja."
+      },
+      "url": "https://spidersweb.pl/2026/12/czechy-cyberatak-edoklady-mobywatel.html",
+      "source": "Spider's Web",
+      "lang": "pl"
+    },
+    {
+      "id": "naddniestrze-wybory-mikrodyktatura",
+      "category": "swiat",
+      "title": "Wybory w Naddniestrzu, czyli jak działa prorosyjska enklawa",
+      "hook": "Na peryferiach Europy istnieją miejsca, gdzie czas stanął w miejscu, a wynik każdego głosowania jest znany na długo przed wrzuceniem kart do urn.",
+      "paragraphs": [
+        "Naddniestrze, nieuznawane na arenie międzynarodowej terytorium oderwane od Mołdawii, przygotowuje się do kolejnych wyborów. Choć formalnie zachowane są pozory demokracji, na ulicach Tyraspola czy Bender trudno w ogóle zauważyć plakaty wyborcze.",
+        "Całe życie polityczne i gospodarcza kontrola nad regionem pozostają w rękach lokalnych struktur powiązanych z Rosją. Mieszkańcy żyją w cieniu nierozwiązanego konfliktu i izolacji od reszty europejskiego świata.",
+        "Reportaże z tego regionu pokazują niezwykły mechanizm przetrwania reżimów, które funkcjonują dzięki wsparciu z zewnątrz, ignorując standardy demokratyczne i prawa człowieka."
+      ],
+      "read_time_min": 4,
+      "glossary": {
+        "Enklawa": "Terytorium otoczone ze wszystkich stron przez ląd należący do innego państwa."
+      },
+      "url": "https://oko.press/niby-wybory-w-naddniestrzu-jak-dziala-prorosyjska-mikrodyktatura-na-peryferiach-europy",
+      "source": "OKO.press",
+      "lang": "pl"
+    },
+    {
+      "id": "paradoks-elektromobilnosci-polska",
+      "category": "gospodarka",
+      "title": "Polacy chcą jeździć elektrykami, ale odstraszają ich ceny",
+      "hook": "Nowe dane pokazują zaskakujący rozziew między tym, co deklarujemy w ankietach, a tym, co faktycznie kupujemy w salonach samochodowych.",
+      "paragraphs": [
+        "Z najnowszego Barometru Nowej Mobilności wynika, że blisko 29 proc. Polaków planujących zakup nowego auta poważnie bierze pod uwagę samochód w pełni elektryczny. To wynik niemal dziesięciokrotnie wyższy niż jeszcze dekadę temu.",
+        "Kiedy jednak przejdziemy do twardych danych rejestracyjnych, widzimy wyraźny spadek sprzedaży. Główną barierą wciąż pozostają wysokie ceny aut na prąd oraz brak stabilnego wsparcia ze strony państwowych dopłat.",
+        "Rynek motoryzacyjny znajduje się w punkcie zwrotnym: technologia zyskuje aprobatę konsumentów, ale ekonomiczna rzeczywistość i koszty zakupu wciąż hamują masową przesiadkę na zeroemisyjny transport."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "Elektromobilność": "Transport oparty na pojazdach wykorzystujących napęd elektryczny zasilany z akumulatorów lub ogniw."
+      },
+      "url": "https://300gospodarka.pl/news/technologia-przekonuje-cenniki-odstraszaja-paradoks-polskiej-elektromobilnosci",
+      "source": "300Gospodarka",
+      "lang": "pl"
+    },
+    {
+      "id": "polska-zakazuje-nocnej-sprzedazy-alkoholu",
+      "category": "kraj",
+      "title": "Koniec nocnego kupowania alkoholu i całkowity zakaz reklam",
+      "hook": "Polski parlament przyjął szerokie regulacje mające zmienić nawyki społeczne i ograniczyć dostępność napojów wysokoprocentowych.",
+      "paragraphs": [
+        "Nowe przepisy, które zyskują coraz szersze poparcie polityczne i społeczne, wprowadzają zakaz nocnej sprzedaży alkoholu w sklepach oraz całkowicie eliminują jego reklamę w przestrzeni publicznej.",
+        "Decyzja ta wpisuje się w globalny trend ograniczkowy, który ma na celu walkę z uzależnieniami i poprawę zdrowia publicznego. Zwolennicy zmian argumentują, że łatwa dostępność alkoholu w godzinach nocnych sprzyja eskalacji problemów społecznych.",
+        "Choć część przedsiębiorców obawia się spadku obrotów, ustawodawcy stawiają na długofalowe korzyści zdrowotne i prewencję, która w innych krajach przyniosła wymierne rezultaty."
+      ],
+      "read_time_min": 3,
+      "glossary": null,
+      "url": "https://notesfrompoland.com/2026/12/11/poland-bans-nighttime-alcohol-sales-in-shops-and-all-forms-of-alcohol-advertising/",
+      "source": "Notes from Poland",
+      "lang": "en"
+    },
+    {
+      "id": "amerykanskie-zimy-na-cienkim-lodzie",
+      "category": "ekologia",
+      "title": "Tradycyjne zimy w Ameryce topnieją szybciej niż reszta pór roku",
+      "hook": "Zmiany klimatyczne uderzają w to, co kojarzyło nam się z klasycznym zimowym krajobrazem – od ferii po legendarne dni wolne od szkoły.",
+      "paragraphs": [
+        "Analizy meteorologiczne wykazują, że zima ociepla się znacznie szybciej niż jakakolwiek inna pora roku w Ameryce Północnej. Kryzys ten zagraża nie tylko unikalnym ekosystemom, ale także kulturowym tradycjom budowanym przez pokolenia.",
+        "Zjawiska takie jak naturalne lodowiska, tradycyjne kuligi czy słynne „snow days”, czyli dni wolne od szkoły z powodu obfitych opadów śniegu, powoli stają się wspomnieniem w wielu stanach USA.",
+        "Naukowcy ostrzegają, że utrata pokrywy śnieżnej ma też ogromne konsekwencje dla zasobów słodkiej wody i rolnictwa, które przez całą wiosnę i lato korzystają z topniejących rezerw zimowych."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "Pokrywa śnieżna": "Warstwa śniegu zalegająca na ziemi, stanowiąca kluczowy element bilansu wodnego w przyrodzie."
+      },
+      "url": "https://www.dw.com/en/us-winter-traditions-are-on-thin-ice/a-80181495?maca=en-rss-en-top-1022-rdf",
+      "source": "DW Top Stories",
+      "lang": "en"
+    },
+    {
+      "id": "kosci-wilhelma-zdobywcy",
+      "category": "historia",
+      "title": "Tysiąclecie Wilhelma Zdobywcy: naukowcy zbadają jego szczątki",
+      "hook": "Francuzi planują wyjątkową ekshumację, która może rzucić nowe światło na wygląd i biologię średniowiecznego króla.",
+      "paragraphs": [
+        "Z okazji zbliżających się tysięcznych urodzin Wilhelma Zdobywcy, pierwszego normańskiego króla Anglii, naukowcy postanowili wydobyć zachowaną kość udową monarchy. Badania poprowadzi znany francuski patolog sądowy Philippe Charlier.",
+        "Choć z dawnego władcy przetrwały zaledwie szczątkowe fragmenty szkieletu, nowoczesne techniki kryminalistyczne pozwolą zrekonstruować m.in. jego cechy fizyczne, w tym prawdopodobny kolor oczu, skóry i włosów.",
+        "To fascynujący przykład tego, jak zaawansowana nauka pozwala połączyć historię z nowoczesną medycyną, pozwalając nam zajrzeć w twarze postaci, które ukształtowały średniowieczną Europę."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "Ekshumacja": "Wydobycie zwłok lub szczątków ludzkich z grobu w celach badawczych lub prawnych."
+      },
+      "url": "https://www.theguardian.com/uk-news/2026/dec/11/william-conqueror-thigh-bone-unearthed-1000th-birthday",
+      "source": "The Guardian Europe",
+      "lang": "en"
+    }
+  ]
+}
