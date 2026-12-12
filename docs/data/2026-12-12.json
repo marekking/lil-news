@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-12",
+  "editorial_note": "Cześć! Dzisiaj przygotowałam dla Ciebie dawkę wiedzy o tym, jak technologia, nauka i otaczający nas świat wpływają na naszą przyszłość.",
+  "articles": [
+    {
+      "id": "maksimum-meteorow-geminidov",
+      "category": "nauka",
+      "title": "Kosmiczny pokaz na niebie: nadchodzi maksimum Geminidów",
+      "hook": "Już w najbliższy poniedziałek miłośnicy astronomii będą mogli podziwiać jeden z najwspanialszych rojów meteorów w całym roku.",
+      "paragraphs": [
+        "Rój Geminidów to jedno z najbardziej niezawodnych zjawisk na nocnym niebie, które co roku w grudniu przyciąga uwagę obserwatorów gwiazd. W przeciwieństwie do wielu innych rojów, które pochodzą z komet, Geminidy są związane z nietypowym obiektem – planetoidą Phaethon.",
+        "Podczas maksimum można zobaczyć nawet kilkadziesiąt 'spadających gwiazd' na godzinę. Co ciekawe, meteory te charakteryzują się dość dużą jasnością i często pozostawiają po sobie wyraźne smugi na niebie, co ułatwia ich dostrzeżenie nawet z miejsc zanieczyszczonych sztucznym światłem.",
+        "Aby w pełni nacieszyć się tym widowiskiem, nie potrzebujesz specjalistycznego sprzętu – wystarczy ciepłe ubranie, odrobina cierpliwości i odsłonięty widok na południową część nieba. Kluczem do sukcesu jest też ucieczka od miejskich latarni."
+      ],
+      "read_time_min": 2,
+      "glossary": {
+        "rój meteorów": "Zjawisko polegające na pojawieniu się na niebie wielu meteorów w tym samym czasie, wynikające z przelotu Ziemi przez chmurę pyłu zostawionego przez kometę lub planetoidę."
+      },
+      "url": "https://scienceinpoland.pl/aktualnosci/news%2C116385%2Cw-poniedzialek-maksimum-meteorow-z-roju-geminidow.html",
+      "source": "Nauka w Polsce",
+      "lang": "pl"
+    },
+    {
+      "id": "discord-przestanie-pozerac-ram",
+      "category": "technologia",
+      "title": "Koniec koszmaru graczy: Discord wreszcie przestanie pożerać RAM",
+      "hook": "Popularny komunikator zrzuca technologiczny bagaż, co oznacza ogromną ulgę dla komputerów o skromniejszych podzespołach.",
+      "paragraphs": [
+        "Przez lata Discord był powszechnie krytykowany za to, jak wiele zasobów systemowych – zwłaszcza pamięci operacyjnej RAM – zużywa podczas działania w tle. Wynikało to z faktu, że aplikacja bazowała na frameworku Electron, który w praktyce jest uproszczoną przeglądarką Chromium zamkniętą w osobnej ramce.",
+        "Twórcy wreszcie zdecydowali się na odważny krok i przepisują aplikację na język programowania Rust w ramach projektu o nazwie kodowej Phoenix. Nowe podejście ma drastycznie zmniejszyć tzw. ślad pamięciowy oraz przyspieszyć czas uruchamiania programu.",
+        "Dla milionów użytkowników, którzy mają otwarte kilkanaście kart w przeglądarce i jednocześnie rozmawiają ze znajomymi na serwerach głosowych, oznacza to płynniejszą pracę komputera i mniejsze obciążenie sprzętu."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "RAM": "Szybka pamięć tymczasowa komputera, w której przechowywane są dane aktualnie uruchomionych programów."
+      },
+      "url": "https://spidersweb.pl/2026/12/discord-przestanie-pozerac-ram-rust-electron.html",
+      "source": "Spider's Web",
+      "lang": "pl"
+    },
+    {
+      "id": "wszystkie-grzechy-rfk-jr",
+      "category": "swiat",
+      "title": "Jak USA w zaledwie dwa lata przegrały walkę z odrą",
+      "hook": "Kraj, który potrzebował dekad na wyeliminowanie groźnej choroby, z powodu zmian społecznych i politycznych błyskawiczniefn cofnął się w rozwoju medycznym.",
+      "paragraphs": [
+        "Odra przez długi czas wydawała się problemem historycznym w krajach rozwiniętych dzięki powszechnym szczepieniom. Jednak w ostatnich latach podważanie autorytetu nauki i rosnący sceptyszek wobec medycyny zaczęły zbierać ponure żniwo za sprawą takich postaci jak Robert F. Kennedy Jr.",
+        "Wystarczyła zaledwie chwila, by osłabienie programu szczepień i szerzenie dezinformacji doprowadziły do spektakularnego powrotu wirusa. Choroba, która dawno nie dawała o sobie znać na szeroką skalę, znów zaczęła zagrażać zdrowiu i życiu dzieci.",
+        "Eksperti ostrzegają, że ten mechanizm to klasyczny przykład tego, jak łatwo zniszczyć dziesięciolecia osiągnięć medycyny publicznej za pomocą populistycznych haseł i braku zaufania do ekspertów."
+      ],
+      "read_time_min": 4,
+      "glossary": {
+        "odra": "Wysoce zakaźna choroba wirusowa, która może prowadzić do groźnych powikłań, skutecznie zwalczana dzięki szczepieniom ochronnym."
+      },
+      "url": "https://oko.press/wszystkie-grzechy-rfk-jr-jak-usa-przegraly-z-odra",
+      "source": "OKO.press",
+      "lang": "pl"
+    },
+    {
+      "id": "polskie-firmy-i-milczenie-pracownikow",
+      "category": "gospodarka",
+      "title": "Dlaczego w pracy wolimy milczeć, nawet gdy mamy świetne pomysły?",
+      "hook": "Choć Polscy uchodzą za naród ufny w relacjach prywatnych, w biurach co trzecia osoba boi się otwarcie wyrazić swoje zdanie.",
+      "paragraphs": [
+        "Najnowsze badania Polskiego Instytutu Ekonomicznego pokazują ciekawą sprzeczność w naszej kulturze zawodowej. Z jednej strony ufamy sobie nawzajem bardziej niż przeciętny mieszkaniec Europy, z drugiej – w miejscu pracy wolimy zachować bezpieczne milczenie.",
+        "Zaufanie kończy się tam, gdzie pojawia się obawa przed krytyką, wyśmianiem pomysłu przez zespół albo sytuacją, w której zgłoszony błąd zostanie użyty przeciwko pracownikowi. Zamiast kultury innowacji i otwartej dyskusji tworzy się środowisko asekuracyjne.",
+        "Eksperti podkreślają, że firmy tracą na tym najwięcej, bo pracownicy znający procesy od podszewki wolą nie wychodzić przed szereg, jeśli organizacja nie gwarantuje im poczucia bezpieczeństwa psychologicznego."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "bezpieczeństwo psychologiczne": "Poczucie, że w grupie lub w pracy można bez obaw wyrażać własne opinie, zadawać pytania i popełniać błędy bez strachu przed karą lub ośmieszeniem."
+      },
+      "url": "https://300gospodarka.pl/news/polskie-firmy-rzadko-daja-przestrzen-do-rozmowy-pracownicy-odpowiadaja-milczeniem",
+      "source": "300Gospodarka",
+      "lang": "pl"
+    },
+    {
+      "id": "pomnik-polskich-ofiar-w-berlinie",
+      "category": "kraj",
+      "title": "Powstanie pomnik upamiętniający polskich ofiar II wojny światowej w Berlinie",
+      "hook": "Niemiecka stolica w końcu zyska stałe miejsce przypominające o ogromnych cierpieniach i stratach narodu polskiego.",
+      "paragraphs": [
+        "Wybór ostatecznego projektu pomnika to ważny krok w relacjach polsko-niemieckich oraz w samej polityce pamięci historycznej. Monument ma za zadanie zagwarantować, że niezliczone polskie ofiary II wojny światowej zyskają stałą obecność w świadomości współczesnych Niemców.",
+        "Inicjatywa ta od lat była dyskutowana przez historyków i polityków po obu stronach granicy, którzy zwracali uwagę, że mimo ogromnej skali znisztyczeń i cierpień, jakich doświadczyła Polska, brakowało w Berlinie centralnego punktu pamięci dedykowanego wyłącznie polskim ofiarom.",
+        "Nowy projekt ma nie tylko pełnić funkcję żałobną, ale również edukacyjną dla kolejnych pokoleń odwiedzających niemiecką stolicę."
+      ],
+      "read_time_min": 3,
+      "glossary": null,
+      "url": "https://notesfrompoland.com/2026/12/12/design-chosen-for-berlin-memorial-to-polish-wwii-victims/",
+      "source": "Notes from Poland",
+      "lang": "en"
+    },
+    {
+      "id": "listopad-bije-kolejny-rekord-temperatury",
+      "category": "ekologia",
+      "title": "Kolejny miesiąc, kolejny rekord: listopad zapisuje się w historii",
+      "hook": "Najnowsze dane naukowe nie pozostawiają złudzeń – globalne anomalie temperaturowe wciąż szybują w górę.",
+      "paragraphs": [
+        "Zgodnie z unijną analizą danych reanalizy ERA5, listopad oficjalnie zapisał się jako kolejny miesiąc, który pobił dotychczasowe rekordy globalnej temperatury. Wskaźniki klimatyczne pokazują, że długoterminowy trend ocieplania się planety nie zwalnia tempa.",
+        "Dla naukowców zajmujących się klimatem te wyniki to kolejny sygnał ostrzegawczy potwierdzający, że system klimatyczny Ziemi znajduje się pod ogromną presją emisji gazów cieplarnianych.",
+        "Mimo że pojedyncze rekordy mogą wydawać się abstrakcyjne, ich skumulowany efekt przekłada się na ekstremalne zjawiska pogodowe, które coraz częściej widzimy w różnych zakątkach globu."
+      ],
+      "read_time_min": 2,
+      "glossary": {
+        "anomalia temperaturowa": "Odchylenie średniej temperatury w danym okresie od wartości uznawanej za normę wieloletnią."
+      },
+      "url": "https://naukaoklimacie.pl/wykres-na-dzis/anomalie-miesiecznej-temperatury-globalnej-listopad-bije-kolejny-rekord",
+      "source": "Nauka o Klimacie",
+      "lang": "pl"
+    },
+    {
+      "id": "zagadka-szkieletow-w-tower-of-london",
+      "category": "historia",
+      "title": "Co kryją mury Tower of London? Naukowcy badają tajemnicze szczątki",
+      "hook": "Historycy biorą pod lupę ludzkie szczątki odkryte w słynnej londyńskiej twierdzy, które skrywają sekrety z sześciu wieków.",
+      "paragraphs": [
+        "Tower of London to miejsce kojarzone przede wszystkim z królewskimi intrygami, egzekucjami i mroczną historią. Nowe badania skupiają się na szczątkach ludzkich odnalezionych na terenie obiektu, których wiek rozciąga się na przestrzeni aż 600 lat – od czasów normańskich w XI wieku aż po wiek XVII.",
+        "Dzięki nowoczesnym metodom analizy DNA oraz datowania izotopowego badacze próbują dowiedzieć się, kim byli ci ludzie, skąd pochodzili i w jaki sposób zginęli w cieniu zamkowych murów.",
+        "Takie odkrycia pozwalają spojrzeć na codzienne życie średniowiecznej i wczesnonowożytnej Anglii z zupełnie nowej perspektywy, wykraczającej daleko poza oficjalne kroniki królów i królowych."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "datowanie izotopowe": "Metoda naukowana pozwalająca określić wiek znalezisk archeologicznych na podstawie tempa rozpadu izotopów promieniotwórczych."
+      },
+      "url": "https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "lang": "en"
+    }
+  ]
+}
