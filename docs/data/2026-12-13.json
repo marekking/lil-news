@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-13",
+  "editorial_note": "Cześć! Zobacz, jak fascynujący potrafi być świat – od zagadek dawnej Ziemi, przez technologiczne kulisy, aż po globalne zakulisowe układy.",
+  "articles": [
+    {
+      "id": "trzymetrowe-grzyby-i-zielona-antarktyda",
+      "category": "nauka",
+      "title": "Trzymetrowe grzyby i zielona Antarktyda. Jak kiedyś wyglądała Ziemia?",
+      "hook": "Wyobraź sobie planetę, na której zamiast skuty lodem Antarktydy rosną lasy, a po lądzie stąpają gigantyczne pingwiny.",
+      "paragraphs": [
+        "Historia naszej planety kryje w sobie niesamowite epizody, w które dzisiaj aż trudno uwierzyć. Ziemia w swojej przeszłości wielokrotnie zmieniała oblicze tak drastycznie, że przypominała zupełnie obcy świat z filmu science-fiction.",
+        "W dawnych epokach biegun południowy nie był pokryty grubą warstwą lodu, lecz bujną roślinnością. Rosły tam drzewa o zupełnie innych zapachach niż dzisiaj, a ekosystemy wspierały nietypowe formy życia, w tym gigantyczne gatunki ptaków czy monumentalne organizmy grzybowe osiągające wysokość kilku metrów.",
+        "Takie odkrycia pokazują, jak bardzo dynamicznym systemem jest klimat Ziemi. Badanie dawnych katastrof i okresów ocieplenia pozwala naukowcom lepiej zrozumieć, jakie mechanizmy rządzą naszą planetą i jak drastycznie środowisko może się przekształcić w geologicznym mgnieniu oka."
+      ],
+      "read_time_min": 3,
+      "glossary": null,
+      "url": "https://crazynauka.pl/trzymetrowe-grzyby-i-zielona-antarktyda-podroz-do-czasow-kiedy-ziemia-nie-przypominala-siebie/",
+      "source": "Crazy Nauka",
+      "lang": "pl"
+    },
+    {
+      "id": "fotonika-mieszczaca-sie-w-dloni",
+      "category": "technologia",
+      "title": "Fotonika w dłoni. Nowy laser generuje impulsy krótsze niż 50 femtosekund",
+      "hook": "Niemieccy naukowcy stworzyli ultrakompaktowy laser, który otwiera drzwi do badań nad zjawiskami trwającymi ułamek sekundy.",
+      "paragraphs": [
+        "Przez lata zaawansowane badania z zakresu spektroskopii ultraszybkiej czy technologii kwantowych wymagały ogromnych, skomplikowanych laboratoriów i mnóstwa energii. Tradycyjne lasery femtosekundowe były nieporęczne i ograniczone pod względem długości emitowanych fal.",
+        "Przełom przyniosło urządzenie skonstruowane przez naukowców ze Stuttgartu. Ich kompaktowy laser mieści się w dłoni, a generowane przez niego impulsy światła trwają krócej niż 50 femtosekund. To niewyobrażalnie krótki czas – femtosekunda ma się tak do sekundy, jak sekunda do trzydziestu milionów lat.",
+        "Dzięki tej miniaturyzacji nowoczesna optyka i zaawansowane obrazowanie biomedyczne staną się o wiele bardziej dostępne. Urządzenia, które kiedyś zajmowały całe stoły laboratoryjne, teraz zmieszczą się w mniejszych aparatach badawczych."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "term": "Femtosekunda",
+        "definition": "Jedna biliardowa część sekundy ($10^{-15}$ sekundy), używana do mierzania niezwykle szybkich procesów fizycznych."
+      },
+      "url": "https://www.chip.pl/2026/12/fotonika-mieszczaca-sie-w-dloni-kompaktowy-laser-ze-stuttgartu-generuje-impulsy-krotsze-niz-50-femtosekund",
+      "source": "Chip.pl",
+      "lang": "pl"
+    },
+    {
+      "id": "eizenkot-na-czele-rzadu-zmiana-wladzy-w-izraelu",
+      "category": "swiat",
+      "title": "Koniec ery Netanjahu. Gadi Eizenkot przejmuje stery w Izraelu",
+      "hook": "Po blisko dwóch dekadach rządów Benjamina Netanjahu na czele Izraela staje nowy premier, co oznacza wielki zwrot w polityce kraju.",
+      "paragraphs": [
+        "Po półtora miesiąca od wyborów w Izraelu uformował się nowy gabinet. Nowym premierem został Gadi Eizenkot, były szef sztabu generalnego, który zastąpił najdłużej urzędującego szefa rządu w historii kraju, Benjamina Netanjahu.",
+        "Choć nowa koalicja nie uzyskała bezwzględnej większości głosów w parlamencie, izraelski system polityczny pozwolił na objęcie władzy przez ten gabinet. Zmiana ta wywołała ogromne emocje społecznej – od protestów na ulicach Tel Awiwu po głosy ulgi ze strony części obywateli zmęczonych dotychczasowym kursem politycznym.",
+        "Eizenkot już na starcie zapowiedział m.in. niezależne śledztwa w sprawie kryzysowych wydarzeń z przeszłości. Dla Bliskiego Wschodu to moment potężnych przetasowań, które mogą wpłynąć na układ sił w całym regionie."
+      ],
+      "read_time_min": 4,
+      "glossary": null,
+      "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-11/eizenkot-na-czele-rzadu-zmiana-wladzy-w-izraelu",
+      "source": "OSW",
+      "lang": "pl"
+    },
+    {
+      "id": "polscy-seniorzy-i-programy-lojalnosciowe",
+      "category": "gospodarka",
+      "title": "Aplikacje w telefonie i zakupy. Polscy seniorzy na tle Europy to wyjątek",
+      "hook": "Niemal połowa Polaków należy do co najmniej czterech programów lojalnościowych, a starsze pokolenie zaskakuje cyfrowymi nawykami.",
+      "paragraphs": [
+        "Zakupy z aplikacją w smartfonie stały się codziennością, ale w Polsce to zjawisko przybrało wyjątkowe rozmiary. Z najnowszego raportu firmy Apadmi wynika, że polscy konsumenci należą do ścisłej czołówki pod względem korzystania z programów lojalnościowych i cyfrowych kart rabatowych.",
+        "Co ciekawe, na tle innych europejskich państw wyróżniają się nasi seniorzy. W Polsce starsze osoby chętnie i sprawnie korzystają z programów zniżkowych w aplikacjach niemal tak samo często, jak młodsze pokolenia, co w skali międzynarodowej jest rzadkością.",
+        "Dzięki temu sieci handlowe budują silną lojalność klientów. Polacy rzadziej zmieniają ulubione sklepy wyłącznie ze względu na chwilowe różnice w cenach, ponieważ korzyści z aplikacji mocno wiążą ich z konkretną marką."
+      ],
+      "read_time_min": 3,
+      "glossary": null,
+      "url": "https://300gospodarka.pl/news/polscy-seniorzy-rownie-chetnie-jak-mlodzi-korzystaja-z-programow-lojalnosciowych-na-tle-innych-krajow-to-wyjatek",
+      "source": "300Gospodarka",
+      "lang": "pl"
+    },
+    {
+      "id": "100-konkretow-po-trzech-latach",
+      "category": "kraj",
+      "title": "Trzy lata rządów i rozliczenie obietnic. Co zostało z „100 konkretów”?",
+      "hook": "Analitycy sprawdzili, w jakim stopniu Koalicja Obywatelska zrealizowała swoją słynną przedwyborczą listę obietnic.",
+      "paragraphs": [
+        "Kampanijne hasła i konkretne listy obietnic budzą ogromne emocje, gdy politycy stają się już rządzącymi. Po trzech latach od objęcia władzy przez obecną koalicję eksperty z organizacji Demagog postanowili sprawdzić stan realizacji słynnych stu punktów.",
+        "Z analizy wynika, że w pełni zrealizowano zaledwie kilkanaście z nich. Wiele obiecanych reform, które miały wydarzyć się w pierwsze sto dni, utknęło w biurokratycznym procesie legislacyjnym albo zostało mocno opóźnionych.",
+        "Raport ten pokazuje szerszy problem polityki: łatwo składać szybkie obietnice na wiecach, ale wdrażanie skomplikowanych mechanizmów państwowych w realiach koalicyjnych rządów okazuje się drogą przez mękę."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "term": "Fakt-checking",
+        "definition": "Niezależna weryfikacja faktów, danych i obietnic politycznych prowadzona przez organizacje pozarządowe."
+      },
+      "url": "https://demagog.org.pl/analizy_i_raporty/100-konkretow-po-trzech-latach-w-pelni-zrealizowano-kilkanascie/",
+      "source": "Demagog",
+      "lang": "pl"
+    },
+    {
+      "id": "el-nino-i-zagrozenia-epidemiczne",
+      "category": "ekologia",
+      "title": "Super El Niño bije rekordy. Czy naukowcy przewidzą falę chorób?",
+      "hook": "Potężne anomalia pogodowe na Pacyfiku zmieniają klimat na całej Ziemi i mogą wywołać niebezpieczne ogniska chorób zakaźnych.",
+      "paragraphs": [
+        "Zjawisko El Niño regularnie wstrząsa globalnym klimatem, ale tegoroczny „Super El Niño” bije dotychczasowe rekordy intensywności. Gwałtowne zmiany temperatury wód Oceanu Spokojnego pociągają za sobą łańcuch katastrofalnych skutków pogodowych w różnych zakątkach globu.",
+        "Problem wykracza jednak daleko poza susze i powodzie. Zmiany ekosystemów sprzyjają rozprzestrzenianiu się wektorów chorób, takich jak komary przenoszące groźne wirusy w regionach, które dotychczas były na nie odporne.",
+        "Epidemiolodგი i specjaliści od technologii łączą siły, by tworzyć systemy wczesnego ostrzegania. Wykorzystując modele satelitarne i dane o pogodzie, próbują przewidzieć, gdzie i kiedy uderzy zagrożenie, zanim przerodzi się w kryzys zdrowotny."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "term": "El Niño",
+        "definition": "Oceaniczno-atmosferyczne zjawisko polegające na okresowym ogrzewaniu się powierzchniowych wód równikowego Pacyfiku."
+      },
+      "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+      "source": "Ars Technica",
+      "lang": "en"
+    },
+    {
+      "id": "pot-piach-i-skarby-kazimierz-michalowski",
+      "category": "historia",
+      "title": "Polski Indiana Jones. Jak student z Tarnopola stworzył szkołę archeologii",
+      "hook": "Profesor Kazimierz Michałowski nie szukał taniej sensacji – zamiast tego uratował przed zniszczeniem bezcenne skarby starożytności.",
+      "paragraphs": [
+        "Choć w popkulturze archeologia kojarzy się z kinowymi awanturnikami biegającymi z batem, prawdziwi wybitni badacze działali z chirurgiczną precyzją. Takim człowiekiem był Kazimierz Michałowski, którego często nazywa się polskim Indianą Jonesem.",
+        "Urodzony w Tarnopolu naukowiec nie szukał jednak taniej sławy, lecz podszedł do przeszłości z ogromną metodologią. Stworzył od podstaw polską szkołę archeologii śródziemnomorskiej, organizując brawurowe wyprawy m.in. w Egipcie i Sudanie.",
+        "Jego misje ratowały zabytki przed zalaniem przez wody Nilu czy zniszczeniem przez konflikt. Dzięki jego pracy polska nauka zaznaczyła swoją obecność w świecie wielkich odkryć historycznych na zawsze."
+      ],
+      "read_time_min": 4,
+      "glossary": null,
+      "url": "https://oko.press/pot-piach-i-skarby-jak-student-z-tarnopola-zbudowal-polska-szkole-archeologii-srodziemnomorskiej",
+      "source": "OKO.press",
+      "lang": "pl"
+    }
+  ]
+}
