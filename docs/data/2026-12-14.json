@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-14",
+  "editorial_note": "Cześć! Dzisiaj sprawdzamy, dlaczego sztuczna inteligencja zjada tyle prądu, jak tajna planeta krąży na skraju układu słonecznego i co naprawdę dzieje się w świecie. Zaczynamy!",
+  "articles": [
+    {
+      "id": "ukryta-planeta-x2-za-neptunem",
+      "category": "nauka",
+      "title": "Tajemnicza planeta może ukrywać się na samym skraju Układu Słonecznego",
+      "hook": "Nowe symulacje komputerowe wskazują, że w odległych zakątkach naszego układu planetarnego może czaić się nieznany dotąd obiekt o masie nawet dwukrotnie większej od Ziemi.",
+      "paragraphs": [
+        "Astronomowie od lat głowią się nad dziwnymi, wydłużonymi orbitami niektórych lodowych obiektów krążących daleko poza Neptunem. Ich trajektorie sugerują, że coś masywnego swoim grawitacyjnym przyciąganiem musi nimi poruszać.",
+        "Najnowsze symulacje komputerowe przeprowadzono z uwzględnieniem tzw. hipotetycznej planety X2. Wynika z nich, że ten odległy świat może mieć masę od jednej do dwóch mas Ziemi i krąży po orbicie tak ekscentrycznej, że tradycyjne teleskopy miały ogromny problem z jej zauważeniem.",
+        "Choć koncepcja ta różni się od słynnej, od dawna poszukiwanej „Planety Dziewięć”, obie hipotezy pokazują, jak niewiele jeszcze wiemy o naszym własnym kosmicznym sąsiedztwie. Zamiast szukać obcych galaktyk, wciąż odkrywamy niespodzianki tuż pod naszym kosmicznym nosem."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "orbita ekscentryczna": "Bardzo wydłużona, eliptyczna ścieżka, po której ciało niebieskie krąży wokół Słońca, zamiast poruszać się po niemal idealnym okręgu."
+      },
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm",
+      "source": "ScienceDaily",
+      "lang": "en"
+    },
+    {
+      "id": "panstwo-rozdaje-ai-za-darmo",
+      "category": "technologia",
+      "title": "Państwowa sztuczna inteligencja za darmo? Korea Południowa pokazuje nowy trend",
+      "hook": "Podczas gdy giganci technologiczni karmią nas drogimi subskrypcjami, niektóre państwa decydują się udostępniać zaawansowane modele AI obywatelom bez opłat.",
+      "paragraphs": [
+        "Rynek sztucznej inteligencji zdominowały komercyjne korporacje żądające sporego abonamentu za dostęp do najbardziej zaawansowanych funkcji. Okazuje się jednak, że można inaczej – Korea Południowa postanowiła udostępnić własne rozwiązanie oparte na AI całkowicie za darmo.",
+        "Twórcy tego państwowego projektu chwalą się, że oferuje ono aż 90 procent możliwości najdroższych, komercyjnych modeli dostępnych obecnie na rynku. Ma to na celu wyrównanie szans mniejszych firm, studentów oraz badaczy, którzy nie mogą pozwolić sobie na comiesięczne wydatki.",
+        "Taki ruch zmusza do refleksji nad przyszłością technologii. Czy zaawansowane modele językowe staną się powszechnym dobrem publicznym, takim jak bieżąca woda i internet, czy pozostaną luksusem zarejestrowanym dla najbogatszych korporacji?"
+      ],
+      "read_time_min": 3,
+      "glossary": null,
+      "url": "https://spidersweb.pl/2026/12/narodowa-ai-korea-polska.html",
+      "source": "Spider's Web",
+      "lang": "pl"
+    },
+    {
+      "id": "katastrofa-w-fabryce-w-serbii",
+      "category": "swiat",
+      "title": "Potężna eksplozja w serbskich zakładach. Tysiące ludzi musiało uciekać",
+      "hook": "Seria gwałtownych wybuchów w fabryce materiałów wybuchowych pod Belgradem doprowadziła do całkowitej destrukcji zakładu i wstrząsnęła całym regionem.",
+      "paragraphs": [
+        "Do dramatycznych wydarzeń doszło w zakładach Prva Iskra w miejscowości Barič, zaledwie 25 kilometrów od stolicy Serbii. Pierwsza detonacja nastąpiła w sekcji suszenia materiałów wybuchowych, co wywołało niszczycielską reakcję łańcuchową.",
+        "Siła eksplozji była tak ogromna, że fabryka uległa niemal całkowitemu zniszczeniu, a potężna fala uderzeniowa powybijała szyby i zerwała dachy w domach oddalonych o wiele kilometrów. Władze były zmuszone ewakuować blisko 6 tysięcy mieszkańców okolicznych terenów.",
+        "Tragedia pochłonęła wiele ofiar, a rząd ogłosił żałobę narodową. Sprawa wywołała też międzynarodową dyskusję na temat bezpieczeństwa w zakładach zbrojeniowych i chemicznych w obliczu rosnącego napięcia w Europie."
+      ],
+      "read_time_min": 4,
+      "glossary": {
+        "reakcja łańcuchowa": "Samopodtrzymujący się proces, w którym jedno zdarzenie (np. wybuch) wywołuje kolejne, znacznie potężniejsze skutki."
+      },
+      "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-14/serbia-katastrofa-w-fabryce-materialow-wybuchowych",
+      "source": "OSW",
+      "lang": "pl"
+    },
+    {
+      "id": "ceny-w-sklepach-rosna-w-listopadzie",
+      "category": "gospodarka",
+      "title": "Inflacja w sklepach znowu przyspiesza. Za codzienne zakupy płacimy więcej",
+      "hook": "Najnowsze dane pokazują, że listopad był już trzecim miesiącem z rzędu, w którym tempo wzrostu cen w polskich sklepach zaczęło narastać.",
+      "paragraphs": [
+        "Z najnowszego „Indeksu cen w sklepach detalicznych” wynika, że za codzienne zakupy płacimy średnio o 2,2 procent więcej niż rok wcześniej. Dla porównania, jeszcze we wrześniu wzrost wynosił 1,9 procent, a w październiku 2 procent.",
+        "Choć mogłoby się wydawać, że to niewielkie zmiany, w skali całego koszyka zakupowego oznaczają one powolny powrót presji cenowej. Rośnie nie tylko sama żywność, ale też koszty obsługi handlu, co bezpośrednio uderza w portfele konsumentów.",
+        "Eksperti wskazują, że okres przedświąteczny tradycyjnie sprzyja kombinowaniu z cenami przez handlowców, jednak ogólny trend pokazuje, że walka z inflacją wcale nie jest jeszcze w pełni zakończona."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "dynamika wzrostu cen": "Tempo, z jakim rosną ceny w określonym czasie – jeśli dynamika rośnie, oznacza to, że towary drożeją coraz szybciej."
+      },
+      "url": "https://300gospodarka.pl/news/ceny-w-sklepach-znow-przyspieszaja-listopad-trzecim-miesiacem-wzrostu-dynamiki",
+      "source": "300Gospodarka",
+      "lang": "pl"
+    },
+    {
+      "id": "polacy-przeciwko-wetowaniu-aborcji",
+      "category": "kraj",
+      "title": "Większość Polaków krytykuje decyzję prezydenckiego weta w sprawie aborcji",
+      "hook": "Dwa niezależne sondaże pokazują jednoznaczny stosunek opinii publicznej do decyzji o zablokowaniu liberalizacji przepisów aborcyjnych.",
+      "paragraphs": [
+        "Temat prawa aborcyjnego w Polsce znów rozgrzewa debatę publiczną do czerwoności. Najnowsze badania opinii społecznej ujawniają, że zdecydowana większość obywateli nie zgadza się z decyzją prezydenta o odrzuceniu ustawy liberalizującej te przepisy.",
+        "Z sondaży wynika, że niespełna jedna trzecia badanych popiera ten ruch. Pozostała część społeczeństwa uważa, że dotychczasowe, restrykcyjne prawo powinno zostać zmienione, aby lepiej odpowiadać na współczesne realia społeczne i medyczne.",
+        "Wyniki te pokazują głęboki rozłam między decyzjami politycznymi najwyższych władz a nastrojami panującymi w społeczeństwie, szczególnie wśród młodszych pokoleń, dla których kwestia praw kobiet i dostępu do opieki medycznej jest kluczowa."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "liberalizacja": "Rozluźnienie, złagodzenie dotychczasowych, surowych przepisów prawnych w danej dziedzinie."
+      },
+      "url": "https://notesfrompoland.com/2026/12/14/majority-of-poles-oppose-presidents-decision-to-veto-liberalisation-of-abortion-laws/",
+      "source": "Notes from Poland",
+      "lang": "en"
+    },
+    {
+      "id": "centra-danych-ai-chca-wiecej-energii",
+      "category": "ekologia",
+      "title": "Sztuczna inteligencja zjada prąd. Gigantyczne zapotrzebowanie centrów danych",
+      "hook": "Każde zapytanie do bota czy wygenerowany obrazek mają swoją ukrytą cenę – gigantyczny apetyt nowoczesnych serwerowni na energię elektryczną.",
+      "paragraphs": [
+        "Boom na sztuczną inteligencję trwa w najlepsze, ale mało kto zastanawia się nad jego fizyczną infrastrukturą. Centra danych, które obsługują skomplikowane modele obliczeniowe, pochłaniają olbrzymie ilości prądu i wody potrzebnej do ich chłodzenia.",
+        "Eksperti zajmujący się klimatem alarmują, że rozwój tej branży przypomina otwieraną na szybko książkę, w której z strony na stronę rosną zapotrzebowania na megawaty. Wiele firm technologicznych musi na nowo przemyśleć swoją strategię energetyczną.",
+        "Choć AI ma pomagać w rozwiązywaniu problemów klimatycznych, na razie sama generuje ogromny ślad węglowy. Wyzwaniem na najbliższe lata będzie znalezienie czystych źródeł zasilania dla serwerowni, by cyfrowy postęp nie odbywał się kosztem planety."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "ślad węglowy": "Całkowita ilość gazów cieplarnianych emitowanych bezpośrednio lub pośrednio przez daną działalność, urządzenie lub firmę."
+      },
+      "url": "https://naukaoklimacie.pl/aktualnosci/dr-michal-czepkiewicz-branze-centrow-danych-mozna-czytac-jak-otwarta-ksiazke-chca-coraz-wiecej-energii",
+      "source": "Nauka o Klimacie",
+      "lang": "pl"
+    },
+    {
+      "id": "chleb-w-amazonskiej-dzungli",
+      "category": "historia",
+      "title": "Chleb w amazońskiej dżungli? Niezwykłe odkrycie archeologiczne",
+      "hook": "Wbrew powszechnym wyobrażeniom o surowej diecie dawnych plemion, ludzie wypiekali chleb w sercu dorzecza Amazonki już przed wiekami.",
+      "paragraphs": [
+        "Dżungla amazońska kojarzy nam się z dziką przyrodą i plemionami żyjącymi z polowań oraz zbieractwa. Nowe badania archeologiczne rzucają jednak zupełnie inne światło na codzienne życie dawnych mieszkańców tego regionu.",
+        "Okazuje się, że potrafili oni przetwarzać lokalne rośliny, m.in. dzikie bulwy i maniok, na tyle zaawansowanymi metodami, że pozwalało to na wypiekanie czegoś w rodzaju dawnego chleba. Świadczą o tym zachowane mikroresztki spalonej żywności i narzędzia.",
+        "To odkrycie zmienia naszą wiedzę o historii ludzkości i dowodzi, że zaawansowane techniki kulinarne istniały w bardzo różnych zakątkach globu na długo przed tym, jak powstały wielkie cywilizacje Bliskiego Wschodu czy Europy."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "maniok": "Roślina uprawna o grubych, bogatych w skrobię bulwach, stanowiąca podstawę wyżywienia w wielu rejonach tropikalnych."
+      },
+      "url": "https://naukawpolsce.pl/aktualnosci/news%2C116388%2Cchleb-wypiekano-przed-wiekami-nawet-w-amazonskiej-dzungli.html",
+      "source": "Nauka w Polsce",
+      "lang": "pl"
+    }
+  ]
+}
