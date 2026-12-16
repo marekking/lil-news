@@ -1,126 +1,130 @@
 {
   "date": "2026-12-16",
-  "editorial_note": "Cześć! Zobacz, jak nauka, technologia i spora dawka geopolityki zmieniają nasz świat – oto 7 ciekawych tematów na dziś.",
+  "editorial_note": "Cześć! Dzisiaj sprawdzamy, jak technologie zmieniają naszą codzienność — od smartfonów po kosmiczne misje i sztuczną inteligencję.",
   "articles": [
     {
-      "id": "prehistoric-giant-scorpion",
+      "id": "szybka-smartfona-slad-napromienienia",
       "category": "nauka",
-      "title": "Skorpion wielkości stolika do kawy rządził Ziemią, zanim pojawiły się drzewa",
-      "hook": "Naukowcy w końcu rozwiązali 150-letnią zagadkę skamieniałości, udowadniając, że gigantyczne drapieżniki chodziły po planecie w czasach, gdy nie było jeszcze lasów.",
+      "title": "Twój smartfon może pamiętać niewidzialne zagrożenie",
+      "hook": "Ekran Twojego telefonu kryje w sobie sekret, który w razie katastrofy mógłby uratować życie lub wyjaśnić tajemnicę napromienienia.",
       "paragraphs": [
-        "Paleontologom udało się potwierdzić, że żyjący około 415 milionów lat temu wodno-lądowy stawonóg był największym znanym skorpionem w historii Ziemi. Stworzenie to osiągało metr długości, co w pełni dorównuje rozmiarom współczesnego stolika kawowego.",
-        "Odkrycie to mocno komplikuje dotychczasowe teorie naukowe na temat tego, co w ogóle pozwalało prehistorycznym stworzeniom osiągać tak olbrzymie rozmiary. Do tej pory sądzono, że gigantyzm bezkręgowców wiązał się z konkretnymi warunkami tlenowymi panującymi w późniejszych okresach geologicznych.",
-        "Fakt, że tak wielki drapieżnik polował na terenie dzisiejszej Ziemi na długo przed pojawieniem się pierwszych drzew, pokazuje, jak mało wiemy o najstarszych ekosystemach naszej planety."
+        "Naukowcy odkryli niezwykłą właściwość współczesnych telefonów komórkowych. Okazuje się, że szklana szybka chroniąca ekran smartfona potrafi zarejestrować ślady promieniowania jonizującego, z którym urządzenie miało kontakt. Materiał używany do produkcji wyświetlaczy zachowuje się w tym przypadku jak miniaturowy dozymetr.",
+        "Dzięki temu zjawisku w sytuacji kryzysowej — na przykład awarii elektrowni jądrowej lub zgubienia źródła promieniowania — naukowcy mogliby łatwo przebadać telefony należące do mieszkańców. Pozwoliłoby to ustalić, kto i jakiej dawce promieniowania został poddany.",
+        "To fascynujący przykład tego, jak przedmioty codziennego użytku zyskują zupełnie nowe, niespodziewane funkcje dzięki prawom fizyki i chemii ciała stałego."
       ],
       "read_time_min": 3,
       "glossary": {
-        "Paleontologia": "Nauka zajmująca się dziejami życia na Ziemi na podstawie zachowanych szczątków organizmów."
+        "promieniowanie jonizujące": "Promieniowanie o bardzo wysokiej energii, które potrafi uszkodzić komórki żywych organizmów."
       },
-      "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
-      "source": "ScienceDaily",
-      "lang": "en"
+      "url": "https://naukawpolsce.pl/aktualnosci/news%2C116449%2Cszybka-smartfona-moze-zachowac-slad-napromienienia.html",
+      "source": "Nauka w Polsce",
+      "lang": "pl"
     },
     {
-      "id": "openai-skydive",
+      "id": "kompetencje-przyszlosci-w-erze-ai",
       "category": "technologia",
-      "title": "Skydive w ChatGPT. Nowa funkcja ma ułatwić nam życie z AI",
-      "hook": "Sztuczna inteligencja zyskuje narzędzie, które ma sprawić, że codzienne korzystanie z zaawansowanych algorytmów stanie się o wiele bardziej intuicyjne dla każdego.",
+      "title": "Czego się uczyć, gdy sztuczna inteligencja zna każdą odpowiedź?",
+      "hook": "Skoro boty piszą wypracowania w kilka sekund, tradycyjna szkoła musi przestać polegać na samym wkuwaniu faktów.",
       "paragraphs": [
-        "OpenAI wprowadza nowość o nazwie Skydive, która według pierwszych opinii użytkowników jest jedną z najciekawszych aktualizacji ChatGPT od dłuższego czasu. Twórcy skupili się na tym, aby potężne modele językowe służyły zwykłym ludziom w sposób jak najbardziej naturalny.",
-        "Zamiast skomplikowanych poleceń system stawia na płynniejszą interakcję i szybsze dostarczanie precyzyjnych wyników bez barier technologicznych.",
-        "To kolejny krok w stronę powszechnej dostępności sztucznej inteligencji, która przestała być ciekawostką dla programistów, a stała się codziennym asystentem w nauce i pracy."
+        "Sztuczna inteligencja sprawiła, że szybkie znalezienie odpowiedzi na dowolne pytanie przestaje być unikalną umiejętnością. Skoro algorytmy potrafią rozwiązać zadanie matematyczne czy przeanalizować tekst w ułamku sekundy, młodzi ludzie stają przed pytanie: po co nam właściwie edukacja?",
+        "Eksperci od kompetencji przyszłości podkreślają, że kluczem staje się nie sama wiedza, ale umiejętność jej krytycznej oceny, zadawania właściwych pytań oraz kreatywnego łączenia kropek. AI może dostarczyć gotowe elementy, ale to człowiek musi wymyślić, co z nich zbudować.",
+        "Warto więc rozwijać te cechy, których maszyny jeszcze długo nie skopiują: empatię, zdolność do współpracy w zróżnicowanym zespole oraz głęboką ciekawość świata, która nie znosi prostych dróg na skróty."
       ],
-      "read_time_min": 3,
+      "read_time_min": 4,
       "glossary": null,
-      "url": "https://spidersweb.pl/2026/12/openai-skydive.html",
+      "url": "https://spidersweb.pl/2026/12/wskz-o-kompetencjach-przyszlosci.html",
       "source": "Spider's Web",
       "lang": "pl"
     },
     {
-      "id": "europa-sie-starzeje",
+      "id": "gangi-na-tiktok-w-kenii",
       "category": "swiat",
-      "title": "Europa się starzeje. Dlaczego demografia to problem nie tylko ekonomiczny, ale i obronny",
-      "hook": "Gdy rodzi się coraz mniej dzieci, wyludniające się regiony stają się wyzwaniem nie tylko dla rynku pracy, ale też dla bezpieczeństwa całych państw.",
+      "title": "Wynajmij bandytę przez TikTok: mroczna strona mediów społecznościowych",
+      "hook": "W Kenii polityczne bojówki przestały działać w cieniu — teraz otwarcie reklamują swoje usługi przemocy w popularnej aplikacji.",
       "paragraphs": [
-        "Kryzys demograficzny w Europie często omawiany jest w kontekście emerytur i braku rąk do pracy. Jednak jego skutki sięgają znacznie głębiej, dotykając nawet zdolności obronnych mniejszych państw na kontynencie.",
-        "Analitycy zwracają uwagę, że drastyczny spadek liczby ludności w krajach takich jak Łotwa bezpośrednio wpływa na potencjalny potencjał mobilizacyjny w obliczu zewnętrznych zagrożeń, takich jak rosyjska agresja.",
-        "Wyludnianie się regionów i starzejące społeczeństwa to cichy kryzys, z którym unijni liderzy będą musieli zmierzyć się w najbliższych dekadach, szukając nowych modeli rozwoju."
+        "Media społecznościowe kojarzą nam się z tańcami, memami i kontaktami ze znajomymi. W niektórych krajach stają się jednak narzędziem brutalnej walki politycznej. Z najnowszych badań wynika, że w Kenii zorganizowane grupy przestępcze, tzw. goons, wykorzystują TikTok do rekrutacji i otwartego oferowania swoich usług lokalnym politykom.",
+        "Zadaniem tych grup jest sianie chaosu na wiecach wyborczych rywali, zastraszani przeciwników i zakłócanie zgromadzeń. Algorytmy, które zwykle podsuwają nam zabawne filmiki, w tym przypadku pomagają w organizacji nielegalnych i agresywnych działań.",
+        "Ta sytuacja pokazuje, jak cienka jest granica między cyfrową nowoczesnością a wykorzystaniem technologii do destrukcji struktur państwa i demokracji."
       ],
       "read_time_min": 4,
       "glossary": {
-        "Demografia": "Nauka zajmująca się badanymi statystycznie zjawiskami ludnościowymi, takimi jak przyrost naturalny czy starzenie się społeczeństwa."
+        "algorytm": "Zestaw reguł i instrukcji komputerowych, według których aplikacja sortuje treści i decyduje, co widzisz na ekranie."
       },
-      "url": "https://oko.press/europa-sie-starzeje-kto-zadba-o-jej-przyszlosc",
-      "source": "OKO.press",
-      "lang": "pl"
+      "url": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
+      "source": "The Guardian World",
+      "lang": "en"
     },
     {
-      "id": "licencjat-a-rynk-pracy",
+      "id": "mlodzi-inzynierowie-szukaja-pracy-zagranica",
       "category": "gospodarka",
-      "title": "Studia czy szybka praca? Najnowsze dane pokazują, co naprawdę daje dyplom",
-      "hook": "Badania absolwentów rozstrzygają odwieczny dylemat: czy rezygnacja ze studiów na rzecz szybkiego wejścia na rynek pracy faktycznie się opłaca?",
+      "title": "Co piąty młody inżynier chce wyjechać z Polski. Co robimy źle?",
+      "hook": "Polska planuje gigantyczne inwestycje, ale utalentowani specjaliści od STEM wolą szukać szczęścia poza granicami kraju.",
       "paragraphs": [
-        "Z najnowszych analiz Ośrodka Przetwarzania Informacji (OPI) wynika, że różnica w zarobkach między osobami z dyplomem licencjata a tymi, które porzuciły naukę, wynosi średnio ponad 800 zł brutto miesięcznie już w czwartym roku po ukończeniu edukacji.",
-        "Co więcej, absolwenci studiów pierwszego stopnia rzadziej doświadczają bezrobocia i znacznie szybciej budują stabilną ścieżkę zawodową, której przewaga nad osobami bez dyplomu rośnie z upływem lat.",
-        "Choć pokusa szybkiego zarobku tuż po szkole średniej bywa silna, statystyki pokazują, że inwestycja w wyższe wykształcenie w dłuższej perspektywie realnie chroni przed niestabilnością."
+        "Przed Polską stoją potężne wyzwania infrastrukturalne — od budowy Centralnego Portu Komunikacyjnego po elektrownię jądrową. Do ich realizacji potrzebujemy armii inżynierów i specjalistów z obszarów STEM, czyli nauki, technologii, inżynierii i matematyki.",
+        "Problem w tym, że co piąty młody inżynier już teraz aktywnie rozważa wyjazd za granicę. Badania rynku pracy pokazują, że sam system edukacji to za mało — kluczowe są warunki rozwoju, zarobki oraz kultura organizacyjna w polskich firmach, które często odstają od zachodnich standardów.",
+        "Jeśli państwo i biznes nie zaczną uważnie słuchać młodych talentów i nie zaoferują im realnych perspektyw, ambicje gospodarcze naszego kraju mogą utknąć w martwym punkcie."
       ],
       "read_time_min": 4,
       "glossary": {
-        "Mediana": "Wartość środkowa w zbiorze danych – połowa zarobków jest wyższa, a połowa niższa od tej kwoty."
+        "STEM": "Akronim oznaczający naukę (Science), technologię (Technology), inżynierię (Engineering) i matematykę (Mathematics)."
       },
-      "url": "https://300gospodarka.pl/news/licencjat-moze-miec-znaczenie-nawet-dla-przyszlej-emerytury-eksperci-tlumacza-dlaczego",
+      "url": "https://300gospodarka.pl/tylko-w-300gospodarce/co-piaty-inzynier-szuka-pracy-za-granica-mlodzi-moga-powiedziec-co-polska-robi-zle",
       "source": "300Gospodarka",
       "lang": "pl"
     },
     {
-      "id": "wyspianski-portrait-auction",
+      "id": "polska-otwiera-pierwszy-nowoczesny-schron",
       "category": "kraj",
-      "title": "Zaginione na dziesięciolecia dzieło Stanisława Wyspiańskiego sprzedane za miliony",
-      "hook": "Portret pędzla jednego z najważniejszych polskich artystów wrócił na rynek sztuki po długim sporze prawnym i osiągnął zawrotną cenę.",
+      "title": "Czas niepewności: Polska otwiera pierwszy schron nowej generacji",
+      "hook": "W obliczu niespokojnych czasów państwo zaczyna na poważnie inwestować w ochronę cywilną i budowę nowoczesnych schronów.",
       "paragraphs": [
-        "Przez dziesięciolecia obraz uważał się za zaginiony, a jego losy były uwikłane w skomplikowany spór prawny między prywatnym właścicielem a Ministerstwem Kultury.",
-        "W końcu dzieło Stanisława Wyspiańskiego trafiło na aukcję, gdzie wylicytowano je za imponującą kwotę 3,1 miliona złotych, co potwierdza ogromny głód na unikalne polskie dziedzictwo narodowe.",
-        "To wydarzenie przypomina, jak wiele wybitnych dzieł sztuki wciąż ukrytych jest w prywatnych kolekcjach i jakie emocje budzi ich powrót do oficjalnego obiegu."
+        "Ministerstwo Spraw Wewnętrznych i Administracji uruchomiło pierwszy obiekt w ramach nowego rządowego programu ochrony cywilnej. W obliczu rosnących napięć geopolitycznych w Europie Polska musi nadrobić wieloletnie zaległości w budowie infrastruktury ochronnej dla obywateli.",
+        "Nowe schronienie znacznie odbiega od stereotypowych, piwnicznych bunkrów rodem z zimnej wojny. Obiekt zaprojektowano zgodnie ze współczesnymi standardzami bezpieczeństwa, wyposażając go w nowoczesne systemy filtrowentylacji oraz niezależne źródła zasilania.",
+        "Choć brzmi to poważnie, władze podkreślają, że chodzi o profilaktykę i gotowość na scenariusze, o których jeszcze kilka lat temu wolano nawet nie rozmawiać."
       ],
       "read_time_min": 3,
-      "glossary": null,
-      "url": "https://notesfrompoland.com/2026/12/15/portrait-by-famous-polish-artist-that-disappeared-for-decades-sells-for-3-1m-zloty/",
+      "glossary": {
+        "ochrona cywilna": "System działań mających na celu ochronę ludności, mienia i środowiska przed zagrożeniami wynikającymi z konfliktów lub katastrof."
+      },
+      "url": "https://notesfrompoland.com/2026/12/16/poland-opens-first-shelter-built-under-new-government-civilian-protection-programme/",
       "source": "Notes from Poland",
       "lang": "en"
     },
     {
-      "id": "cop31-ai-klimat",
+      "id": "tanie-paliwo-kosztuje-nas-miliardy",
       "category": "ekologia",
-      "title": "Czy sztuczna inteligencja zniszczy planetę, żeby móc ją uratować?",
-      "hook": "Boom na AI zużywa gigantyczne ilości energii, stawiając ekologów przed trudnym pytaniem o realny bilans zysków i strat dla klimatu.",
+      "title": "Pułapka paliw kopalnych: dlaczego uzależnienie od ropy bije nas po kieszeni",
+      "hook": "Kryzysy na Bliskim Wschodzie boleśnie przypominają, że tradycyjne paliwa to tykająca bomba dla gospodarki.",
       "paragraphs": [
-        "Centra danych obsługujące zaawansowane modele sztucznej inteligencji potrzebują potężnych zasobów prądu i wody, co drastycznie zwiększa emisję dwutlenku węgla na świecie.",
-        "Z drugiej strony algorytmy te są coraz skuteczniej wykorzystywane do optymalizacji sieci energetycznych, prognozowania zjawisk pogodowych czy projektowania ekologicznych materiałów.",
-        "Debata wokół szczytów klimatycznych COP skupia się obecnie na tym, jak uregulować technologię, by jej ślad węglowy nie przekroczył korzyści, jakie może przynieść walczącemu z kryzysem środowisku."
+        "Polska gospodarka wciąż w dużym stopniu opiera się na paliwach kopalnych, co czyni nas niezwykle podatnymi na globalne zawirowania cenowe. Gdy na Bliskim Wschodzie dochodzi do napięć, ceny ropy naftowej błyskawicznie szybują w górę, uderzając bezpośrednio w portfele kierowców i koszty transportu towarów.",
+        "Najnowsze raporty europejskie wskazują, że państwa, które zbyt wolno odchodzą od ropy, ponoszą gigantyczne koszty ekonomiczne. Paliwa kopalne przestają być tanie, gdy doliczymy do nich ryzyko polityczne oraz koszty środowiskowe.",
+        "Jedynym trwałym rozwiązaniem tego problemu jest przyspieszenie transformacji energetycznej, która uniezależni nas od kaprysów zagranicznych dostawców surowców."
       ],
-      "read_time_min": 3,
+      "read_time_min": 4,
       "glossary": {
-        "Ślad węglowy": "Całkowita ilość gazów cieplarnianych emitowanych bezpośrednio lub pośrednio przez daną działalność lub produkt."
+        "transformacja energetyczna": "Przejście z tradycyjnej gospodarki opartej na węglem i ropie na czyste źródła energii, takie jak słońce, wiatr i atom."
       },
-      "url": "https://naukaoklimacie.pl/aktualnosci/cop31-sztuczna-inteligencja-i-klimat-newsletter-o-klimacie-listopad-2026",
-      "source": "Nauka o Klimacie",
+      "url": "https://smoglab.pl/tanie-paliwo-kosztuje-nas-miliardy-cpn-to-plaster-a-nie-lekarstwo/",
+      "source": "SmogLab",
       "lang": "pl"
     },
     {
-      "id": "saddam-hussein-interrogator",
-      "category": "historia",
-      "title": "Poeta, który bał się latania. Agent FBI ujawnia nieznane oblicze Saddama Husajna",
-      "hook": "Przez pół roku amerykański śledczy spędzał całe dnie z obalonym dyktatorem – jego wspomnienia rysują portret człowieka pełnego skrajności.",
+      "id": "mity-o-adhd-w-mediach",
+      "category": "psychologia",
+      "title": "Rozmowy o ADHD pełne stereotypów. Co na to nauka?",
+      "hook": "Zamiast rzetelnej wiedzy w mediach wciąż królują szkodliwe mity o neuroróżnorodności.",
       "paragraphs": [
-        "Agent FBI George Piro spędził sześć miesięcy, przesłuchując Saddama Husajna po jego schwytaniu w Iraku. W swoich wspomnieniach opisuje dyktatora nie tylko jako bezwzględnego zbrodniarza, ale też jako osobę zaskakująco oczytaną, piszącą wiersze i panicznie bojącą się latania samolotami.",
-        "Te intymne i wstrząsające opisy pokazują mechanizmy psychologiczne stojące za tyranią oraz to, jak dyktatorzy próbują zachować ludzkie oblicze we własnych oczach.",
-        "Książka Piro to unikalne świadectwo historyczne, które pozwala zajrzeć za kulisy jednego z najgłośniejszych upadków reżimów politycznych XXI wieku."
+        "Temat ADHD (zespołu nadpobudczy psychoruchowej z deficytem uwagi) rzadko schodzi z czołówek portali społecznościowych i magazynów. Niestety, dyskusje te często opierają się na powierzchownych uproszczeniach i stereotypach, które zamiast pomagać, szkodzą osobom dotkniętym tym zaburzeniem.",
+        "Eksperci od zdrowia psychicznego zwracają uwagę, że ADHD to nie tylko „problem z wysiedzeniem w ławce” u niesfornych dzieci, ale złożona neurobiologiczna cecha funkcjonowania mózgu, która towarzyszy wielu dorosłym. Ignorowanie badań naukowych i powielanie mitów utrudnia właściwą diagnozę oraz uzyskanie realnego wsparcia.",
+        "Zrozumienie, jak naprawdę działa mózg z ADHD, to klucz do budowania bardziej otwartego i wyrozumiałego społeczeństwa dla osób neuroróżnorodnych."
       ],
       "read_time_min": 4,
-      "glossary": null,
-      "url": "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro",
-      "source": "NPR World",
-      "lang": "en"
+      "glossary": {
+        "neuroróżnorodność": "Koncepcja zakładająca, że odmienności w funkcjonowaniu mózgu (np. ADHD, autyzm) są naturalną wariacją ludzkiej biologii, a nie chorobą do „wyleczenia”."
+      },
+      "url": "https://demagog.org.pl/analizy_i_raporty/wywiad-o-adhd-w-tygodniku-powszechnym-powiela-mity-i-pomija-kontekst/",
+      "source": "Demagog",
+      "lang": "pl"
     }
   ]
 }
