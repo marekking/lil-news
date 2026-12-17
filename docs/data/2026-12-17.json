@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-17",
+  "editorial_note": "Cześć! Dzisiaj przygotowałam dla Ciebie mocny zestaw tematów – od tajemnic chemii po technologiczne wpadki i wielką politykę.",
+  "articles": [
+    {
+      "id": "rewolucja-w-chemii",
+      "category": "nauka",
+      "title": "Podręczniki do chemii do kosza? Naukowcy obalają stuletni mit",
+      "hook": "Przez niemal sto lat uczyłyśmy się w szkołach o jednym sposobie zachowania elektronów w cząsteczkach, a teraz okazuje się to błędem.",
+      "paragraphs": [
+        "Międzynarodowy zespół badaczy z Australii i Wielkiej Brytanii wziął pod lupę pojęcie znane w chemii od dekad – tzw. efekt indukcyjny, czyli to, jak elektrony przemieszczają się wewnątrz cząsteczek. Korzystając z nowoczesnego modelowania komputerowego, naukowcy odkryli, że tradycyjne tłumaczenie tego zjawiska po prostu nie zgadza się z faktami w wielu kluczowych sytuacjach.",
+        "Zamiast skomplikowanych teorii, badacze proponują znacznie prostsze i bardziej spójne wyjaśnienie. Może to całkowicie zmienić sposób, w jaki chemia jest wykładana na całym świecie – od szkół średnich po uniwersytety."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "efekt indukcyjny": "Zjawisko polegające na przesunięciu gęstości elektronowej w wiązaniach chemicznych pod wpływem polaryzacji atomów."
+      },
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
+      "source": "ScienceDaily",
+      "lang": "en"
+    },
+    {
+      "id": "upadek-apple-vision-pro",
+      "category": "technologia",
+      "title": "Wygląda jak martwy produkt. Apple po cichu wygasza swoje drogie gogle",
+      "hook": "Rewolucyjny gadżet za 3,5 tysiąca dolarów znika z półek sklepów Apple, co sugeruje, że technologiczny gigant zmienia kurs.",
+      "paragraphs": [
+        "Gogle Apple Vision Pro miały być przyszłością rozszerzonej rzeczywistości, ale rzeczywistość okazała się dla nich brutalna. Z salonów sprzedaży Apple w Stanach Zjednoczonych sprzęt praktycznie zniknął, a pracownicy sieci przyznają, że produkt sprawia wrażenie porzuconego.",
+        "Analitycy rynku wskazują, że wysoka cena i brak masowego zainteresowania zmusiły firmę do ograniczenia produkcji. Wygląda na to, że Apple porzuca na razie marzenia o drogich hełmach na rzecz lżejszych i bardziej przystępnych okularów smart."
+      ],
+      "read_time_min": 3,
+      "glossary": null,
+      "url": "https://spidersweb.pl/2026/12/apple-vision-pro-braki-w-sklepach.html",
+      "source": "Spider's Web",
+      "lang": "pl"
+    },
+    {
+      "id": "ukraina-krok-blizej-ue",
+      "category": "swiat",
+      "title": "Przełom w sprawie Ukrainy. Otwierają się drzwi do Unii Europejskiej",
+      "hook": "Węgry i Słowacja wycofały swój sprzeciw, co otwiera drogę do kluczowego etapu negocjacji akcesyjnych.",
+      "paragraphs": [
+        "W relacjach europejskich doszło do nagłego zwrotu akcji. Po miesiącach politycznego klinczu i blokad, Węgry oraz Słowacja zrezygnowały z bojkotu otwarcia dwóch ostatnich klastrów negocjacyjnych dotyczących integracji Ukrainy z Unią Europejską.",
+        "Ten dyplomatyczny krok oznacza, że proces przystąpienia Ukrainy do wspólnoty wchodzi w nową, bardziej konkretną fazę. Wydarzenia te zbiegają się w czasie z intensywnymi dyskusjami na szczycie G20 i zmieniają układ sił w europejskiej polityce."
+      ],
+      "read_time_min": 4,
+      "glossary": {
+        "klastry negocjacyjne": "Grupy rozdziałów tematycznych, które kraj kandydujący do UE musi zamknąć i dostosować do unijnego prawa."
+      },
+      "url": "https://oko.press/na-zywo/na-zywo-relacja/przelom-w-sprawie-ukrainy-kolejny-krok-do-ue",
+      "source": "OKO.press",
+      "lang": "pl"
+    },
+    {
+      "id": "swiateczny-kalendarz-l4",
+      "category": "gospodarka",
+      "title": "Trzy dni L4 i jedenaście dni wolnego. Kalendarz sprzyja kombinowaniu",
+      "hook": "Tegoroczny układ świąt i weekendów jest tak specyficzny, że eksperci ostrzegają przed falą tzw. bigosowych zwolnień lekarskich.",
+      "paragraphs": [
+        "Koniec grudnia w tym roku wyjątkowo sprzyja osobom planującym dłuższy odpoczynek. Biorąc zaledwie trzy dni urlopu lub zwolnienia (29, 30 i 31 grudnia), można zyskać aż 11 dni ciągłego wolnego.",
+        "Firmy monitorujące rynek pracy zwracają jednak uwagę na zjawisko nagłego wzrostu krótkich zwolnień w okresie przedświątecznym, co negatywnie wpływa na działanie wielu przedsiębiorstw. W tle toczy się dyskusja o tym, jak Polacy wykorzystują przepisy pracownicze."
+      ],
+      "read_time_min": 3,
+      "glossary": null,
+      "url": "https://300gospodarka.pl/news/trzy-dni-l4-11-dni-wolnego-swiateczny-kalendarz-wyjatkowo-sprzyja-mostkowaniu",
+      "source": "300Gospodarka",
+      "lang": "pl"
+    },
+    {
+      "id": "przywileje-dla-sluzb",
+      "category": "kraj",
+      "title": "Specjalne ułatwienia dla rodzin mundurowych w Polsce",
+      "hook": "Rząd wprowadza pakiet wsparcia obejmujący priorytetowy dostęp do opieki medycznej oraz zniżki na przejazdy.",
+      "paragraphs": [
+        "W Polsce w życie wchodzą nowe przepisy mające na celu docenienie pracy osób zatrudnionych w służbach mundurowych. Pakiet dedykowany rodzinom policjantów, żołnierzy i pograniczników ma podnieść atrakcyjność tych zawodów.",
+        "Wśród proponowanych rozwiązań znalazły się ułatwienia w dostępie do świadczeń zdrowotnych bez konieczności stania w długich kolejkach oraz ulgi na transport publiczny. To odpowiedź państwa na rosnące wyzwania związane z bezpieczeństwem."
+      ],
+      "read_time_min": 3,
+      "glossary": null,
+      "url": "https://notesfrompoland.com/2026/12/17/poland-introduces-special-benefits-for-families-of-uniformed-personnel/",
+      "source": "Notes from Poland",
+      "lang": "en"
+    },
+    {
+      "id": "mroczne-oblicze-ai-centra-danych",
+      "category": "ekologia",
+      "title": "Ukryty koszt sztucznej inteligencji. Centra danych zanieczyszczają powietrze",
+      "hook": "Boom na technologie AI ma swoją ciemną stronę – ogromne zapotrzebowanie na prąd przekłada się na realne straty w ekologii i zdrowiu.",
+      "paragraphs": [
+        "Rozwój modeli sztucznej inteligencji wymaga potężnej mocy obliczeniowej, co wiąże się z budową gigantycznych centrów danych. Nowe badania z USA pokazują, że energia potrzebna do ich zasilenia generuje ogromne ilości zanieczyszczeń powietrza.",
+        "Eksperci alarmują, że emisje te przyczyniają się do tysięcy przedwczesnych zgonów rocznie i pogłębiają kryzys klimatyczny. Pokazuje to, że technologiczny wyścig ma swoją realną cenę, którą płaci środowisko."
+      ],
+      "read_time_min": 4,
+      "glossary": {
+        "centrum danych": "Duży kompleks serwerów służący do przetwarzania i przechowywania ogromnych ilości danych cyfrowych."
+      },
+      "url": "https://smoglab.pl/ukryty-koszt-rewolucji-centra-danych-maja-mroczne-oblicze/",
+      "source": "SmogLab",
+      "lang": "pl"
+    },
+    {
+      "id": "tajne-notatki-tony-blaira",
+      "category": "historia",
+      "title": "Brytyjski premier radził, by „przymykać oko” na działania IRA",
+      "hook": "Nowo odtajnione dokumenty z 2004 roku rzucają nowe światło na kulisy trudnego procesu pokojowego w Irlandii Północnej.",
+      "paragraphs": [
+        "Archiwum Narodowe Wielkiej Brytanii ujawniło tajne notatki rządowe przygotowane dla ówczesnego premiera Tony'ego Blaira. Sugerowano w nich, by w rozmowach z republikanami otwarcie przyznać się do tolerowania niektórych działań IRA w imię wyższego celu.",
+        "Dokumenty pokazują, jak skomplikowane i pełne moralnych kompromisów były kulisy porozumienia wielkopiątkowego. Politycy musieli balansować na granicy prawa, aby utrzymać kruchą równowagę w skłłóconym regionie."
+      ],
+      "read_time_min": 4,
+      "glossary": {
+        "IRA": "Prowizoryczna Irlandzka Armia Republikańska – paramilitarna organizacja dążąca do zjednoczenia Irlandii."
+      },
+      "url": "https://www.theguardian.com/uk-news/2026/dec/17/tony-blair-sinn-fein-blind-eye-ira-national-archives-gerry-adams-martin-mcguinness",
+      "source": "The Guardian Europe",
+      "lang": "en"
+    }
+  ]
+}
