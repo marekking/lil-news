@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-18",
+  "editorial_note": "Cześć! Dzisiaj przygotowałam dla Ciebie mocny zestaw tematów – od starożytnych zagadek biologicznych po technologiczne zakręty.",
+  "articles": [
+    {
+      "id": "starozytne-robaki-genetyka",
+      "category": "nauka",
+      "title": "Co wspólnego mają prehistoryczne „robaki-penisy” z tajemnicami ewolucji?",
+      "hook": "Skamieniałości sprzed ponad 500 milionów lat skrywają kod genetyczny, który może wywrócić do góry nogami naszą wiedzę o początkach zwierząt.",
+      "paragraphs": [
+        "Paleontolodzy i genetycy wzięli pod lupę wyjątkowo dobrze zachowane skamieniałe szczepy morskich robaków, potocznie nazywanych w świecie nauki robakami prąciowymi. Te niezwykłe stworzenia żyły na Ziemi już 540 milionów lat temu, w czasach tzw. eksplozji kambryjskiej, kiedy na naszej planecie nagle pojawiła się ogromna różnorodność form życia.",
+        "Badając ich unikalnie zachowane struktury DNA, naukowcy odkryli mechanizmy genetyczne, które całkowicie różnią się od współczesnych teorii ewolucyjnych. Okazuje się, że dawne organizmy radziły sobie z mutacjami i adaptacją w sposób, o jakim dzisiejsza biologia molekularna miała pojęcie mocno ograniczone.",
+        "To odkrycie pokazuje, jak niewiele jeszcze wiemy o najwcześniejszych etapach rozwoju życia. Badania nad tak starożytnymi genomami pozwalają zrozumieć, dlaczego ewolucja potoczyła się akurat takim torem, a nie innym."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "Eksplozja kambryjska": "Gwałtowny wzrost różnorodności form życia na Ziemi, który wydarzył się około 540 milionów lat temu."
+      },
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
+      "source": "ScienceDaily",
+      "lang": "en"
+    },
+    {
+      "id": "kara-dla-tiktok-dsa",
+      "category": "technologia",
+      "title": "Gigantyczna kara dla TikToka. Unia Europejska mówi dość uzależniającemu designowi",
+      "hook": "Komisja Europejska nałożyła na platformę niemal 2 miliardy euro kary za algorytmy, które celowo szkodzą zdrowiu psychicznemu nastolatków.",
+      "paragraphs": [
+        "Unijne przepisy w ramach Aktu o Usługach Cyfrowych (DSA) weszły w decydującą fazę egzekwowania. Tym razem pod topór poszedł TikTok, który został ukarany rekordową grzywną w wysokości 1,91 miliarda euro. Powód? Świadome ignorowanie destrukcyjnego wpływu aplikacji na zdrowie fizyczne i psychiczne młodych ludzi.",
+        "Regulatorzy udowodnili, że mechanizmy takie jak nieskończone przewijanie (infinite scroll) czy automatyczne odtwarzanie kolejnych wideo są projektowane tak, by maksymalnie uzależniać użytkowników. Platforma nie wprowadziła wystarczających zabezpieczeń chroniących nieletnich.",
+        "Decyzja ta może całkowicie zmienić sposób, w jaki działają media społecznościowe w Europie. Firmy technologiczne będą musiały przeprojektować swoje algorytmy, aby przestały żerować na ludzkiej uwadze."
+      ],
+      "read_time_min": 4,
+      "glossary": {
+        "Akt o Usługach Cyfrowych (DSA)": "Unijne prawo regulujące działalność wielkich platform internetowych i dbające o bezpieczeństwo użytkowników w sieci."
+      },
+      "url": "https://www.chip.pl/2026/12/tiktok-kara-od-komisji-europejskiej-dsa",
+      "source": "Chip.pl",
+      "lang": "pl"
+    },
+    {
+      "id": "ceny-maksymalne-paliwa-niemcy",
+      "category": "swiat",
+      "title": "Niemcy wprowadzają urzędowe ceny paliw. Czy to gospodarczy strzał w kolano?",
+      "hook": "Bundestag przyjął kontrowersyjną ustawę, która pozwala państwu odgórnie narzucać maksymalne stawki za benzynę na stacjach.",
+      "paragraphs": [
+        "Niemiecki rząd postanowił wziąć sprawy w swoje ręce i od stycznia 2027 roku wprowadza mechanizm kontroli cen paliw transportowych. Specjalna jednostka przy urzędzie antymonopolowym będzie wyznaczać górne granice cenowe dla benzyny i oleju napędowego na wszystkich stacjach w kraju.",
+        "Choć pomysł ma chronić portfele kierowców przed nagłymi skokami cen, analitycy rynkowi ostrzegają przed tzw. zaprogramowanym rozczarowaniem. Historyczne doświadczenia z kontrolą cen w gospodarce rynkowej często kończyły się brakami towarów na stacjach i problemami logistycznymi.",
+        "Eksperci podkreślają, że sztuczne zbijanie cen nie rozwiązuje realnych problemów energetycznych, a jedynie maskuje rynkowe trendy, co w dłuższej perspektywie może przynieść odwrotny skutek do zamierzonego."
+      ],
+      "read_time_min": 4,
+      "glossary": null,
+      "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-16/zaprogramowane-rozczarowanie-ceny-maksymalne-na-paliwa-w-niemczech",
+      "source": "OSW",
+      "lang": "pl"
+    },
+    {
+      "id": "tsue-kredyty-banki",
+      "category": "gospodarka",
+      "title": "Przełomowy wyrok TSUE. Sąd musi pomóc konsumentowi w sporze z bankiem",
+      "hook": "Europejski trybunał wzmocnił pozycję klientów banków – teraz to sąd ma obowiązek prześwietlić umowę, nawet jeśli nieznający się na tym klient o to nie prosił.",
+      "paragraphs": [
+        "Trybunał Sprawiedliwości Unii Europejskiej wydał orzeczenie, które mocno uderza w banki w sporach z konsumentami. Zgodnie z nową wykładnią, sądy w Polsce i innych krajach UE muszą z urzędu badać, czy instytucje finansowe rzetelnie poinformowały klienta o warunkach kredytu.",
+        "Do tej pory konsumenci musieli sami wskazywać konkretne błędy i kruczki prawne w dokumentach, co w starciu z prawnikami bankowymi było nierówną walką. Teraz, jeśli w umowie brakuje wymaganych informacji, sąd ma obowiązek to zauważyć i wyciągnąć konsekwencje.",
+        "Wyrok ten otwiera drogę tysiącom osób walczącym m.in. o sankcję kredytu darmowego, dając im równe szanse w starciu z wielkimi instytucjami finansowymi."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "Sankcja kredytu darmowego": "Prawo konsumenta do spłaty kredytu bez odsetek i dodatkowych kosztów w przypadku poważnych naruszeń umowy przez bank."
+      },
+      "url": "https://300gospodarka.pl/news/tsue-wydal-wazny-wyrok-dla-kredytobiorcow-w-sporach-z-bankami-zmienia-sie-rola-sadu",
+      "source": "300Gospodarka",
+      "lang": "pl"
+    },
+    {
+      "id": "fake-newsy-toksyny-demagog",
+      "category": "kraj",
+      "title": "Woda pełna trucizn i groźne biopsje? Sprawdzamy, ile prawdy jest w pseudonaukowych mitach",
+      "hook": "W internecie krążą teorie o tysiącach toksyn w szklance wody i szkodliwości medycyny – organizacje fact-checkingowe biorą je pod lupę.",
+      "paragraphs": [
+        "W sieci co jakiś czas pojawiają się przerażające doniesienia o tym, że codzienne produkty powoli nas trują. Autorzy takich teorii – często przedstawiający się jako niezależni „naturopatowie” – twierdzą, że wypijamy tysiące niebezpiecznych substancji chemicznych z wodą, a klasyczna medycyna i biopsje służą jedynie pogłębianiu chorób.",
+        "Analitycy z serwisu Demagog wzięli te rewelacje na warsztat, konfrontując je z aktualną wiedzą medyczną i badaniami laboratoryjnymi. Okazuje się, że liczby podawane w takich materiałach są wyssane z palca, a cała narracja opiera się na manipulacji ludzkim strachem przed chemią.",
+        "Żyjemy w czasach, w których dostęp do informacji jest łatwy jak nigdy, ale równie prosto trafić na szkodliwy fałsz. Krytyczne myślenie i weryfikacja źródeł to dziś najlepsza tarcza obronna przed internetową dezinformacją."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "Fact-checking": "Proces weryfikowania faktów i obalania dezinformacji pojawiających się w mediach i internecie."
+      },
+      "url": "https://demagog.org.pl/fake_news/toksyny-w-wodzie-i-kosmetykach-oraz-niebezpieczna-biopsja-czy-mamy-powody-do-obaw-zobaczmy-fakty/",
+      "source": "Demagog",
+      "lang": "pl"
+    },
+    {
+      "id": "archeologia-polska-ludzie",
+      "category": "historia",
+      "title": "Niesamowite odkrycie w Polsce. Ślady obecności wczesnych ludzi sprzed 400 tysięcy lat",
+      "hook": "Archeolodzy natknęli się na pozostałości po dawnych przodkach człowieka, które całkowicie zmieniają spojrzenie na historię regionu.",
+      "paragraphs": [
+        "Badania prowadzode przez archeologów przyniosły fascynujące rezultaty. W Polsce odkryto ślady bytności wczesnych ludzi datowane na około 400 tysięcy lat temu. To znalezisko rzuca zupełnie nowe światło na to, jak wyglądało osadnictwo w tej części Europy w czasach, gdy klimat i warunki do życia były drastycznie inne niż dzisiaj.",
+        "Odkryte artefakty pozwalają naukowcom lepiej zrozumieć trasy wędrówek ówczesnych hominidów oraz techniki, jakimi posługiwali się w codziennym przetrwaniu – m.in. w obróbce kamienia i polowaniu.",
+        "Takie odkrycia przypominają, że ziemia pod naszymi stopami kryje głęboką historię, która stale czeka na odczytanie dzięki nowoczesnym metodom badawczym."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "Hominidy": "Rodzina ssaków naczelnych obejmująca człowieka współczesnego oraz jego wymarłych przodków i bliskich krewnych."
+      },
+      "url": "https://notesfrompoland.com/2026/12/17/archaeologists-uncover-400000-year-old-traces-of-early-humans-in-poland/",
+      "source": "Notes from Poland",
+      "lang": "en"
+    },
+    {
+      "id": "dreame-ces-2027-problemy",
+      "category": "sztuka",
+      "title": "Wielkie plany pękły jak bańka mydlana. Znany producent nagle wycofuje się z targów CES",
+      "hook": "Firma, która miała mieć największe stoisko w historii technologicznych targów, niespodziewanie odwołuje swój udział przez kryzys finansowy.",
+      "paragraphs": [
+        "Świat nowych technologii obiegła zaskakująca wiadomość. Marka Dreame – znana m.in. z produkcji nowoczesnych robotów sprzątających – ogłosiła, że rezygnuje z wystąpienia na nadchodzących targach CES 2027. Jeszcze niedawno chwalono się umową na największe stoisko w historii tej imprezy.",
+        "Za nagłą decyzją stoją poważne problemy finansowe firmy, które zmusiły zarząd do drastycznego cięcia kosztów marketingowych. To pokazuje, jak brutalny potrafi być rynek elektroniki użytkowej, gdzie gigantyczne ambicje i widowiskowe reklamy zderzają się z twardą rzeczywistością bilansów.",
+        "Dla branży technologicznej to sygnał ostrzegawczy – nawet firmy uważane za liderów innowacji muszą bardzo ostrożnie zarządzać budżetami w niepewnych czasach."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "Targi CES": "Consumer Electronics Show – jedne z największych i najważniejszych targów nowoczesnych technologii na świecie, odbywające się co roku w USA."
+      },
+      "url": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
+      "source": "The Verge",
+      "lang": "en"
+    }
+  ]
+}
