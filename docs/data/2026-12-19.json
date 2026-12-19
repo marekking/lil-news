@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-19",
+  "editorial_note": "Cześć! Dzisiaj sprawdzamy, jak sztuczna inteligencja i kosmos krzyżują się z codziennym życiem – od zakazów po zagadki wszechświata.",
+  "articles": [
+    {
+      "id": "why-does-nature-rhyme",
+      "category": "nauka",
+      "title": "Dlaczego prawa fizyki w całym wszechświecie wyglądają tak samo?",
+      "hook": "Nawet w zupełnie różnych dziedzinach fizyki równania potrafią wyglądać niemal identycznie – czy to przypadek, czy ukryty porządek natury?",
+      "paragraphs": [
+        "Fizycy od lat zauważają fascynujące zjawisko: wzory matematyczne opisujące na przykład zachowanie fal świetlnych potrafią przypominać równania rządzące przepływem płynów albo ruchem cząstek kwantowych. Czasami wynika to z czystego zbiegu okoliczności, a czasami wskazuje na głębszą, uniwersalną prawdę o tym, jak działa wszechświat.",
+        "Badacze próbują rozwikłać, czy te powtarzalne motywy to wbudowane „rymy” natury, czy po prostu ograniczenia ludzkiego umysłu, który do opisu rzeczywistości używa wciąż tych samych narzędzi geometrycznych i algebraicznych.",
+        "Zrozumienie tego fenomenu może pomóc naukowcom w tworzeniu jeszcze lepszych teorii opisujących kosmos, łącząc oderwane od siebie dziedziny nauk ścisłych w jedną spójną całość."
+      ],
+      "read_time_min": 4,
+      "glossary": {
+        "fizyka kwantowa": "Dział fizyki zajmujący się badaniem zjawisk w skali atomowej i subatomowej, gdzie prawa klasycznej fizyki przestają działać."
+      },
+      "url": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
+      "source": "Quanta Magazine",
+      "lang": "en"
+    },
+    {
+      "id": "unia-chce-zakazac-zwalniania-przez-ai",
+      "category": "technologia",
+      "title": "Unia Europejska chce powstrzymać algorytmy zwalniające pracowników",
+      "hook": "Decyzja o zwolnieniu z pracy podjęta przez bezduszną sztuczną inteligencję może wkrótce stać się niezgodna z prawem.",
+      "paragraphs": [
+        "Rozwój generatywnej sztucznej inteligencji sprawił, że coraz więcej firm zaczyna powierzać algorytmom decyzje dotyczące zarządzania personelem, w tym ocene efektywności i redukcję etatów. Unia Europejska dostrzega w tym ogromne zagrożenie dla praw pracowników i przygotowuje regulacje, które mają ukrócić tę praktykę.",
+        "Krytycy automatyzacji wskazują, że maszyny nie potrafią ocenić kontekstu ludzkiego zaangażowania, kreatywności ani trudnych sytuacji życiowych, co prowadzi do niesprawiedliwości i utraty zaufania w miejscu pracy.",
+        "Nowe przepisy mają zagwarantować, że kluczowe decyzje o czyimś losie zawodowym zawsze będą podejmowane przez ludzi, którzy biorą za nie pełną odpowiedzialność."
+      ],
+      "read_time_min": 4,
+      "glossary": null,
+      "url": "https://spidersweb.pl/2026/12/quality-jobs-act-ai-prawa-pracownikow.html",
+      "source": "Spider's Web",
+      "lang": "pl"
+    },
+    {
+      "id": "22-pakiet-sankcji-ue-na-rosje",
+      "category": "swiat",
+      "title": "Kolejny cios w rosyjską gospodarkę. UE przyjmuje 22. pakiet sankcji",
+      "hook": "Unia Europejska zaostrza kurs i uderza w banki, kryptowaluty oraz tajemniczą „flotę cieni” transportującą ropę.",
+      "paragraphs": [
+        "W obliczu trwającego konfliktu i politycznej niepewności państwa członkowskie UE zgodziły się na wprowadzenie dwudziestego drugiego pakietu sankcji wymierzonych w Rosję. Tym razem restrykcje skupiają się na uszczelnianiu luk prawnych, przez które Moskwa finansowała swoje działania zbrojne.",
+        "Nowe przepisy uderzają w sektory finansowy i technologiczny, a także w specyficzne mechanizmy omijania embarga, takie jak platformy rozliczeń kryptowalutowych oraz statki ukrywające swoje pochodzenie na morzach.",
+        "Eksperci podkreślają, że choć sankcje wymagają ciągłego dopracowywania, ich głównym celem jest długofalowe osłabianie potencjału militarnego agresora i odcięcie go od kluczowych technologii."
+      ],
+      "read_time_min": 4,
+      "glossary": {
+        "flota cieni": "Starsze, nierejestrowane oficjalnie tankowce, którymi potajemnie przewozi się ropę z pominięciem międzynarodowych sankcji."
+      },
+      "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-18/22-pakiet-sankcji-ue-na-rosje-zwarcie-szykow-w-obliczu-politycznej",
+      "source": "OSW",
+      "lang": "pl"
+    },
+    {
+      "id": "polska-wymienia-liczniki-pradu",
+      "category": "gospodarka",
+      "title": "Inteligentne liczniki w polskich domach: niższe rachunki czy nowe ryzyko?",
+      "hook": "Wymiana tradycyjnych liczników prądu na urządzenia ze zdalnym odczytem to rewolucja w energetyce, ale też wyzwanie dla cyberbezpieczeństwa.",
+      "paragraphs": [
+        "Ponad 60 procent liczników energii elektrycznej w Polsce umożliwia już zdalne monitorowanie zużycia prądu, a zgodnie z przepisami do końca 2028 roku takie urządzenia trafią do każdego domu. Dla konsumentów to szansa na lepszą kontrolę wydatków i tańsze taryfy dostosowane do pór dnia.",
+        "Z drugiej jednak strony, pełna cyfryzacja sieci energetycznej oznacza, że infrastruktura staje się bardziej podatna na potencjalne cyberataki ze strony hakerów próbujących zakłócić dostawy prądu na masową skalę.",
+        "Dlatego operatorzy muszą inwestować nie tylko w nowoczesny sprzęt pomiarowy, ale przede wszystkim w zaawansowane systemy ochrony danych i cyfrowej tarczy energetycznej."
+      ],
+      "read_time_min": 4,
+      "glossary": {
+        "cyfryzacja": "Proces wdrażania technologii cyfrowych i internetowych w dotychczas tradycyjnych dziedzinach życia gospodarczego lub społecznego."
+      },
+      "url": "https://300gospodarka.pl/news/polska-wymienia-liczniki-pradu-szansa-na-nizsze-rachunki-ale-i-wieksze-ryzyko-cyberatakow",
+      "source": "300Gospodarka",
+      "lang": "pl"
+    },
+    {
+      "id": "odzyskana-ksiega-kopernika",
+      "category": "kraj",
+      "title": "Bezcenna księga Mikołaja Kopernika odnaleziona po prawie 30 latach",
+      "hook": "Skradzione w 1998 roku pierwsze wydanie dzieła „O obrotach sfer niebieskich” odnalazło się w londyńskim antykwariacie.",
+      "paragraphs": [
+        "To prawdziwy przełom w polskiej historii i kryminalistyce książkowej. Egzemplarz jednego z najważniejszych dzieł naukowych w historii ludzkości, które udowodniło, że Ziemia krąży wokół Słońca, zaginął z polskiej czytelni pod koniec lat 90. ubiegłego wieku.",
+        "Książka została niedawno zidentyfikowana przez czujnego dealera starych druków w Londynie, który zawiadomił odpowiednie służby, uruchamiając procedurę zwrotu bezcennego skarbu do Polski.",
+        "Odnalezienie dzieła Kopernika to nie tylko sukces odzyskania dziedzictwa narodowego, ale też dowód na to, że skradzione zabytki potrafią wypłynąć na rynek sztuki nawet po wielu dziesięcioleciach."
+      ],
+      "read_time_min": 4,
+      "glossary": {
+        "stary druk": "Księga wydana w początkowym okresie drukarstwa, cechująca się dużą unikalnością i wartością historyczną."
+      },
+      "url": "https://notesfrompoland.com/2026/12/18/poland-recovers-first-edition-of-groundbreaking-copernicus-book-stolen-in-1998/",
+      "source": "Notes from Poland",
+      "lang": "en"
+    },
+    {
+      "id": "chemists-turn-carbon-dioxide-into-plastic",
+      "title": "Chemiczny cud: jak zamienić dwutlenek węgla w nadające się do recyklingu tworzywo",
+      "hook": "Naukowcy znaleźli sposób, by wyciągnąć gaz cieplarniany prosto z powietrza i zrobić z niego użyteczny, ekologiczny plastik.",
+      "paragraphs": [
+        "Inżynierowie chemii opracowali innowacyjną metodę, która pozwala przechwytywać dwutlenek węgla bezpośrednio z atmosfery i przekształcać go w trwały polimer. Co najważniejsze, materiał ten został zaprojektowany z myślą o łatwym ponownym przetwarzaniu.",
+        "Podczas tradycyjnego recyklingu tego rodzaju tworzywa sztuczne mogą być bezpiecznie wiązane w postaci stabilnych minerałów, co uniemożliwia ich ponowne przedostanie się do środowiska w formie zanieczyszczeń.",
+        "Choć technologia ta stoi jeszcze przed wyzwaniem skalowania przemysłowego, daje realną nadzieję na stworzenie gospodarki o obiegu zamkniętym, w której problem nadmiaru CO2 stanie się surowcem do produkcji przedmiotów codziennego użytku."
+      ],
+      "read_time_min": 4,
+      "glossary": {
+        "polimer": "Wielkocząsteczkowy związek chemiczny składający się z powtarzalnych jednostek, stanowiący podstawę tworzyw sztucznych."
+      },
+      "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+      "source": "Ars Technica",
+      "lang": "en"
+    },
+    {
+      "id": "new-generation-of-italian-peace-activists",
+      "title": "Nowe pokolenie Włochów mówi „nie” wojnie. Ruch pacyfistyczny znów zyskuje na sile",
+      "hook": "W obliczu ponownego zbrojenia się Europy młodzi aktywiści we Włoszech masowo odmawiają udziału w potencjalnych konfliktach.",
+      "paragraphs": [
+        "Gdy kraje europejskie zwiększają wydatki na obronność i modernizują armie w odpowiedzi na napięcia geopolityczne, na południu kontynentu rodzi się zupełnie nowy ruch sprzeciwu. Młodzi Włosi organizują się, by promować ideę pacyfizmu i zachęcać młodych mężczyzn do statusu sumiennych obiektów sprzeciwu.",
+        "Aktywiści podkreślają, że ich celem nie jest naiwne ignorowanie realnych zagrożeń, lecz głośne domaganie się dyplomatycznych rozwiązań kryzysów zamiast eskalacji militarnej wyścigu zbrojeń.",
+        "Ten oddolny głos młodego pokolenia przypomina, że kwestie bezpieczeństwa i pokoju budzą ogromne emocje społeczne, dzieląc współczesnych obywateli w całej Europie."
+      ],
+      "read_time_min": 4,
+      "glossary": {
+        "pacyfizm": "Ruch społeczny i polityczny głoszący całkowity sprzeciw wobec wojny, przemocy oraz wszelkich form konfliktów zbrojnych."
+      },
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm",
+      "source": "NPR World",
+      "lang": "en"
+    }
+  ]
+}
