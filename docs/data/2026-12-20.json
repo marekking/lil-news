@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-20",
+  "editorial_note": "Cześć! Niedziela to idealny moment na porcję świeżych, intrygujących tematów – od superkosmosu po sekrety sztucznej inteligencji. Zaczynamy!",
+  "articles": [
+    {
+      "id": "pierwszy-test-krwi-na-nowotwory",
+      "category": "nauka",
+      "title": "Przełom w medycynie: jeden test krwi może wykryć niemal 100 nowotworów",
+      "hook": "Amerykańska agencja FDA zatwierdziła pierwszy w historii test przesiewowy z krwi, który ma szansę zrewolucjonizować wczesne wykrywanie raka.",
+      "paragraphs": [
+        "Wykrycie nowotworu we wczesnym stadium często decyduje o życiu pacjenta, ale wiele groźnych chorób rozwija się bezobjawowo przez lata. Nowy test krwi zatwierdzony przez amerykańską Agencję Żywności i Leków (FDA) ma to zmienić, umożliwiając jednoczesne przesiewowe wykrywanie około stu różnych typów nowotworów.",
+        "Metoda opiera się na analizie biomarkerów oraz fragmentów DNA nowotworowego krążących w krwiobiegu. Dzięki temu lekarze mogą zidentyfikować obecność komórek rakowych w organizmie na długo zanim pojawią się pierwsze widoczne symptomy czy zmiany w standardowych badaniach obrazowych.",
+        "Choć technologia dopiero wchodzi na rynek i wymaga dalszych badań klinicznych, eksperci nie ukrywają optymizmu. To krok w stronę medycyny preventywnej, w której rutynowe pobranie krwi w przyszłości może całkowicie odmienić statystyki przeżywalności najtrudniejszych chorób."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "FDA": "Agencja Żywności i Leków w USA – instytucja rządowa odpowiadająca za dopuszczanie do obrotu leków, sprzętu medycznego i żywności."
+      },
+      "url": "https://naukawpolsce.pl/aktualnosci/news%2C116464%2Cpierwszy-test-krwi-do-przesiewowego-wykrywania-okolo-100-nowotworow",
+      "source": "Nauka w Polsce",
+      "lang": "pl"
+    },
+    {
+      "id": "magazyny-amazona-bez-ludzi",
+      "category": "technologia",
+      "title": "Pustoszejące magazyny Amazona. Czy człowiek staje się tu tylko zbędnym dodatkiem?",
+      "hook": "Gigant e-commerce stawia na całkowitą automatyzację, pokazując przyszłość, w której roboty przejmują najcięższe prace logistyczne.",
+      "paragraphs": [
+        "Przemierzając najnowsze centra logistyczne Amazona, można odnieść wrażenie, że ogląda się scenografię filmu science-fiction. Tradycyjne rzędy półek obsługiwanych przez pracowników powoli odchodzą w przeszłość, ustępując miejsca zaawansowanym systemom robotycznym i autonomicznym wózkom.",
+        "Firma wdraża rozwiązania, które potrafią samodzielnie sortować, skanować i przemieszczać towary z prędkością nieosiągalną dla ludzkich zespołów. Choć dla klientów oznacza to szybszą dostawę paczek przed świętami, dla rynku pracy stanowi poważny sygnał ostrzegawczy o transformacji zawodowej.",
+        "Eksperci zwracają uwagę, że tradycyjne stanowiska magazynowe bezpowrotnie kurczą się na rzecz inżynierów utrzymania ruchu i programistów. Granica między ludzką pracą a maszynową efektywnością zaciera się szybciej, niż ktokolwiek przypuszczał jeszcze kilka lat temu."
+      ],
+      "read_time_min": 3,
+      "glossary": null,
+      "url": "https://spidersweb.pl/2026/12/amazon-far-1-roboty-magazyny.html",
+      "source": "Spider's Web",
+      "lang": "pl"
+    },
+    {
+      "id": "kenijscy-rdzenni-mieszkancy-kontra-naukowcy",
+      "category": "swiat",
+      "title": "Kradzież tradycyjnej wiedzy? Awantura o badania nad słoniami w Kenii",
+      "hook": "Członkowie kenijskiej mniejszości Ogiek oskarżają naukowców o opublikowanie ich unikalnej wiedzy o przyrodzie bez zgody.",
+      "paragraphs": [
+        "Międzynarodowe media szeroko opisywały niedawne odkrycie naukowe dotyczące dzikich słoni w Afryce, które rzekomo potrafią same dobrać lecznicze rośliny, by leczyć swoje dolegliwości. Okazuje się jednak, że za fascynującym odkryciem kryje się spór etyczny o prawa rdzennej ludności.",
+        "Przedstawiciele ludu Ogiek z Kenii publicznie potępili badaczy za wykorzystanie ich wielowiekowej, pokoleniowej wiedzy bez jakiejkolwiek konsultacji czy zgody społeczności. Badacze użyli lokalnych obserwacji botanicznych jako fundamentu swojego artykułu opublikowanego w prestiżowym piśmie naukowym.",
+        "Sprawa ta otwiera szerszą dyskusję na temat tzw. biopiratstwa – zjawiska, w którym wiedza tradycyjna ludów rdzennych jest przejmowana przez zachodnie instytucje bez dzielenia się zyskami czy uznania praw autorskich autorów tej wiedzy."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "Biopiratstwo": "Praktyka polegająca na komercyjnym wykorzystywaniu zasobów biologicznych lub wiedzy tradycyjnej ludów rdzennych bez ich zgody i odpowiedniego wynagrodzenia."
+      },
+      "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
+      "source": "The Guardian World",
+      "lang": "en"
+    },
+    {
+      "id": "rekordowe-dlugi-handlowcow-przed-swietami",
+      "category": "gospodarka",
+      "title": "Miliardy złotych zaległości w polskim handlu. Kto zapłaci za świąteczny kryzys?",
+      "hook": "Zobowiązania firm handlowych przekroczyły 9,1 mld zł, a mali dostawcy mogą czekać na swoje pieniądze nawet do marca.",
+      "paragraphs": [
+        "Tuż przed samymi świętami, gdy sklepy pękają w szwach od klientów, w tle toczy się cicha walka o płynność finansową. Z danych BIG InfoMonitor i BIK wynika, że przeterminowane zadłużenie polskiego sektora handlowego – zarówno hurtowego, jak i detalicznego – osiągnęło gigantyczną kwotę 9,1 mld zł.",
+        "Problem dotyka szczególnie firm stosujących odroczone terminy płatności. Hurtownicy i detaliści zamawiają mnóstwo towaru na świąteczny szczyt zakupowy, ale kontrahenci regulują należności z opóźnieniem. W trudnej sytuacji znajduje się już blisko 69 tysięcy firm.",
+        "Dla ekonomistów to czytelny sygnał, że presja kosztowa i wysokie koszty finansowania działalności mocno dają się we znaki sektorowi małych i średnich przedsiębiorstw, które muszą lawirować między rosnącymi kosztami a brakiem terminowych wpłat."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "Płynność finansowa": "Zdolność firmy do terminowego regulowania bieżących zobowiązań finansowych."
+      },
+      "url": "https://300gospodarka.pl/news/91-mld-zl-zaleglosci-przed-swiatecznym-szczytem-hurtownicy-odpowiadaja-za-polowe",
+      "source": "300Gospodarka",
+      "lang": "pl"
+    },
+    {
+      "id": "przelomowy-wyrok-ws-aktu-urodzenia",
+      "category": "kraj",
+      "title": "Historyczny wyrok polskiego sądu: zagraniczny akt urodzenia z dwiema matkami do uznania",
+      "hook": "Sąd w Polsce po raz pierwszy nakazał wpisanie do rejestru stanu cywilnego aktu urodzenia dziecka mającego rodziców tej samej płci.",
+      "paragraphs": [
+        "To przełomowa decyzja dla tęczowych rodzin w Polsce. Po raz pierwszy polski sąd wydał nakaz uznania i wpisania do krajowych ksiąg stanu cywilnego zagranicznego aktu urodzenia dziecka, w którym jako rodziców wpisano dwie osoby tej samej płci.",
+        "Do tej pory pary jednopłciowe napotykały w Polsce na ścianę biurokracji, ponieważ polskie prawo nie przewiduje formalnego rodziców tej samej płci, co zmuszało rodziny do ciągłych problemów prawnych m.in. przy leczeniu czy sprawach urzędowych.",
+        "Organizacje pozarządowe walczące o prawa człowieka określają ten wyrok jako milowy krok w stronę przestrzegania podstawowych praw dzieci do posiadania dokumentów tożsamości zgodnych z ich faktyczną sytuacją rodzinną, niezależnie od kraju, w którym przyszły na świat."
+      ],
+      "read_time_min": 3,
+      "glossary": null,
+      "url": "https://notesfrompoland.com/2026/12/19/court-orders-birth-certificate-with-same-sex-parents-to-be-recognised-in-poland-for-first-time/",
+      "source": "Notes from Poland",
+      "lang": "en"
+    },
+    {
+      "id": "jak-ostrzegac-przyszlosc-przed-atomem",
+      "category": "ekologia",
+      "title": "Radiacyjne koty i satelity Lema. Jak ostrzec ludzi za 10 tysięcy lat przed odpadami nuklearnymi?",
+      "hook": "Naukowcy głowią się nad uniwersalnym językiem przyszłości, który powstrzyma ludzkość dalekich wieków przed kopaniem w miejscach pochówku uranu.",
+      "paragraphs": [
+        "Odpady radioaktywne są groźne dla życia przez setki, a nawet tysiące lat – znacznie dłużej niż przetrwałyby jakiekolwiek dzisiejsze zapisane języki, alfabety czy systemy polityczne. Składowiska geologiczne wymagają zabezpieczeń zaprojektowanych na eony, co rodzi absurdalnie trudny problem komunikacyjny.",
+        "W latach 80. specjalny zespół badaczy – w którym konsultowano m.in. idee rodem z twórczości Stanisława Lema – zastanawiał się nad stworzeniem tzw. „promieniowych kotów”. Miałby to być genetycznie zmodyfikowany gatunek zwierząt zmieniających kolor w obecności promieniowania, wpleciony w lokalny folklore jako ostrzeżenie.",
+        "Dzisiaj naukowcy analizują zarówno gigantyczne, monolityczne formy architektoniczne przypominające złowrogie piramidy, jak i cyfrowe zasobniki ukryte głęboko pod ziemią. Cel pozostaje ten sam: przekazać przyszłym cywilizacjom prosty komunikat „trzymajcie się z daleka”, bez używania słów, które dawno wyjdą z użycia."
+      ],
+      "read_time_min": 4,
+      "glossary": {
+        "Składowisko geologiczne": "Głęboko podziemny magazyn przeznaczony do bezpiecznego i trwałego składowania wysoce radioaktywnych odpadów."
+      },
+      "url": "https://smoglab.pl/satelity-lema-i-radiacyjne-koty-jak-ostrzegac-przed-skladowiskami-odpadow-nuklearnych/",
+      "source": "SmogLab",
+      "lang": "pl"
+    },
+    {
+      "id": "substancja-witkowskiego-i-tajemnica-potockich",
+      "category": "historia",
+      "title": "Czary, seks i XVIII-wieczna zbrodnia. Michał Witkowski bierze na warsztat dwór Potockich",
+      "hook": "Znany pisarza wraca z nową książką, w której przez pryzmat queerowej wrażliwości rozlicza mroczną historię dawnej Polski.",
+      "paragraphs": [
+        "Michał Witkowski znany jest z tego, że potrafi wyciągnąć z polskich dziejów najbardziej pikantne i zapomniane przez podręczniki epizody. W swojej najnowszej książce „Substancja” pochyla się nad autentyczną zagadką z XVIII wieku – tajemniczym porwaniu i śmierci Gertrudy Komorowskiej.",
+        "Autor ukazuje dwór magnetyczny Potockich nie jako pomnik z brązu, ale jako pełne intryg, namiętności, zabobonów i walki o władzę środowisko. W tle pojawiają się motywy magii, zakazanej seksualności i brutalnej polityki tuż przed upadkiem Rzeczypospolitej.",
+        "Witkowski udowadnia, że historia sprzed trzystu lat wcale nie musi być nudną kroniką dat. Stosując unikalny klucz interpretacyjny, prowokuje czytelnika do zadania pytań o mechanizmy opresji, religijności i patriarchalnej władzy, które w dziwny sposób rezonują także dzisiaj."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "Queerowy klucz": "Sposób patrzenia na teksty kultury i historię pod kątem nieheteronormatywności, ruszania tradycyjnych ról płciowych i buntu wobec norm społecznych."
+      },
+      "url": "https://oko.press/substancja-czyli-czary-seks-i-zbrodnia-na-dworze-potockich-nowa-ksiazka-witkowskiego",
+      "source": "OKO.press",
+      "lang": "pl"
+    }
+  ]
+}
