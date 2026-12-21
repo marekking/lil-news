@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-21",
+  "editorial_note": "Cześć! Dzisiaj przygotowałam dla Ciebie dawkę wiedzy o tym, jak sztuczna inteligencja zmienia matematykę, dlaczego fajerwerki odchodzą w przeszłość oraz co dzieje się w nauce i świecie.",
+  "articles": [
+    {
+      "id": "ai-awalanche-in-math",
+      "category": "nauka",
+      "title": "Sztuczna inteligencja szturmuje matematykę. Rozwiązuje problemy, które paraliżowały naukowców",
+      "hook": "Algorytmy AI przestały być tylko zabawnymi chatbotami i zaczęły masowo rozwiązywać gigantyczne zagadki matematyczne.",
+      "paragraphs": [
+        "Przez dziesięciolecia najbardziej skomplikowane działy matematyki – takie jak analiza, topologia czy teoria liczb – pozostawały bezpiecznym bastionem ludzkiego intelektu. Badacze latami głowili się nad dowodami twierdzeń, których rozwiązanie wymagało genialnej intuicji. Teraz jednak sytuacja drastycznie się zmienia za sprawą modeli sztucznej inteligencji.",
+        "W ostatnich tygodniach odnotowano prawdziwą lawinę przełomów. Systemy AI zaczęły samodzielnie rozpracowywać otwarte problemy matematyczne, z którymi tradycyjna nauka mierzyła się bezskutecznie od lat. Choć u podstaw tego sukcesu leży gigantyczna moc obliczeniowa, efekty zaczynają przypominać science-fiction.",
+        "Dla świata nauki to potężny znak zapytania, ale też ogromna szansa. Matematycy zadają sobie pytanie, czy sztuczna inteligencja zastąpi ludzką kreatywność, czy stanie się jedynie potężnym kalkulatorem pomagającym zaglądać tam, dokąd dotąd nie mieliśmy dostępu."
+      ],
+      "read_time_min": 4,
+      "glossary": {
+        "topologia": "Dział matematyki zajmujący się badaniem właściwości figur i przestrzeni, które nie zmieniają się mimo ich ciągłego rozciągania czy wyginania."
+      },
+      "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+      "source": "Quanta Magazine",
+      "lang": "en"
+    },
+    {
+      "id": "ai-ludzkie-oczy-robotyka",
+      "category": "technologia",
+      "title": "Daliśmy sztucznej inteligencji ludzkie oczy i... wpadliśmy w pułapkę ewolucji",
+      "hook": "Wyposażenie dronów i robotów w kamery inspirowane ludzkim wzrokiem wcale nie rozwiązało wszystkich problemów.",
+      "paragraphs": [
+        "Współczesna technologia potrafi stworzyć kamery rejestrujący obraz w oszałamiającej rozdzielczości 4K. Kiedy jednak umieścimy taki zaawansowany system w autonomicznych dronach, te potrafią z pełną prędkością wlecieć w cienki, ledwo widoczny przewód energetyczny. Dlaczego? Ponieważ same parametry optyczne to za mało.",
+        "Międzynarodowy zespół naukowców pod kierownictwem Lina Gu postanowił przyjrzeć się temu, jak ewolucja ukształtowała ludzki wzrok. Zamiast ślepo dążyć do coraz wyższej rozdzielczości, badacze skupili się na tym, jak nasze oczy filtrują niepotrzebne informacje i błyskawicznie reagują na dynamicznie zmieniające się otoczenie w ułamkach sekund.",
+        "Przeniesienie tych mechanizmów do cyfrowego świata okazuje się niezwykle trudne. Odkrycia te pokazują, że sztuczna inteligencja zamknięta w maszynach wciąż ma ogromne braki w podstawowym, biologicznym rozumieniu fizycznego świata, w którym przychodzi jej działać."
+      ],
+      "read_time_min": 4,
+      "glossary": null,
+      "url": "https://www.chip.pl/2026/12/sztuczna-inteligencja-ewolucja-wzroku",
+      "source": "Chip.pl",
+      "lang": "pl"
+    },
+    {
+      "id": "operacja-vivaldi-ukraina",
+      "category": "swiat",
+      "title": "Operacja „Vivaldi”. Ukraińskie wojska odbijają kolejne tereny i zmieniają sytuację na froncie",
+      "hook": "Trzeci Korpus Armii Sił Zbrojnych Ukrainy przeprowadził skuteczną operację ofensywną, zwalniając spod okupacji znaczny obszar.",
+      "paragraphs": [
+        "W ramach dynamicznych działań zbrojnych określanych kryptonimem „Vivaldi” ukraińskie siły zbrojne odzyskały kontrolę nad kolejnymi ponad stu kilometrami kwadratowymi terytorium. Kluczowym elementem tej fazy operacji było wyzwolenie czterech wiosek oraz zlikwidowanie rosyjskiego przyczółka w pobliżu rzeki Czarny Żerebeć.",
+        "Łączny bilans tej operacji robi wrażenie – ukraińskie wojska wyzwoliły już obszar o powierzchni około 400 kilometrów kwadratowych. Sytuacja ta wpływa na układ sił na froncie wschodnim i pokazuje, że taktyka małych, lecz precyzyjnie wymierzonych uderzeń przynosi mierzalne efekty strategiczne.",
+        "Eksperci wojskowi bacznie obserwują te ruchy, analizując, jak zmieniają się zdolności logistyczne i operacyjne obu stron konfliktu w obliczu zbliżającej się zimy i zmieniających się warunków pogodowych."
+      ],
+      "read_time_min": 4,
+      "glossary": {
+        "przyczółek": "Zajęty przez wojska teren na nieprzyjacielskim brzegu rzeki lub na obszarze wroga, stanowiący bazę do dalszych natarć."
+      },
+      "url": "https://oko.press/na-zywo/na-zywo-relacja/piaty-etap-operacji-vivaldi-ukraina-odzyskala-ponad-100-kilometrow-kwadratowych",
+      "source": "OKO.press",
+      "lang": "pl"
+    },
+    {
+      "id": "polakom-szkoda-pieniedzy-na-fajerwerki",
+      "category": "gospodarka",
+      "title": "Koniec huku w Sylwestra? Polacy masowo rezygnują z fajerwerków z powodów portfela",
+      "hook": "Z najnowszych badań wynika, że aż 74 proc. z nas nie zamierza odpalać petard – i wcale nie decyduje o tym tylko troska o zwierzęta.",
+      "paragraphs": [
+        "Świętowanie Nowego Roku w Polsce przechodzi cichszą ewolucję. Z badania przeprowadzonego na zlecenie Rankomat.pl wynika, że niemal trzy czwarte Polaków odpuszcza kupowanie fajerwerków na tegoroczną noc sylwestrową. Co najciekawsze, to nie empatia wobec czworonogów bojkotujących huki okazuje się głównym motywem, a zwykły rachunek ekonomiczny.",
+        "Argumenty finansowe i rosnące koszty życia nieznacznie wyprzedziły troskę o zwierzęta. Ludzie po prostu przeliczają pieniądze – tradycyjne petardy dosłownie „płoną i znikają”, a wydawane na nie kwoty wolą przeznaczyć na inne cele w domowym budżecie. Zaledwie 7 proc. ankietowanych deklaruje, że nie wyobraża sobie Sylwestra bez fajerwerków, co stanowi spadek z 12 proc. zanotowanych w 2024 roku.",
+        "Zjawisko to pokazuje, jak szybko zmieniają się nasze nawyki konsumenckie pod wpływem kryzysu i rosnącej świadomości finansowej, spychając stare tradycje na boczny tor."
+      ],
+      "read_time_min": 3,
+      "glossary": null,
+      "url": "https://300gospodarka.pl/news/polakom-szkoda-pieniedzy-na-fajerwerki-argument-budzetowy-wygrywa-z-troska-o-zwierzeta",
+      "source": "300Gospodarka",
+      "lang": "pl"
+    },
+    {
+      "id": "polska-wykroczyla-rosyjski-sabotaz",
+      "category": "kraj",
+      "title": "Służby rozbiły siatkę dywersyjną. Planowano podpalenie magazynu z pomocą dla Ukrainy",
+      "hook": "Polska agencja bezpieczeństwa zatrzymała czterech mężczyzn podejrzanych o przygotowywanie ataków hybrydowych na zlecenie obcych służb.",
+      "paragraphs": [
+        "Polskie służby poinformowały o udaremnieniu planowanego przez Rosję ataku podpaleniowego, którego celem miał być punkt magazynujący towary i zapasy przeznaczone dla Ukrainy. W ramach operacji zatrzymano i postawiono zarzuty czterem obywatelom Polski.",
+        "Śledztwo wykazało, że część z podejrzanych ma również powiązania z wcześniejszymi atakami o charakterze dywersyjnym, do których doszło w innych państwach regionu, m.in. na Łotwie. Sprawa ta wpisuje się w szerszy kontekst wojny hybrydowej, z którą kraje Europy Środkowo-Wschodniej mierzą się od dłuższego czasu.",
+        "Eksperci podkreślają, że rekrutacja lokalnych wykonawców przez zagraniczne wywiady do prostych zadań sabotażowych stała się powszechną metodą destabilizacji sytuacji bezpieczeństwa w Unii Europejskiej."
+      ],
+      "read_time_min": 4,
+      "glossary": {
+        "wojna hybrydowa": "Działania militarne i niemilitarne (w tym cyberataki, dezinformacja i dywersja) prowadzone w sposób ukryty, by uniknąć oficjalnego konfliktu."
+      },
+      "url": "https://notesfrompoland.com/2026/12/21/poland-says-it-has-foiled-planned-russian-arson-attack-on-ukrainian-supply-store/",
+      "source": "Notes from Poland",
+      "lang": "en"
+    },
+    {
+      "id": "kto-dezinformuje-polakow-w-sprawie-klimatu",
+      "category": "ekologia",
+      "title": "Skąd ten spadek wiary w naukę? Nowe badania pokazują, kto stoi za dezinformacją klimatyczną",
+      "hook": "Tylko nieco ponad połowa Polaków uważa dziś człowieka za główną przyczynę globalnego ocieplenia – eksperti sprawdzają, dlaczego świadomość spada.",
+      "paragraphs": [
+        "Z najnowszej edycji badania „Ziemianie atakują” wyłania się niepokojący trend. Obecnie zaledwie 54 proc. Polaków wskazuje działalność człowieka jako główny motor napędzający zmiany klimatyczne. Jeszcze w 2019 roku odsetek ten wynosił znacznie więcej – aż 66 proc.",
+        "Autorze badania oraz eksperci zajmujący się klimatem nie mają wątpliwości, że za ten spadek odpowiada przede wszystkim zorganizowana dezinformacja. Fałszywe narracje przestały być domeną skrajnych nisz internetowych, a coraz częściej wchodzą do głównego nurtu politycznego, gdzie są wykorzystywane jako tanie paliwo do walki o elektorat.",
+        "Zjawisko to pokazuje, jak trudna staje się walka z kryzysem klimatycznym w świecie, w którym fakty naukowe rywalizują z celowo podsycanymi emocjami i politycznymi kłamstwami."
+      ],
+      "read_time_min": 4,
+      "glossary": {
+        "dezinformacja": "Celowe rozpowszechnianie fałszywych informacji w celu wprowadzenia odbiorców w błąd i osiągnięcia określonych celów politycznych lub społecznych."
+      },
+      "url": "https://smoglab.pl/kto-dezinformuje-polakow-w-sprawie-klimatu-politycy-i-rosja-wideo/",
+      "source": "SmogLab",
+      "lang": "pl"
+    },
+    {
+      "id": "sicily-grants-for-young-people",
+      "category": "psychologia",
+      "title": "Zostań na wyspie, dostaniesz pensję. Sycylia płaci młodym, by powstrzymać masowy exodus",
+      "hook": "Władze włoskiego regionu wprowadzają gigantyczne dopłaty do czynszu i edukacji, by młodzi ludzie nie uciekali na kontynent.",
+      "paragraphs": [
+        "Wyludnianie się południowej Europy to problem, z którym mniejsze miasteczka i wyspy walczą od lat. Młodzi dorośli masowo opuszczają rodzinne strony w poszukiwaniu lepszych perspektyw zawodowych i edukacyjnych na kontynencie. W odpowiedzi na ten kryzys Sycylia postanowiła radykalnie zmienić strategię finansową.",
+        "Lokalny rząd zatwierdził program wsparcia oferujący granty w wysokości do 500 euro miesięcznie dla osób między 18. a 25. rokiem życia, które zdecydują się pozostać na wyspie. W ramach programu „dochodu na pozostanie” uprawnieni mieszkańcy mogą otrzymać nawet 6000 euro rocznie na pokrycie kosztów związanych z wynajmem mieszkania lub dalszą nauką.",
+        "Choć inicjatywa ma na celu natychmiastowe zatrzymanie drenażu mózgów i ratowanie lokalnej społeczności, psychologowie i socjologowie zwracają uwagę, że długofalowy sukces zależy od tego, czy na wyspie pojawią się nowoczesne miejsca pracy dające młodym szansę na rozwój."
+      ],
+      "read_time_min": 4,
+      "glossary": {
+        "drenaż mózgów": "Odpływ wykształconych, ambitnych młodych ludzi z mniejszych ośrodków lub krajów do miejsc oferujących lepsze warunki życia i pracy."
+      },
+      "url": "https://www.theguardian.com/society/2026/dec/21/sicily-grants-for-young-people-stay",
+      "source": "The Guardian Europe",
+      "lang": "en"
+    }
+  ]
+}
