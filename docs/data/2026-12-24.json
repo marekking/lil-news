@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-24",
+  "editorial_note": "Cześć! Zanim zagłębisz się w świąteczny klimat, sprawdź naszą porcję ciekawostek – od sekretonów w kosmosie po lekcje z historii ludzkiego snu.",
+  "articles": [
+    {
+      "id": "historia-snu-przez-wieki",
+      "category": "nauka",
+      "title": "Nigdy nie spaliśmy idealnie. Co odkryli naukowcy?",
+      "hook": "Przeanalizowano trzy tysiące lat ludzkiego snu i okazało się, że nasze narzekania na bezsenność to nic nowego.",
+      "paragraphs": [
+        "Wielu z nas uważa, że idealny sen to osiem godzin ciągłego spania w idealnej ciszy, a jakiekolwiek wybudzenie to od razu problem zdrowotny. Nowe badania historyczne i antropologiczne pokazują jednak coś zupełnie innego: ludzkość nigdy nie spała w ten sposób.",
+        "Analizując zapisy sprzed tysięcy lat, naukowcy odkryli, że przerywany sen, wstawanie w nocy czy zmienny rytm były zupełnie normalne dla naszych przodków. Wpływ na to miało światło, temperatura, a także tryb życia.",
+        "To otrzeźwiające, zwłaszcza w czasach, gdy aplikacje do śledzenia snu potrafią wywołać wyrzuty sumienia z powodu każdej wiercącej się godziny. Okazuje się, że nasza biologia jest bardziej elastyczna, niż nam się wydaje."
+      ],
+      "read_time_min": 4,
+      "glossary": null,
+      "url": "https://naukawpolsce.pl/aktualnosci/news%2C116535%2Cnaukowcy-po-przeanalizowaniu-3-tys-lat-historii-snu-nigdy-nie-spalismy",
+      "source": "Nauka w Polsce",
+      "lang": "pl"
+    },
+    {
+      "id": "dlaczego-stare-gry-sa-zywsze",
+      "category": "technologia",
+      "title": "Dlaczego piksele z dawnych lat wciąż mają w sobie więcej życia niż nowinki?",
+      "hook": "Grafika w grach stała się fotorealistyczna, ale pod wieloma względami starsze tytuły potrafią wciągnąć o wiele bardziej.",
+      "paragraphs": [
+        "Współczesne gry przypominają kinowe superprodukcje z ogromnymi otwartymi światami, zaawansowaną fizyką i milionami linii kodu. Mimo to wielu graczy wraca do prostych, kanciastych produkcji sprzed dwóch dekad z o wiele większym sentymentem.",
+        "Sekret tkwi w wyobraźni. Kiedy gra nie podaje wszystkiego na tacy w idealnej rozdzielczości, ludzki mózg musi sam dopowiedzieć pewne rzeczy, co paradoksalnie buduje silniejszą więź ze światem przedstawionym.",
+        "Ponadto starsze gry często stawiały na czystą mechanikę i grywalność, zamiast na wielogodzinne przerywniki filmowe i realistyczne animacje twarzy."
+      ],
+      "read_time_min": 3,
+      "glossary": null,
+      "url": "https://www.chip.pl/2026/12/dlaczego-stare-gry-wydaja-sie-bardziej-zywe",
+      "source": "Chip.pl",
+      "lang": "pl"
+    },
+    {
+      "id": "czarnogora-i-korowody-ue",
+      "category": "swiat",
+      "title": "Dlaczego Czarnogóra utknęła w przedpokoju Unii Europejskiej?",
+      "hook": "Kraj, który chciał wejść do UE jako pierwszy z regionu, boleśnie zderzył się z politycznymi blokadami sąsiadów.",
+      "paragraphs": [
+        "Czarnogóra od lat uchodzi za lidera w wyścigu o członkostwo w Unii Europejskiej z rejonu Bałkanów Zachodnich. Kraj zamknął już większość wymaganych rozdziałów negocjacyjnych, zbliżając się do upragnionego celu.",
+        "Na drodze stanęła jednak Chorwacja, która wykorzystuje swoją pozycję w UE do załatwienia własnych, dwustronnych sporów z sąsiadem. Proces akcesyjny to bowiem nie tylko reformy gospodarcze, ale też skomplikowana gra interesów.",
+        "Ta sytuacja pokazuje, jak kruche bywają międzynarodowe sojusze, gdy lokalne napięcia biorą górę nad wspólną wizją stabilnego kontynentu."
+      ],
+      "read_time_min": 4,
+      "glossary": {
+        "term": "Akcesja",
+        "definition": "Oficjalny proces przystępowania nowego państwa do organizacji międzynarodowej, np. Unii Europejskiej."
+      },
+      "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-22/chorwacja-utrudnia-zakonczenie-negocjacji-akcesyjnych-czarnogory",
+      "source": "OSW",
+      "lang": "pl"
+    },
+    {
+      "id": "parki-handlowe-zamiast-molochów",
+      "category": "gospodarka",
+      "title": "Koniec ery gigantycznych hipermarketów? Zobacz, co je zastępuje",
+      "hook": "Zamiast wielkich galerii handlowych na obrzeżach miast, coraz większą popularnością cieszą się mniejsze parki blisko osiedli.",
+      "paragraphs": [
+        "Sposób, w jaki robimy zakupy, drastycznie się zmienia. Zamiast spędzać całą sobotę w gigantycznych molochach handlowych, wolimy szybkie wypady do mniejszych parków handlowych tuż obok domu.",
+        "Inwestorzy błyskawicznie wyłapali ten trend – niemal cała nowa powierzchnia handlowa powstaje właśnie w tym formacie, często w mniejszych miejscowościach, gdzie brakuje tradycyjnej infrastruktury rozrywkowej.",
+        "Tradycyjne hipermarkety kurczą się lub ustępują miejsca przestrzeniom, które oprócz sklepów oferują usługi medyczne, kawiarnie czy strefy spotkań."
+      ],
+      "read_time_min": 3,
+      "glossary": null,
+      "url": "https://300gospodarka.pl/news/parki-handlowe-biora-niemal-cala-nowa-podaz-hipermarkety-ida-w-przeciwna-strone",
+      "source": "300Gospodarka",
+      "lang": "pl"
+    },
+    {
+      "id": "vouchery-na-randki-podlaskie",
+      "category": "kraj",
+      "title": "Vouchery na randki od samorządu? Województwo walczy z samotnością",
+      "hook": "Władze jednego z polskich regionów postanowiły wydać milion złotych na oryginalny program łączący samotne serca.",
+      "paragraphs": [
+        "Kryzys demograficzny i rosnąca fala samotności to problemy, z którymi mierzy się wiele krajów, ale polskie regiony zaczynają szukać bardzo nietypowych rozwiązań. Województwo podlaskie przeznaczyło właśnie okrągły milion złotych na walkę z tym zjawiskiem.",
+        "Wśród pomysłów znalazły się między innymi specjalne „vouchery randkowe”, które mają pomóc singlom w przełamaniu lodów i ułatwić organizację pierwszego spotkania w neutralnej atmosferze.",
+        "Choć pomysł wywołał falę żartów w internecie, specjaliści od zdrowia psychicznego zwracają uwagę, że poczucie izolacji społecznej u młodych i starszych dorosłych to realny problem cywilizacyjny."
+      ],
+      "read_time_min": 3,
+      "glossary": null,
+      "url": "https://notesfrompoland.com/2026/12/23/polish-region-to-fund-dating-vouchers-for-bringing-singles-together-amid-demographic-crisis/",
+      "source": "Notes from Poland",
+      "lang": "en"
+    },
+    {
+      "id": "pękający-kraton-w-botswanie",
+      "category": "ekologia",
+      "title": "Najstarsze jądro Ziemi zaczyna pękać. Podwaliny kontynentów zaskakują geologów",
+      "hook": "Obszar uznawany za całkowicie stabilny i nie do ruszenia nagle pęka, zmuszając naukowców do przepisywania podręczników.",
+      "paragraphs": [
+        "Kratony, czyli starożytne jądra kontynentalne, od miliardów lat uchodziły za najbardziej stabilne i grube płyty skorupy ziemskiej. Naukowcy byli pewni, że są one zbyt sztywne, by mogły ulec rozerwaniu czy przemieszczeniom.",
+        "Tymczasem silne trzęsienie ziemi w Botswanie ujawniło, że liczący blisko 3,7 miliarda lat kraton Kalahari powoli pęka w szwach. Badacze zyskali bezprecedensowy wgląd w to, jak rodzą się nowe ryfków kontynentalnych.",
+        "Odkrycie to dowodzi, że wnętrze naszej planety wciąż skrywa potężne tajemnice, a procesy tektoniczne potrafią zaskoczyć nawet najbardziej doświadczonych geologów."
+      ],
+      "read_time_min": 4,
+      "glossary": {
+        "term": "Kraton",
+        "definition": "Stabilny, stary fragment skorupy ziemskiej, który przez setki milionów lat nie uległ większym przekształceniom górotwórczym."
+      },
+      "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
+      "source": "The Guardian World",
+      "lang": "en"
+    },
+    {
+      "id": "kamienie-z-ksiezyca-apollo-17",
+      "category": "historia",
+      "title": "Zapieczętowane skały z misji Apollo 17 w końcu przemówiły",
+      "hook": "Próbki księżycowego gruntu przeleżały w laboratoriach ponad 50 lat, kryjąc sekret, jakiego na Ziemi nie uświadczysz.",
+      "paragraphs": [
+        "Kiedy astronauta Eugene Cernan zbierał próbki z powierzchni Księżyca w grudniu 1972 roku, część z nich została starannie zapieczętowana z myślą o przyszłych pokoleniach naukowców, którzy dysponować będą lepszą technologią.",
+        "Dziś, po dekadach oczekiwania, badacze wreszcie przyjrzeli im się z bliska i odkryli unikalny sygnatur izotopowy siarki, zupełnie niepodobny do czegokolwiek znanego z naszej planety.",
+        "To odkrycie to nie tylko hołd dla dawnych misji kosmicznych, ale też klucz do zrozumienia, jak wyglądała pierwotna atmosfera Srebrnego Globu i jakie kataklizmy uformowały nasz układ planetarny."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "term": "Izotopy",
+        "definition": "Odmiany tego samego pierwiastka chemicznego, które różnią się liczbą neutronów w jądrze, co pozwala śledzić ich pochodzenie."
+      },
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+      "source": "ScienceDaily",
+      "lang": "en"
+    }
+  ]
+}
