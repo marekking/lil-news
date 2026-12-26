@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-26",
+  "editorial_note": "Cześć! Po świątecznym lenistwie wracamy z mocną dawką ciekawostek – od matematycznych rewolucji napędzanych przez AI po gigantyczne kopce termitów.",
+  "articles": [
+    {
+      "id": "rok-ktory-zmienil-matematyke",
+      "category": "nauka",
+      "title": "Rok, w którym matematyka zmieniła się na zawsze",
+      "hook": "Sztuczna inteligencja przestała być tylko ciekawostką do pisania esejów i zaczęła rozwiązywać problemy matematyczne, które latami spędzały sen z powiek naukowcom.",
+      "paragraphs": [
+        "Tradycyjne podejście do dowodów matematycznych opierało się wyłącznie na ludzkim geniuszu i wielomiesięcznej, mrówczej pracy nad skomplikowanymi równaniami. Ostatnie miesiące przyniosły jednak drastyczny zwrot akcji, ponieważ algorytmy AI zaczęły masowo generować przełomowe dowody w tempie, za którym badacze ledwo nadążają.",
+        "W świecie nauki wywołało to zarówno zachwyt, jak i spory niepokój. Skoro maszyna potrafi w kilka sekund udowodnić coś, co dotychczas zajmowało wybitnym umysłom całe lata, pojawia się fundamentalne pytanie o to, czym właściwie jest dziś ludzka intuicja badawcza.",
+        "Dla wszystkich zainteresowanych technologią i naukami ścisłymi to znak, że granice tego, co możliwe, przesuwają się szybciej, niż ktokolwiek przypuszczał. Matematyka przestaje być wyłącznie domeną kartki i ołówka, wchodząc w erę potężnej kooperacji człowieka z algorytmem."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "dowód matematyczny": "Ciąg logicznych wniosków, który potwierdza prawdziwość danego twierdzenia w sposób absolutny i bezbłędny."
+      },
+      "url": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/",
+      "source": "Quanta Magazine",
+      "lang": "en"
+    },
+    {
+      "id": "200-milionow-kopcow-termitow",
+      "category": "technologia",
+      "title": "200 milionów kopców: monumentalne dzieło małych owadów",
+      "hook": "Choć ludziom wydaje się, że budują największe struktury na Ziemi, miniaturowe termity w brazylijskim lesie stworzyły projekt inżynieryjny przewyższający niejedną ludzką metropolię.",
+      "paragraphs": [
+        "Przez dziesięciolecia mieszkańcy suchych terenów w północno-wschodniej Brazylii mijali dziwne, stożkowate wzniesienia wysokie na kilka metrów. Dopiero dokładniejsze badania z lotu ptaka ujawniły oszałamiającą skalę tego zjawiska: na obszarze wielkości Wielkiej Brytanii rozciąga się sieć około 200 milionów idealnie rozplanowanych kopców.",
+        "Co ciekawe, ta gigantyczna sieć nie jest efektem nagłej migracji, lecz powolnego, trwającego tysiąclecia kopania tuneli i przemieszczania ziemi w poszukiwaniu martwego drewna. Owady te przesunęły łącznie około 10 miliardów metrów sześciennych gruntu, co czyni ich dzieło największym biologicznym projektem inżynieryjnym w historii planety.",
+        "Ta niezwykła historia pokazuje, że natura skrywa jeszcze mnóstwo sekretów, a do ich odkrycia wcale nie potrzeba zaawansowanych satelitów – czasem wystarczy po prostu spojrzeć na znane od zawsze miejsca z zupełnie innej perspektywy."
+      ],
+      "read_time_min": 4,
+      "glossary": null,
+      "url": "https://www.chip.pl/2026/12/200-milionow-kopcow-i-10-miliardow-metrow-szesciennych-ziemi-niewielkie-termity-w-brazylii-zrealizowaly-najwiekszy-projekt-inzynieryjny-w-swiecie-zwierzat",
+      "source": "Chip.pl",
+      "lang": "pl"
+    },
+    {
+      "id": "co-zapamietamy-z-tej-wigilii",
+      "category": "swiat",
+      "title": "Co tak naprawdę zostaje w naszej głowie z rodzinnych świąt?",
+      "hook": "Pamiętasz dokładnie magię Bożego Narodzenia sprzed lat, ale nie masz pojęcia, co jadłaś w ubiegły czwartek – dlaczego nasz mózg tak dziwnie traktuje wspomnienia?",
+      "paragraphs": [
+        "Ludzka pamięć działa w sposób bardzo wybiórczy i daleki od prostego rejestratora wideo. Zamiast zapamiętywać każdą sekundę po kolei, nasz mózg tworzy swoiste skróty myślowe i opowieści o nas samych oraz otaczającym nas świecie.",
+        "To, dlaczego tak wyraźnie kodujemy emocjonalne momenty – jak świąteczne spotkania czy ważne życiowe zwroty akcji – wiąże się ze sposobem, w jaki układ nerwowy reaguje na bodźce i stres. Emocje działają jak naturalny znacznik ważności, który sprawia, że dane wydarzenie „zapisuje się na stałe”, wypierając nudną codzienność.",
+        "Zrozumienie mechanizmów pamięci pozwala inaczej spojrzeć na własne doświadczenia i uczy nas, dlaczego tak łatwo ulegamy złudzeniom co do tego, co wydarzyło się naprawdę, a co nasza wyobraźnia lekko dopisała po czasie."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "selektywność pamięci": "Naturalna tendencja mózgu do wybierania, magazynowania i odrzucania informacji w zależności od ich znaczenia emocjonalnego."
+      },
+      "url": "https://oko.press/co-zapamietamy-z-wigili-czy-to-sie-zmiesci-w-glowie",
+      "source": "OKO.press",
+      "lang": "pl"
+    },
+    {
+      "id": "sap-przejmuje-francuski-scaleup-pigment",
+      "category": "gospodarka",
+      "title": "Wielkie pieniądze w Europie: gigant oprogramowania kupuje obiecujący startup",
+      "hook": "Europejski rynek technologiczny rośnie w siłę, a potężne korporacje walczą o innowacyjne narzędzia planowania biznesowego.",
+      "paragraphs": [
+        "Niemiecki gigant technologiczny SAP zdecydował się na rozpoczęcie wyłącznych rozmów w sprawie przejęcia francuskiej platformy Pigment. Transakcja ta ma miejsce tuż po tym, jak młoda europejska spółka zamknęła imponującą rundę finansowania o wartości ponad 200 milionów euro.",
+        "W świecie biznesu takie ruchy pokazują wyraźnie, w jakim kierunku zmierza rynek oprogramowania dla firm. Tradycyjne arkusze kalkulacyjne ustępują miejsca zaawansowanym systemom, które potrafią błyskawicznie analizować dane i pomagać zarządom w podejmowaniu kluczowych decyzji w niepewnych czasach.",
+        "Dla młodych ludzi interesujących się ekonomią i startupami to świetny dowód na to, że europejskie firmy potrafią konkurować z technologią z Doliny Krzemowej i budować globalne sukcesy."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "scaleup": "Prężnie rozwijający się startup, który wszedł w fazę szybkiego skalowania swojego biznesu i zwiększania przychodów."
+      },
+      "url": "https://mamstartup.pl/sap-chce-przejac-francuski-scaleup-pigment-tuz-po-rundzie-serii-e/",
+      "source": "MamStartup",
+      "lang": "pl"
+    },
+    {
+      "id": "wegierska-poslanka-z-pekiem-czosnku-fake-news",
+      "category": "kraj",
+      "title": "Czosnek, krucyfiks i polityka: jak łatwo nabrać się na cyfrowe fotomontaże",
+      "hook": "W internecioe krąży nagranie węgierskiej polityczki rzekomo trzymającej pęk czosnku – prawda okazuje się jednak zupełnie inna i pokazuje ciemną stronę nowoczesnych fałszywek.",
+      "paragraphs": [
+        "W erze zaawansowanych narzędzi graficznych i sztucznej inteligencji stworzenie wiarygodnie wyglądającego, absurdalnego materiału zajmuje zaledwie kilka minut. Kolejnym tego dowodem jest głośna w sieci historia o rzekomym hołdzie składanym z nietypowymi rekwizytami.",
+        "Analitycy z organizacji zajmujących się weryfikacją informacji szybko udowodnili, że nagranie jest sprytnie przygotowaną przeróbką mającą wywołać skrajne emocje, ośmieszyć określoną stronę sceny politycznej i wygenerować masowe zasięgi kosztem prawdy.",
+        "Ten przypadek to doskonała lekcja krytycznego myślenia dla każdego użytkownika social mediów. Zanim podasz dalej kontrowersyjny filmik, warto zatrzymać się na chwilę i sprawdzić źródło, bo w sieci łatwo dać się nabrać na cyfrową fikcję."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "dezinformacja": "Celowe rozpowszechnianie fałszywych lub zmanipulowanych wiadomości w celu wprowadzenia odbiorców w błąd."
+      },
+      "url": "https://demagog.org.pl/fake_news/wegierska-poslanka-z-pekiem-czosnku-to-przerobione-nagranie/",
+      "source": "Demagog",
+      "lang": "pl"
+    },
+    {
+      "id": "centra-danych-chca-coraz-wiecej-energii",
+      "category": "ekologia",
+      "title": "Ukryty koszt sztucznej inteligencji: ile prądu zużywają centra danych?",
+      "hook": "Każde zapytanie wpisane w okno chatbota ma swój fizyczny ślad w postaci gigantycznego zapotrzebowania na prąd i ciepło.",
+      "paragraphs": [
+        "Boom na sztuczną inteligencję kojarzy się nam głównie z przełomami w nauce i wygodą w codziennym życiu, ale ma też swoją ciemną stronę środowiskową. Eksperci alarmują, że branża centrów danych rośnie w tak szalonym tempie, że jej zapotrzebowanie na energię staje się ogromnym wyzwaniem dla sieci energetycznych.",
+        "Tradycyjne serwerownie pochłaniają miliony kilowatogodzin, a chłodzenie potężnych układów obliczeniowych wymaga zasobów porównywalnych do zużycia prądu przez spore miasta. Wokół tego tematu narasta coraz więcej pytań o to, jak pogodzić cyfrowy rozwój z walką ze zmianami klimatycznymi.",
+        "Zamiast czarnych scenariuszy badacze wskazują jednak na konieczność mądrzejszego projektowania infrastruktury i inwestowania w odnawialne źródła energii, by cyfrowy postęp nie obrócił się przeciwko nam."
+      ],
+      "read_time_min": 4,
+      "glossary": {
+        "centrum danych": "Duży kompleks serwerów i urządzeń sieciowych służący do przechowywania, przetwarzania i zarządzania ogromnymi ilościami danych."
+      },
+      "url": "https://naukaoklimacie.pl/aktualnosci/dr-michal-czepkiewicz-branze-centrow-danych-mozna-czytac-jak-otwarta-ksiazke-chca-coraz-wiecej-energii",
+      "source": "Nauka o Klimacie",
+      "lang": "pl"
+    },
+    {
+      "id": "zachodnia-opinia-publiczna-wobec-ai",
+      "category": "psychologia",
+      "title": "Dlaczego tak bardzo nie trustujemy sztucznej inteligencji?",
+      "hook": "Najnowsze międzynarodowe badania pokazują zaskakujący konsensus: zachodnie społeczeństwa patrzą na rozwój AI z głębokim sceptycyzmem i niepokojem.",
+      "paragraphs": [
+        "Choć narzędzia oparte na algorytmach sztucznej inteligencji wchodzą do niemal każdej dziedziny życia, świeży sondaż YouGov przeprowadzony w kilku krajach Zachodu ujawnia silne poczucie nieufności wobec firm, które je tworzą. Zamiast bezkrytycznego zachwytu dominuje obawa o prywatność, miejsca pracy i utratę kontroli nad technologią.",
+        "Z perspektywy psychologii społecznej taki opór jest całkowicie naturalną reakcją obronną na zbyt szybkie zmiany, których konsekwencji nikt do końca nie potrafi przewidzieć. Ludzie potrzebują czasu, by oswoić nowinki, a brak przejrzystości ze strony gigantów technologicznych tylko ten lęk potęguje.",
+        "Wyniki te stanowią jasny sygnał dla polityków i twórców oprogramowania: bez realnej, surowej regulacji i partnerskiego dialogu ze społeczeństwem, przepaść między entuzjastami technologii a resztą obywateli będzie się tylko pogłębiać."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "sondaż opinii publicznej": "Badanie statystyczne polegające na zebraniu poglądów określonej grupy osób na dany temat w celu odzwierciedlenia nastrojów społecznych."
+      },
+      "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+      "source": "The Guardian Europe",
+      "lang": "en"
+    }
+  ]
+}
