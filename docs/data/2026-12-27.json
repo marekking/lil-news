@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-27",
+  "editorial_note": "Niedziela to idealny moment na złapanie dystansu i sprawdzenie, jak technologia, nauka i ekologia zmieniają świat wokół nas.",
+  "articles": [
+    {
+      "id": "vr-i-relaksacja-w-medycynie",
+      "category": "nauka",
+      "title": "Jak okulary VR pomagają dzieciom przetrwać trudne zabiegi medyczne?",
+      "hook": "Nowoczesne technologie wkraczają do szpitali, zmieniając stresujące procedury w kosmiczną przygodę.",
+      "paragraphs": [
+        "Pobyt w szpitalu i perspektywa zabiegu medycznego to dla dzieci źródło ogromnego stresu. Tradycyjne metody uspokajania małych pacjentów często okazują się niewystarczające, dlatego placówki medyczne coraz śmielej sięgają po wirtualną rzeczywistość. Okulary VR potrafią całkowicie odciąć dziecko od szpitalnej rzeczywistości.",
+        "Zamiast surowych gabinetów, pacjenci w trakcie przygotowań do zabiegów przenoszą się w wirtualne światy, grają w gry lub eksplorują nieznane krainy. Specjalnie dobrane animacje w połączeniu z technikami relaksacyjnymi sprawiają, że poziom lęku drastycznie spada.",
+        "Co ciekawe, mniejszy stres u pacjenta przekłada się na realne ułatwienie pracy personelu medycznego. Mniej paniki oznacza szybszy i bezpieczniejszy przebieg samej procedury leczniczej."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "Wirtualna rzeczywistość (VR)": "Technologia generująca trójwymiarowy obraz otoczenia za pomocą specjalnych okularów, która całkowicie izoluje użytkownika od świata fizycznego."
+      },
+      "url": "https://naukawpolsce.pl/aktualnosci/news%2C116546%2Cvr-i-techniki-relaksacyjne-pomagaja-dzieciom-w-przechodzeniu-zabiegow.html",
+      "source": "Nauka w Polsce",
+      "lang": "pl"
+    },
+    {
+      "id": "agenci-ai-i-bezpieczenstwo-zakupow",
+      "category": "technologia",
+      "title": "Koniec dawnych oszustw. Dlaczego zakupy w znanych sklepach przestały być w 100% bezpieczne?",
+      "hook": "Przestępcy przestaili polegać na amatorskich próbach wyłudzeń – teraz w grę wchodzą autonomiczne algorytmy.",
+      "paragraphs": [
+        "Przez lata zasada ostrożności w sieci była prosta: wystarczyło unikać podejrzanych linków i robić zakupy wyłącznie w znanych, zweryfikowanych sklepach internetowych. Dzisiejszy rozwój technologii sprawił jednak, że te tradycyjne bezpieczniki przestają działać tak skutecznie, jak kiedyś.",
+        "Współcześni oszuści coraz częściej wykorzystują zaawansowane systemy sztucznej inteligencji do perfekcyjnego podszywania się pod zaufane platformy handlowe. Zautomatyzowane narzędzia potrafią bezbłędnie kopiować szatę graficzną, a nawet sposób komunikacji znanych marek.",
+        "W efekcie nawet uważny konsument może paść ofiarą wyrafinowanego ataku, nie widząc na pierwszy rzut oka żadnych podejrzanych sygnałów ostrzegawczych."
+      ],
+      "read_time_min": 4,
+      "glossary": {
+        "Socjotechnika": "Metoda manipulacji stosowana przez przestępców w celu skłonienia użytkownika do podania poufnych informacji lub wykonania określonych działań."
+      },
+      "url": "https://spidersweb.pl/2026/12/agenci-ai-kradziez-danych-kart-platniczych.html",
+      "source": "Spider's Web",
+      "lang": "pl"
+    },
+    {
+      "id": "ukrainskie-rolnictwo-w-cieniu-kryzysu",
+      "category": "gospodarka",
+      "title": "Blokada szlaków morskich bije w rolnictwo. Dlaczego ukraińskie zboże to globalny problem?",
+      "hook": "Zaburzenia w eksporcie żywności z Ukrainy to potężny cios dla gospodarki, który reperkusje ma na całym świecie.",
+      "paragraphs": [
+        "Sytuacja ukraińskiego sektora rolnego pozostaje niezwykle napięta w obliczu trwającego konfliktu i problemów z żeglugą na Morzu Czarnym. Choć wolumen wywozu produktów rolnych miejscami rośnie, wciąż daleki jest od stabilnych poziomów sprzed lat, co drastycznie uderza w ukraińskich producentów.",
+        "Najbardziej dotkliwe są kłopoty ze sprzedażą zbóż, które stanowią fundament tamtejszego eksportu. Rolnicy zmagają się z zablokowanymi korytarzami transportowymi, co bezpośrednio przekłada się na finanse całego kraju i ogranicza opłacalność upraw.",
+        "Długofalowe skutki tych zakłóceń już teraz widać w postaci mniejszych powierzchni zasiewów na kolejny sezon. Pokazuje to, jak bardzo wrażliwe na geopolitykę są globalne łańcuchy dostaw żywności."
+      ],
+      "read_time_min": 4,
+      "glossary": {
+        "Łańcuch dostaw": "Sieć powiązań obejmująca wszystkie etapy tworzenia i dostarczania produktu do ostatecznego odbiorcy – od surowca po półki sklepowe."
+      },
+      "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-22/ukraina-ograniczenia-eksportu-zwiekszaja-problemy-sektora-rolnego",
+      "source": "OSW",
+      "lang": "pl"
+    },
+    {
+      "id": "serbia-wybory-i-zmiana-pokoleniowa",
+      "category": "swiat",
+      "title": "Koniec pewnej epoki. W Serbii młodzi przejmują stery po latach rządów silnej ręki",
+      "hook": "Tragiczne wypadki w fabrykach stały się iskrą, która zmobilizowała serbskie społeczeństwo do politycznego trzęsienia ziemi.",
+      "paragraphs": [
+        "W Serbii odbywają się kluczowe wybory prezydenckie, które mogą trwale przemeblować scenę polityczną tego kraju. Głosowanie jest uwieńczeniem wieloletniej presji społecznej, na czele której stanęły zorganizowane ruchy studenckie domagające się głębokich reform państwa.",
+        "Impulsem do masowych protestów, które doprowadziły do upadku dotychczasowej ekipy rządzącej, były m.in. tragiczne w skutkach zaniedbania infrastrukturalne i wybuchy w fabrykach. Młodzi obywatele mieli dość korupcji i braku transparentności.",
+        "Teraz to przedstawiciele młodego pokolenia wyrastają na faworytów wyścigu o władzę. Pytanie brzmi, czy uda im się uzdrowić administrację po ponad dekadzie dominacji dawnych elit."
+      ],
+      "read_time_min": 4,
+      "glossary": null,
+      "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+      "source": "NPR World",
+      "lang": "en"
+    },
+    {
+      "id": "prezydenckie-veto-a-wolnosc-slowa",
+      "category": "kraj",
+      "title": "Prezydent zawetował ustawę o sankcjach. W tle ostry spór o granice wolności słowa",
+      "hook": "Decyzja głowy państwa wywołała gorącą debatę na temat tego, gdzie kończy się bezpieczeństwo narodowe, a zaczyna cenzura.",
+      "paragraphs": [
+        "Polska scena polityczna ponownie rozgrzana do czerwoności po decyzji prezydenta o zawetowaniu kontrowersyjnej ustawy dotyczącej sankcji. Głównym argumentem przeciwko przyjętym przez rząd przepisom okazała się obawa przed naruszeniem fundamentów wolności wypowiedzi.",
+        "Krytycy projektu, wsparci przez prezydencką argumentację, wskazują, że proponowane narzędzia prawne mogłyby doprowadzić do sytuacji, w której państwo zyskuje zbyt wielką, uznaniową władzę nad obiegiem informacji w przestrzeni publicznej.",
+        "Zwolennicy przepisów argumentowali z kolei, że w obliczu współczesnych zagrożeń hybrydowych konieczne są nadzwyczajne środki ostrożności. Spór ten idealnie pokazuje, jak trudno w demokratycznym państwie zachować balans między ochroną obywateli a poszanowaniem praw obywatelskich."
+      ],
+      "read_time_min": 4,
+      "glossary": {
+        "Weto prezydenckie": "Prawo głowy państwa do wstrzymania wejścia w życie ustawy uchwalonej przez parlament i odesłania jej do ponownego rozpatrzenia."
+      },
+      "url": "https://notesfrompoland.com/2026/12/22/polish-president-vetoes-bill-on-russia-sanctions-citing-threat-to-free-speech/",
+      "source": "Notes from Poland",
+      "lang": "en"
+    },
+    {
+      "id": "jakie-naprawde-maja-byc-nasze-postanowienia",
+      "category": "ekologia",
+      "title": "Noworoczne postanowienia to za mało. Dlaczego na zdrowie wpływa też otoczenie?",
+      "hook": "Planujesz zmianę nawyków w nowym roku? Pamiętaj, że na Twoje samopoczucie wpływa znacznie więcej niż tylko silna wola.",
+      "paragraphs": [
+        "Zbliżający się koniec roku tradycyjnie sprzyja robieniu podsumowań i planowaniu hucznych zmian. Więcej ruchu, zdrowsza dieta, mniej czasu spędzonego przed ekranem smartfona – co dwanaście miesięcy obiecujemy sobie dokładnie to samo, licząc wyłącznie na własną determinację.",
+        "Eksperci zwracają jednak uwagę, że silna wola to tylko wierzchołek góry lodowej. Na to, jak długo żyjemy i jak dobrze się czujemy, ogromny wpływ ma środowisko zewnętrzne: jakość powietrza, którym oddychamy, poziom hałasu w miastach czy wszechobecne fale upałów.",
+        "Dlatego planując dbanie o siebie, warto spojrzeć na temat szerzej. Zamiast obarczać się całą odpowiedzialnością za ewentualny brak efektów, dobrze jest pamiętać, że realna dbałość o zdrowie wymaga też troski o planetę i warunki, w jakich funkcjonujemy."
+      ],
+      "read_time_min": 3,
+      "glossary": null,
+      "url": "https://smoglab.pl/co-z-tymi-postanowieniami-kilka-faktow-i-wskazowek-przed-2027/",
+      "source": "SmogLab",
+      "lang": "pl"
+    },
+    {
+      "id": "wielki-powrot-plyt-winylowych",
+      "category": "gospodarka",
+      "title": "Muzyka analogowa znów rządzi. Płyty winylowe bliskie pokonania kompaktów",
+      "hook": "W epoce wszechobecnego streamingu fizyczne nośniki przeżywają niesamowity renesans, a winyle dominują.",
+      "paragraphs": [
+        "Kto szukał dowodu na to, że moda lubi zataczać koło, powinien przyjrzeć się rynkowi muzycznemu. Sprzedaż płyt winylowych notuje wzrosty nieprzerwanie od niemal dwóch dekad, co jest fenomenem niespotykanym od czasów narodzin nowoczesnych list przebojów.",
+        "Eksperci szacują, że wyniki te pozwolą winylom ostatecznie wyprzedzić tradycyjne płyty CD jako najpopularniejszy fizyczny nośnik muzyczny – po raz pierwszy od lat 80. XX wieku. Mimo że muzyki słuchamy głównie z aplikacji w telefonie, melomani masowo wracają do rytuału nakładania igły na czarny krążek.",
+        "To zjawisko pokazuje, że w erze cyfrowej cyfrowej efemeryczności cenimy przedmioty namacalne, posiadające unikalną historię i dające zupełnie inne doświadczenie odsłuchu."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "Streaming": "Technologia przesyłania danych audio lub wideo w czasie rzeczywistym przez internet, bez konieczności pobierania plików na urządzenie."
+      },
+      "url": "https://www.theguardian.com/music/2026/dec/27/vinyl-revival-uk-record-sales-cds-music-format",
+      "source": "The Guardian Business",
+      "lang": "en"
+    }
+  ]
+}
