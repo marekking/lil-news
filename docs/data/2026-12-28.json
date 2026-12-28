@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-28",
+  "editorial_note": "Oto codzienna porcja inspiracji z całego świata – od kosmicznych asteroid i cyfrowych dylematów po naukowe zagadki.",
+  "articles": [
+    {
+      "id": "te-asteroidy-powinny-sie-rozleciec",
+      "category": "nauka",
+      "title": "Te asteroidy wirują tak szybko, że powinny się rozpaść. Dlaczego trzymają się w jednym kawałku?",
+      "hook": "Odkrycie tzw. superfast rotators rzuca nowe światło na to, z czego właściwie składają się obiekty w kosmosie.",
+      "paragraphs": [
+        "Astronomowie od dawna zakładali, że żadna duża asteroida nie może obracać się wokół własnej osi zbyt szybko. Siła odśrodkowa powinna z łatwością rozerwać obiekt, który nie jest litym skałopodobnym gigantem, lecz luźną stertą gruzu trzymaną razem jedynie przez słabą grawitację.",
+        "Tymczasem najnowsze obserwacje z Quanta Magazine ujawniają istnienie zupełnie nowej klasy ciał niebieskich, nazwanych superfast rotators. Obiekty te wirują w szalonym tempie, a mimo to nadal wędrują po kosmosie w jednym kawałku, całkowicie ignorując dotychczasowe modele fizyczne.",
+        "Naukowcy podejrzewają, że kluczem do tej zagadki jest wewnętrzna struktura asteroid, która może zawierać zaskakująco mocne, naturalne wiązania lub nietypowy skład chemiczny. To odkrycie zmusza astrofizyków do ponownego przemyślenia tego, jak formują się obiekty w naszym Układzie Słonecznym."
+      ],
+      "read_time_min": 4,
+      "glossary": {
+        "siła odśrodkowa": "Pozorna siła działająca na ciała poruszające się po okręgu, skierowana na zewnątrz toru ruchu."
+      },
+      "url": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
+      "source": "Quanta Magazine",
+      "lang": "en"
+    },
+    {
+      "id": "powrot-japonskiego-dumbphonea",
+      "category": "technologia",
+      "title": "Wraca najładniejszy dumbphone na rynku. Japoński Infobar Zero udowadnia, że mniej znaczy więcej",
+      "hook": "Podczas gdy smartfony stają się do siebie bliźniaczo podobne, japońska kultura designu przypomina, jak piękny może być prosty telefon.",
+      "paragraphs": [
+        "Masz czasem dość ciągłych powiadomień, algorytmów i ekranów zajmujących całą powierzchnię urządzenia? Nie jesteś w tym osamotniona. Na fali zmęczenia wszechobecnymi smartfonami na rynek wraca kultowa linia japońskich telefonów Infobar w nowej odsłonie o nazwie Zero.",
+        "To urządzenie to czysta nostalgia połączona z minimalistycznym designem w stylu wczesnych lat dwutysięcznych. Nie znajdziesz tu zaawansowanych aparatów z AI ani setek aplikacji rozpraszających uwagę – telefon ma służyć do dzwonienia, pisania wiadomości i po prostu cieszenia się chwilą bez ekranu.",
+        "Eksperci zauważają, że tzw. dumbphony przestają być jedynie ciekawostką dla hipsterów, a stają się realnym narzędziem cyfrowego detoksu dla młodego pokolenia, które szuka ratunku przed przebodźcowaniem."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "dumbphone": "Prosty telefon komórkowy o ograniczonych funkcjach, służący głównie do rozmów i SMS-ów, będący przeciwieństwem smartfona."
+      },
+      "url": "https://www.chip.pl/2026/12/dumbphone-infobar-zero-to-komorka-jak-dawniej",
+      "source": "Chip.pl",
+      "lang": "pl"
+    },
+    {
+      "id": "kolonializm-wiezy-dlugu",
+      "category": "swiat",
+      "title": "Czy kolonializm naprawdę się skończył? Nowa książka wskazuje na globalny system długów",
+      "hook": "Choć kraje uzyskały niepodległość dziesiątki lat temu, międzynarodowa gospodarka wciąż faworyzuje dawne imperia.",
+      "paragraphs": [
+        "Większość z nas uczy się na historii, że kolonializm dobiegł końca wraz z falą dekolonizacji w XX wieku. Nowa publikacja „Prisoners of Empire” autorstwa Amala Chatterjee stawia jednak tę tezę pod dużym znakiem zapytania, dowodząc, że dawne mocarstwa znalazły subtelniejszy sposób na utrzymanie globalnej dominacji.",
+        "Kluczem do tego mechanizmu stał się międzynarodowy system zadłużenia. Biedniejsze państwa globalnego Południa zaciągają pożyczki w międzynarodowych instytucjach, których zasady gry zostały napisane przez bogate kraje Zachodu. W efekcie gigantyczna część budżetów tych państw zamiast na rozwój edukacji czy infrastruktury, trafia na spłatę odsetek.",
+        "Autor argumentuje, że nierówności ekonomiczne nie wzięły się znikąd – zostały zaprogramowane w strukturze globalnego handlu, co uniemożliwia wielu państwom wyrwanie się z pułapki ubóstwa bez względu na to, jak ciężko pracują ich mieszkańcy."
+      ],
+      "read_time_min": 4,
+      "glossary": {
+        "globalne Południe": "Określenie używane w geopolityce i ekonomii na opisanie krajów rozwijających się, głównie w Azji, Afryce i Ameryce Łacińskiej."
+      },
+      "url": "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
+      "source": "The Guardian World",
+      "lang": "en"
+    },
+    {
+      "id": "polskie-startupy-2026-podsumowanie",
+      "category": "gospodarka",
+      "title": "Rok wielkich sukcesów i małych złudzeń. 7 trendów, które ukształtowały polskie startupy",
+      "hook": "Polski ekosystem technologiczny przestał gonić świat – teraz sam zaczyna dyktować warunki w wybranych niszach.",
+      "paragraphs": [
+        "Rok 2026 w polskim świecie startupowym przyniósł spore zmiany. Zamiast pompować miliony w projekty oparte wyłącznie na chwilowej modzie, inwestorzy zaczęli szukać realnej użyteczności, zwłaszcza w obszarze automatyzacji i sztucznej inteligencji.",
+        "Analizując minione dwanaście miesięcy, widać wyraźnie, że młode polskie firmy coraz śmielej radzą sobie na rynkach międzynarodowych. Sukcesy nie przychodzą jednak łatwo – rosnące koszty operacyjne i trudniejszy dostęp do finansowania wczesnofazowego sprawiły, że przetrwali tylko najlepsi.",
+        "Eksperti podkreślają, że polscy przedsiębiorcy coraz częściej stawiają na rozwiązania z pogranicza technologii i ekologii oraz tzw. software B2B, czyli narzędzia ułatwiające pracę innym firmom, co okazuje się znacznie bardziej odporne na rynkowe kryzysy."
+      ],
+      "read_time_min": 4,
+      "glossary": {
+        "B2B (Business-to-Business)": "Model biznesowy, w którym transakcje i usługi są świadczone pomiędzy przedsiębiorstwami, a nie bezpośrednio dla klientów indywidualnych."
+      },
+      "url": "https://mamstartup.pl/rok-wielkich-sukcesow-i-malych-zludzen-7-trendow-ktore-uksztaltowaly-polskie-startupy-w-2026-roku/",
+      "source": "MamStartup",
+      "lang": "pl"
+    },
+    {
+      "id": "tajemniczy-obiekt-nad-polska",
+      "category": "kraj",
+      "title": "Co dokładnie uderzyło w Polsce? Śledczy mają nową hipotezę dotyczącą bezzałogowego obiektu",
+      "hook": "Służby badają szczątki drona napędzanego silnikiem odrzutowym, który naruszył polską przestrzeń powietrzną.",
+      "paragraphs": [
+        "W ostatnich dniach grudnia polskie służby i eksperti wojskowi intensywnie analizują szczątki obiektu, który spadł na terytorium kraju, powodując uszkodzenia budynków. Z wstępnych ustaleń śledczych wynika, że nie była to zwykła amunicja krążąca, lecz zaawansowany, odrzutowy dron uderzeniowy wyposażony w głowicę bojową.",
+        "Incydent ten po raz kolejny postawił w stan gotowości systemy obronne oraz wywołał dyskusję o skuteczności monitorowania wschodniej granicy państwa w obliczu stale ewoluujących zagrożeń technologicznych na współczesnym polu walki.",
+        "Na szczęście w wyniku eksplozji nikt nie ucierpiał, ale sprawa pokazuje, jak bardzo skomplikowane i nieprzewidywalne stało się bezpieczeństwo w naszej części Europy."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "amunicja krążąca": "Typ bezzałogowego statku powietrznego (drona), który może przez dłuższy czas utrzymywać się w powietrzu nad obszarem walki, szukając celu."
+      },
+      "url": "https://notesfrompoland.com/2026/12/28/object-that-hit-poland-likely-russian-jet-powered-attack-drone-armed-with-warhead-say-investigators/",
+      "source": "Notes from Poland",
+      "lang": "en"
+    },
+    {
+      "id": "klimatyczne-podsumowanie-2026",
+      "category": "ekologia",
+      "title": "Rekordowe El Niño i bezlitosne upały. Tak wyglądało klimatyczne podsumowanie roku",
+      "hook": "Dane naukowe nie pozostawiają złudzeń – 2026 rok zapisał się jako jeden z najbardziej ekstremalnych w historii pomiarów.",
+      "paragraphs": [
+        "Portal Nauka o Klimacie opublikował podsumowanie mijającego roku, które potwierdza najgorsze obawy badaczy. Połączenie silnego zjawiska El Niño oraz globalnego ocieplenia napędzanego przez emisję gazów cieplarnianych doprowadziło do serii rekordów temperatury na całej planecie.",
+        "Mieszkańcy wielu regionów świata musieli mierzyć się z bezprecedensowymi falami upałów, suszami oraz nawalnymi deszczami, które paraliżowały całe miasta. Listopad i poprzednie miesiące roku regularnie biły historyczne anomalie temperaturowe, zbliżając Ziemię do niebezpiecznych punktów krytycznych.",
+        "Naukowcy przypominają, że bez natychmiastowych i drastycznych cięć emisji dwutlenku węgla, anomalie z 2026 roku wkrótce staną się naszą nową, przerażającą codziennością, a nie tylko wyjątkowym sezonem."
+      ],
+      "read_time_min": 4,
+      "glossary": {
+        "El Niño": "Naturalne zjawisko oceaniczno-meteorologiczne polegające na utrzymywaniu się wysokiej temperatury na powierzchni wody w równikowej części Pacyfiku."
+      },
+      "url": "https://naukaoklimacie.pl/aktualnosci/rekordowe-el-nino-i-fale-upalow-klimatyczne-podsumowanie-2026",
+      "source": "Nauka o Klimacie",
+      "lang": "pl"
+    },
+    {
+      "id": "fake-news-o-papiezu",
+      "category": "historia",
+      "title": "Papieża nie aresztowano. Sieć zalała fala bzdur, a trop prowadzi prosto do Wietnamu",
+      "hook": "Serwis Demagog rozmontowuje kolejną absurdalną teorię spiskową, która zyskała viralową popularność w mediach społecznościowych.",
+      "paragraphs": [
+        "Czy zdarzyło Ci się natknąć w feedzie na szokujący nagłówek informujący o rzekomym porwaniu lub aresztowaniu papieża? Jeśli tak, to padłaś ofiartą skoordynowanej dezinformacji, która w ostatnich dniach obiegła polski internet.",
+        "Jak ustalił serwis Demagog, zajmujący się weryfikacją faktów, informacja ta nie ma absolutnie żadnego pokrycia w rzeczywistości. Co ciekawe, korzenie tej bzdury wcale nie leżą w Polsce – tropy prowadzą aż do Wietnamu, skąd fałszywe materiały ruszyły w globalną podróż po algorytmach.",
+        "To doskonała lekcja krytycznego myślenia dla każdego użytkownika sieci. Zanim podasz dalej sensacyjny news, warto sprawdzić źródło i zastanowić się, czy dana rewelacja ma jakikolwiek sens w zderzeniu ze zdrowym rozsądkiem."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "dezinformacja": "Fałszywe informacje celowo tworzone i rozpowszechniane w celu wprowadzenia opinii publicznej w błąd lub wywołania chaosu."
+      },
+      "url": "https://demagog.org.pl/fake_news/papieza-nie-aresztowano-po-raz-kolejny-trop-prowadzi-do-wietnamu/",
+      "source": "Demagog",
+      "lang": "pl"
+    }
+  ]
+}
