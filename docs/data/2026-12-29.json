@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-29",
+  "editorial_note": "Oto poniedziałkowa porcja wiedzy, technologii i świata – idealna na zimowy reset przed nowym rokiem.",
+  "articles": [
+    {
+      "id": "rok-z-ai-w-matematyce",
+      "category": "nauka",
+      "title": "Sztuczna inteligencja tworzy nową matematykę. Czym jest „obca” logika?",
+      "hook": "Algorytmy AI przestały tylko rozwiązywać znane zadania i zaczęły generować zupełnie nowe koncepcje matematyczne, których ludzki umysł jeszcze nie w pełni rozumie.",
+      "paragraphs": [
+        "Rok 2026 mija pod znakiem rewolucji w matematyce napędzanej przez sztuczną inteligencję. Tradycyjne podejście do tej nauki opierało się na ludzkiej intuicji, krok po kroku prowadzącej od aksjomatów do skomplikowanych dowodów. Teraz algorytmy potrafią badać przestrzenie wielowymiarowe i struktury danych w sposób dla nas niedostępny.",
+        "Eksperci wskazują, że wyłania się tzw. „obca” matematyka. Oznacza to, że maszyny znajdują rozwiązania problemów, wykorzystując nieszablonowe ścieżki i powiązania między liczbami, których matematycy wcześniej nie dostrzegali. Dla czystej nauki to gigantyczny skok naprzód, ale też filozoficzne wyzwanie: jak zweryfikować poprawność dowodu, którego tok myślenia jest dla człowieka całkowicie nieintuicyjny?",
+        "Ta nowa rzeczywistość zmienia sposób, w jaki patrzymy na granice ludzkiego poznania. AI staje się nie tylko kalkulatorem, ale partnerem w badaniach fundamentalnych, otwierając drzwi do dziedzin fizyki i kryptografii, które do niedawna wydawały się poza naszym zasięgiem."
+      ],
+      "read_time_min": 5,
+      "glossary": {
+        "term": "Aksjomat",
+        "definition": "Zdanie przyjęte za prawdziwe bez dowodu, stanowiące punkt wyjścia dla systemu logicznego."
+      },
+      "url": "https://naukawpolsce.pl/aktualnosci/news%2C116518%2Crok-2026-rok-z-ai-w-matematyce-ekspert-wylania-sie-nowa-obca-matematyka",
+      "source": "Nauka w Polsce",
+      "lang": "pl"
+    },
+    {
+      "id": "zbudowal-procesor-tylko-do-dooma",
+      "category": "technologia",
+      "title": "Zbudował procesor wyłącznie po to, by uruchomić Dooma. I dał lekcję branży",
+      "hook": "W świecie dążącym do uniwersalizacji jeden inżynier udowodnił, że stworzenie dedykowanego układu dla kultowej gry z lat 90. potrafi obnażyć wady współczesnego projektowania sprzętu.",
+      "paragraphs": [
+        "Współczesna branża technologiczna przyzwyczaiła nas do potężnych, wielozadaniowych procesorów, które radzą sobie ze wszystkim – od skomplikowanych symulacji klimatycznych po algorytmy sztucznej inteligencji. Pewien niezależny twórca postanowił jednak pójść pod prąd i zaprojektował układ scalony zoptymalizowany pod kątem wykonywania dokładnie jednego zadania: płynnego uruchomienia legendarnej strzelanki Doom.",
+        "Projekt wymagał perfekcyjnego zrozumienia architektury komputerów i samej mechaniki gry. Zamiast marnować moc obliczeniową na uniwersalne systemy operacyjne, układ dedykowano wyłącznie operacjom graficznym i logice silnika gry. Efekt? Niezwykła wydajność i minimalne zużycie energii w urządzeniu o architekturze stworzonej od zera.",
+        "Eksperci podkreślają, że ten nietypowy eksperyment to ważna lekcja dla gigantów technologicznych. Pokazuje on, że wyspecjalizowany sprzęt potrafi osiągnąć spektakularne rezultaty tam, gdzie gigantyczne, uniwersalne molochy zaczynają się dusić."
+      ],
+      "read_time_min": 4,
+      "glossary": {
+        "term": "Architektura procesora",
+        "definition": "Układ i organizacja logiczna procesora, określająca m.in. jego instrukcje i sposób przetwarzania danych."
+      },
+      "url": "https://spidersweb.pl/2026/12/zbudowal-procesor-tylko-do-dooma.html",
+      "source": "Spider's Web",
+      "lang": "pl"
+    },
+    {
+      "id": "spinning-motorsport-w-south-africa",
+      "category": "swiat",
+      "title": "Od ulicznych gangów do narodowego sportu. Fenomen południowoafrykańskiego „spinningu”",
+      "hook": "W RPA niebezpieczny i widowiskowy taniec rozpędzonych aut stał się legalną dyscypliną, która przyciąga tłumy i zmienia oblicze lokalnej motoryzacji.",
+      "paragraphs": [
+        "Wyobraź sobie dym z palonych opon, ryk podkręconych silników i tłum reagujący na każdy niebezpieczny manewr. To nie scena z filmu akcji, lecz „spinning” – unikalna odmiana driftu, która podbija RPA. Kierowcy kręcą piruety, wyskakują z poruszających się pojazdów i wykonują akrobacje wokół własnych samochodów.",
+        "Historia tej dyscypliny jest jednak zaskakująca. Jeszcze do niedawna spinning był nielegalnym i ryzykownym zajęciem kojarzonym z półświatkiem i gangami Johannesburga. Młodzi ludzie uciekali przed policją, urządzając brawurowe popisy na obrzeżach miast. Z czasem jednak pasjonatów wsparły lokalne społeczności, przekształcając chaotyczne rajdy w bezpieczne, licencjonowane widowiska.",
+        "Dziś to pełnoprawny sport motorowy z trybunami, sponsorami i rzeszą fanów. Wydarzenie pokazuje, jak subkulturowe buntu mogą ewoluować w legalną rozrywkę, dającą młodym ludziom ujście dla energii i szansę na zawodową karierę."
+      ],
+      "read_time_min": 4,
+      "glossary": {
+        "term": "Drift",
+        "definition": "Technika jazdy polegająca na celowym wprowadzaniu samochodu w kontrolowany poślizg."
+      },
+      "url": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport",
+      "source": "The Guardian World",
+      "lang": "en"
+    },
+    {
+      "id": "finansowa-kondycja-polakow-koniec-roku",
+      "category": "gospodarka",
+      "title": "Co czwarty Polak kończy rok w gorszej sytuacji. Młodzi zmagają się z zupełnie innym problemem",
+      "hook": "Najnowsze dane o domowych budżetach pokazują, że inflacja i koszty życia mocno dają się we znaki, ale najmłodsi na rynku pracy mierzą się z nieco innymi wyzwaniami.",
+      "paragraphs": [
+        "Grudniowe analizy gospodarcze przynoszą refleksję nad stanem portfeli Polaków. Blisko 24 procent obywateli kończy rok w gorszej kondycji finansowej, niż go zaczynało, podczas gdy poprawę odczuła zaledwie co piąta osoba. Głównym winowajcą pozostają stale rosnące koszty życia, które zmuszają gospodarstwa domowe do zaciskania pasa.",
+        "Wydatki na codzienne zakupy i rachunki sprawiają, że wielu konsumentów rezygnuje z dodatkowych przyjemności, a niektórzy szukają ratunku w pożyczkach. Co ciekawe, największe niezadowolenie ze swojej sytuacji deklarują osoby w średnim wieku, które utrzymują rodziny i spłacają zobowiązania mieszkaniowe.",
+        "Z kolei młodzi ludzie wchodzący w dorosłość częściej zwracają uwagę na niestabilność rynku pracy, zmieniające się wymagania pracodawców oraz presję związaną z wejściem sztucznej inteligencji w sektory dotąd zarezerwowane dla absolwentów uczelni."
+      ],
+      "read_time_min": 4,
+      "glossary": {
+        "term": "Budżet domowy",
+        "definition": "Zestawienie dochodów i wydatków danej rodziny lub jednostki w określonym czasie."
+      },
+      "url": "https://300gospodarka.pl/news/co-czwarty-polak-konczy-rok-w-gorszej-sytuacji-mlodzi-zmagaja-sie-z-innym-problemem",
+      "source": "300Gospodarka",
+      "lang": "pl"
+    },
+    {
+      "id": "rosja-ostrzega-polske-i-rumunie",
+      "category": "kraj",
+      "title": "Napięcie wokół wschodniej flanki. Moskwa ostrzega Polskę i Rumunię przed niemieckimi radarami",
+      "hook": "Plany wzmocnienia obrony przeciwlotniczej w naszym regionie wywołują nerwową reakcję Kremla, który grozi, że nowe instalacje staną się priorytetowym celem.",
+      "paragraphs": [
+        "Władze w Moskwie oficjalnie skrytykowały plany rozmieszczenia w Polsce i Rumunii zaawansowanych systemów radarowych opartych na niemieckiej technologii. Według rosyjskiego MSZ kroki te rzekomo podważają stabilność strategiczną w Europie Wschodniej, a kraje goszczące instalacje automatycznie trafiają na listę potencjalnych celów wojskowych.",
+        "Eksperti ds. bezpieczeństwa wskazują jednak, że retoryka ta ma charakter czysto polityczny i ma na celu odstraszenie państw NATO od zacieśniania współpracy obronnej. Systemy wczesnego ostrzegania mają kluczowe znaczenie dla budowy wspólnej tarczy powietrznej nad Europą, szczególnie w obliczu trwającej wojny tuż za naszą wschodnią granicą.",
+        "Polska strona konsekwentnie realizuje program modernizacji armii, uznając rozbudowę obrony przeciwlotniczej za absolutny priorytet gwarantujący bezpieczeństwo państwa w niestabilnych czasach."
+      ],
+      "read_time_min": 4,
+      "glossary": {
+        "term": "Obrona przeciwlotnicza",
+        "definition": "System środków wojskowych przeznaczony do niszczenia obiektów napastnika w powietrzu."
+      },
+      "url": "https://notesfrompoland.com/2026/12/28/russian-warns-poland-and-romania-that-hosting-german-radars-would-make-them-first-targets/",
+      "source": "Notes from Poland",
+      "lang": "en"
+    },
+    {
+      "id": "toksyczny-szampan-prosecco-srodowisko",
+      "category": "ekologia",
+      "title": "Ekologiczna cena bąbelków. Jak produkcja prosecco niszczy środowisko i zdrowie",
+      "hook": "Sylwestrowe toasty włoskim winem musującym mogą mieć drugie, mroczne oblicze związane z intensywnym rolnictwem i chemią w regionie Veneto.",
+      "paragraphs": [
+        "Wraz z końcem roku rośnie globalny popyt na prosecco – lekkie, włoskie wino musujące, które stało się symbolem hucznych imprez. Mało kto zastanawia się jednak nad tym, jaki ślad ekologiczny zostawia po sobie każda otwarta butelka z malowniczych wzgórz Valdobbiadene.",
+        "Intensywna uprawa winorośli na monokulturowych plantacjach wymaga stosowania ogromnych ilości pestycydów i herbicydów. Chemikalia te spływają do wód gruntowych, niszcząc lokalne ekosystemy i zagrażając zdrowiu mieszkańców oraz samych rolników. Dodatkowo, wyrównywanie stromych stoków pod uprawy prowadzi do erozji gleby i niszczenia naturalnego krajobrazu.",
+        "Ekolodzy apelują o umiar i zmianę praktyk rolniczych w regionie, wskazując, że tradycyjne winiarstwo nie musi opierać się na niszczeniu przyrody. Świadome wybory konsumenckie mogą zmusić producentów do inwestowania w rolnictwo ekologiczne."
+      ],
+      "read_time_min": 4,
+      "glossary": {
+        "term": "Monokultura",
+        "definition": "Uprawa jednego gatunku roślin na tym samym polu przez wiele lat, co wyjaławia glebę i sprzyja szkodnikom."
+      },
+      "url": "https://smoglab.pl/toksyczny-szampan-jak-prosecco-rujnuje-srodowisko-i-zdrowie/",
+      "source": "SmogLab",
+      "lang": "pl"
+    },
+    {
+      "id": "przymusowa-sterylizacja-ozn-w-europie",
+      "category": "swiat",
+      "title": "Mroczny sekret Europy. W wielu krajach wciąż przymusowo sterylizuje się osoby z niepełnosprawnościami",
+      "hook": "Mimo powszechnego mówienia o prawach człowieka, w europejskich państwach wciąż dochodzi do dramatycznych praktyk pozbawiania ludzi prawa do rodzicielstwa.",
+      "paragraphs": [
+        "Współczesna Europa chętnie mianuje się ostoją praw człowieka i równości, jednak w jej systemach prawnych wciąż istnieją luki pozwalające na drusze nadużycia. Jednym z nich jest przymusowa lub niedostatecznie skonsultowana sterylizacja osób z niepełnosprawnościami intelektualnymi i fizycznymi.",
+        "Przedstawiciele organizacji międzynarodowych alarmują, że tysiące osób wciąż są pozbawiane prawa do decydowania o własnym ciele i płodności w imię przestarzałych norm medycznych oraz wygody opiekunów. Praktyka ta często opiera się na stygmatyzacji i założeniu, że osoby z niepełnosprawnościami nie mogą być dobrymi rodzicami.",
+        "Eksperti domagają się natychmiastowej zmiany prawa na poziomie Unii Europejskiej i wprowadzenia bezwzględnego zakazu takich zabiegów bez świadomej zgody samej osoby zainteresowanej, przypominając, że prawa reprodukcyjne przysługują każdemu bez wyjątku."
+      ],
+      "read_time_min": 5,
+      "glossary": {
+        "term": "Prawa reprodukcyjne",
+        "definition": "Prawa człowieka obejmujące wolność decydowania o własnym ciele, zdrowiu seksualnym i planowaniu rodziny."
+      },
+      "url": "https://oko.press/w-europie-wciaz-przymusowo-sterylizuje-sie-ozn-czas-z-tym-skonczyc",
+      "source": "OKO.press",
+      "lang": "pl"
+    }
+  ]
+}
