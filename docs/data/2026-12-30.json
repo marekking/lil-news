@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-30",
+  "editorial_note": "Złap oddech przed końcem roku i sprawdź siódemkę tematów, które naprawdę poszerzą Twoje horyzonty.",
+  "articles": [
+    {
+      "id": "obalone-hipotezy-w-informatyce",
+      "category": "nauka",
+      "title": "Wielka hipoteza informatyki obalona. Naukowcy są w szoku",
+      "hook": "Jeden z fundamentów nowoczesnej informatyki teoretycznej właśnie legł w gruzach, zmieniając nasze rozumienie tego, co komputery mogą obliczyć.",
+      "paragraphs": [
+        "W świecie nauki o algorytmach doszło do wydarzenia, które całkowicie wstrząsnęło badaczami. Udało się obalić flagową hipotezę blisko związaną z jednym z najsłynniejszych nierozwiązanych problemów matematycznych – problemem P versus NP.",
+        "Przez lata informatycy opierali swoje modele na pewnych założeniach dotyczących stopnia trudności skomplikowanych problemów obliczeniowych. Nowy wynik dowodzi jednak, że wiele z tych założeń było błędnych.",
+        "To odkrycie pokazuje, że granice między tym, co komputer może zrobić łatwo, a tym, co jest praktycznie niemożliwe do policzenia, mogą wyglądać zupełnie inaczej, niż dotychczas sądzono."
+      ],
+      "read_time_min": 4,
+      "glossary": {
+        "P versus NP": "Jeden z najważniejszych problemów millennium w informatyce, dotyczący tego, czy każdy problem, którego rozwiązanie da się szybko sprawdzić, da się też szybko rozwiązać."
+      },
+      "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+      "source": "Quanta Magazine",
+      "lang": "en"
+    },
+    {
+      "id": "czolg-m1e3-abrams-bez-ludzi-w-wiezy",
+      "category": "technologia",
+      "title": "Nowy Abrams zmienia rules of the game. W jego wieży nie ma ani jednego człowieka",
+      "hook": "Armia przyszłości staje się faktem — amerykański czołg nowej generacji całkowicie zmienia rolę załogi na polu walki.",
+      "paragraphs": [
+        "Projekt modernizacji legendarnych czołgów Abrams wchodzi w zupełnie nową erę. Wersja M1e3 przynosi rewolucyjną zmianę konstrukcyjną: tradycyjna, ciężka wieża z miejscem dla ludzi odchodzi do lamusa.",
+        "Zamiast tego cała załoga została przeniesiona do opancerzonego kadłuba, a bezzałogowa wieża zyskała automatyczny system ładowania amunicji i zaawansowane czujniki.",
+        "Dzięki temu czołg jest lżejszy, trudniejszy do wykrycia, a co najważniejsze — znacznie bezpieczniejszy dla żołnierzy, którzy kierują nim z bardziej osłoniętego miejsca."
+      ],
+      "read_time_min": 3,
+      "glossary": null,
+      "url": "https://spidersweb.pl/2026/12/czolg-m1e3-abrams.html",
+      "source": "Spider's Web",
+      "lang": "pl"
+    },
+    {
+      "id": "onz-potpiera-ataki-usa-na-kube",
+      "category": "swiat",
+      "title": "ONZ potępia ataki na Kubę, a w Miami trwają wielkie świętowania",
+      "hook": "Międzynarodowa dyplomacja wrze po amerykańskich nalotach, pokazując gigantyczną przepaść między prawem międzynarodowym a nastrojami politycznymi emigracji.",
+      "paragraphs": [
+        "Sytuacja wokół Kuby stała się jednym z najbardziej zapalnych punktów na mapie świata. Sekretarz generalny ONZ ostro skrytykował amerykańskie uderzenia militarne, uznając je za złamanie prawa międzynarodowego.",
+        "Zupełnie inaczej wygląda to jednak na ulicach Miami na Florydzie, gdzie liczna społeczność kubańskich emigrantów wyszła świętować, upatrując w działaniach Waszantungu szansę na upadek wieloletniego reżimu.",
+        "Sprawa wywołała lawinę pytań o stabilność regionu, bezpieczeństwo morskich szlaków energetycznych oraz o to, jak potoczą się dalsze relacje na linii USA–Hawana."
+      ],
+      "read_time_min": 4,
+      "glossary": null,
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
+      "source": "NPR World",
+      "lang": "en"
+    },
+    {
+      "id": "ue-chce-konca-taniego-importu",
+      "category": "gospodarka",
+      "title": "Unia Europejska szykuje koniec taniego importu. Kto na tym zyska?",
+      "hook": "Nowe unijne przepisy mają uderzyć w masowy napływ tanich, niespełniających norm towarów z zagranicy, otwierając szansę dla lokalnych e-sklepów.",
+      "paragraphs": [
+        "Komisja Europejska przedstawiła projekt przepisów o nazwie European Product Act. Ich głównym celem jest uporządkowanie rynku i ukrócenie praktyk polegających na zalewaniu Europy produktami, które nie przeszły rygorystycznych testów bezpieczeństwa.",
+        "Dla konsumentów może to oznaczać zmianę nawyków zakupowych i delikatny wzrost cen najtańszych gadżetów zamawianych z azjatyckich platform.",
+        "Z drugiej strony, polskie małe i średnie sklepy internetowe zyskają równe szanse w konkurencji z gigantami, co ma pomóc im w śmielszej ekspansji na rynki zagraniczne."
+      ],
+      "read_time_min": 4,
+      "glossary": {
+        "European Product Act": "Projekt unijnych regulacji mających na celu ujednolicenie i zaostrzenie zasad wprowadzania produktów na wspólny rynek."
+      },
+      "url": "https://300gospodarka.pl/news/ue-chce-skonczyc-z-tanim-importem-polskie-sklepy-internetowe-moga-na-tym-zyskac",
+      "source": "300Gospodarka",
+      "lang": "pl"
+    },
+    {
+      "id": "grafika-ai-w-polskich-mediach",
+      "category": "kraj",
+      "title": "Sztuczna inteligencja znowu oszukała polskie media. Kolejna wpadka z fałszywym obrazem",
+      "hook": "Wiodące redakcje w Polsce opublikowały grafikę wygenerowaną przez AI jako dowód w sprawie ataków na Kubę, udowadniając, że wciąż raczkujemy w cyfrowej weryfikacji.",
+      "paragraphs": [
+        "Wpisywanie w wyszukiwarki pierwszego lepszego obrazka i oznaczanie go jako autentycznej ilustracji wydarzeń z frontu to błąd, który powtarza się z żelazną regularnością. Tym razem w pułapkę wpadły m.in. TVN24, Fakt czy Radio ZET.",
+        "Zamiast prawdziwych zdjęć z Kuby, w serwisach informacyjnych pojawiły się grafiki wygenerowane przez sztuczną inteligencję, które zawierały charakterystyczne, nienaturalne zniekształcenia łatwe do wykrycia przez uważnego obserwatora.",
+        "Eksperti od fact-checkingu alarmują, że w dobie generatywnej AI tradycyjne media muszą radykalnie zmienić procedury sprawdzania źródeł, bo dezinformacja rozchodzi się szybciej niż kiedykolwiek."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "Fact-checking": "Rzetelna weryfikacja faktów i sprawdzanie prawdziwości informacji pojawiających się w mediach i internecie."
+      },
+      "url": "https://demagog.org.pl/fake_news/grafika-ai-z-ataku-na-kube-polskie-media-nie-wyciagnely-wnioskow/",
+      "source": "Demagog",
+      "lang": "pl"
+    },
+    {
+      "id": "listopad-bija-kolejny-rekord-temperatury",
+      "category": "ekologia",
+      "title": "Kolejny miesiąc, kolejny rekord. Listopad zapisał się w czarnej historii klimatu",
+      "hook": "Dane z unijnego obserwatorium nie pozostawiają złudzeń — globalne temperatury wciąż szybują w górę w alarmującym tempie.",
+      "paragraphs": [
+        "Naukowcy zajmujący się klimatem podsumowali dane z kolejnego miesiąca i wyniki są jednoznaczne: listopad przyniósł nowe rekordy globalnych anomalii temperaturowych.",
+        "Analizy oparte na europejskim systemie reanalizy ERA5 pokazują, że długoterminowy trend ocieplenia nie zwalnia, a mroźne zimy, jakie pamiętamy z dawnych lat, stają się statystycznym wyjątkiem.",
+        "Dla ekologów to kolejny argument w dyskusji o konieczności natychmiastowego cięcia emisji gazów cieplarnianych, zanim skutki ekstremalnych zjawisk pogody staną się nieodwracalne."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "Anomalia temperaturowa": "Odchylenie aktualnej temperatury od średniej wieloletniej dla danego regionu lub całej planety."
+      },
+      "url": "https://naukaoklimacie.pl/wykres-na-dzis/anomalie-miesiecznej-temperatury-globalnej-listopad-bije-kolejny-rekord",
+      "source": "Nauka o Klimacie",
+      "lang": "pl"
+    },
+    {
+      "id": "smierc-philomena-lee-historia-z-filmu",
+      "category": "historia",
+      "title": "Odeszła Philomena Lee. Jej desperackie poszukiwania porwanego syna poruszyły świat",
+      "hook": "Kobieta, której dramatyczna walka o odzyskanie dziecka sprzedanego przez zakonnice stała się kanwą oscarowego filmu, zmarła w wieku 93 lat.",
+      "paragraphs": [
+        "Wiadomość o śmierci Philomena Lee poruszyła ludzi na całym świecie. W latach 50. XX wieku w Irlandii została zmuszona przez katolickie zakonnice do oddania swojego trzyletniego syna Anthony'ego, którego bez jej zgody sprzedano bogatej amerykańskiej rodzinie.",
+        "Przez dziesięciolecia ukrywała ten bolesny sekret, aż w końcu postanowiła odnaleźć dziecko. Jej historia stała się fundamentem głośnej książki oraz nominowanego do Oscara filmu z Judi Dench w roli głównej.",
+        "Philomena do końca życia pozostała symbolem niezłomności i rzeczniką tysięcy matek, które w tamtym okresie padły ofiarą okrutnego systemowego procederu."
+      ],
+      "read_time_min": 4,
+      "glossary": null,
+      "url": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
+      "source": "The Guardian Europe",
+      "lang": "en"
+    }
+  ]
+}
