@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-31",
+  "editorial_note": "Oto zestawienie siedmiu fascynujących tematów na dziś – od nauki i ekologii po technologię, które pomogą Ci spojrzeć na świat szerzej.",
+  "articles": [
+    {
+      "id": "czy-noworoczne-postanowienia-dzialaja",
+      "category": "nauka",
+      "title": "Czy noworoczne postanowienia naprawdę mają sens?",
+      "hook": "Większość z nas uważa, że noworoczne cele szybko lądują w koszu, ale najnowsze badania naukowców pokazują coś zupełnie innego.",
+      "paragraphs": [
+        "Powszechnie panuje przekonanie, że noworoczne postanowienia to czysta utopia, a nasza determinacja znika zazwyczaj już w połowie stycznia. Nowe badania naukowe rzucają jednak zupełnie inne światło na to zjawisko i dają zaskakujące wyniki.",
+        "W trwającym rok badaniu blisko sześćdziesiąt procent uczestników zadeklarowało, że wciąż trzyma się swoich celów. Okazuje się, że tradycyjne, sztywne poradniki dotyczące planowania mają mniejsze znaczenie, niż dotychczas sądzono.",
+        "Kluczem do sukcesu okazuje się elastyczne podejście i nastawienie na długoterminowy proces, a nie natychmiastowe efekty. Czasami małe, codzienne korekty kursu dają znacznie lepsze rezultaty niż rewolucyjne zmiany stylu życia z dnia na dzień."
+      ],
+      "read_time_min": 3,
+      "glossary": null,
+      "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
+      "source": "ScienceDaily",
+      "lang": "en"
+    },
+    {
+      "id": "krol-lodzi-gra-o-golabku",
+      "category": "technologia",
+      "title": "W tej grze wcielasz się w gołębia nad Łodzią i gracze są zachwyceni",
+      "hook": "Nietypowa gra komputerowa pozwala spojrzeć na polskie miasto z zupełnie nowej perspektywy – lecąc nisko nad ziemią jako ptak.",
+      "paragraphs": [
+        "Rynek gier wideo pełen jest gigantycznych produkcji z otwartym światem, ale czasami największą furorę robią małe, oryginalne pomysły. Tak jest w przypadku nowej gry, w której gracz steruje gołębiem latającym nad wiernie odwzorowaną Łodzią.",
+        "Twórcy postawili na realizm w absurdalnym wydaniu, co niezwykle wciągnęło społeczność graczy. Przemierzanie miejskiej dżungli z perspektywy miejskiego ptaka daje poczucie niespotykanej dotąd swobody i humoru.",
+        "To doskonały dowód na to, że branżą technologiczna i twórcy niezależni wciąż potrafią zaskakiwać świeżymi koncepcjami, które dalekie są od schematycznych hitów AAA."
+      ],
+      "read_time_min": 3,
+      "glossary": null,
+      "url": "https://spidersweb.pl/2026/12/krol-lodzi-gra-golab.html",
+      "source": "Spider's Web",
+      "lang": "pl"
+    },
+    {
+      "id": "zmierzch-hegemonii-anc-w-afryce-poludniowej",
+      "category": "swiat",
+      "title": "Koniec pewnej epokowej potęgi politycznej w RPA",
+      "hook": "Afrykański Kongres Narodowy, który rządził krajem przez trzy dekady od upadku apartheidu, traci poparcie z powodu kryzysu usług publicznych.",
+      "paragraphs": [
+        "Po trzydziestu latach niepodzielnych rządów polityczna dominacja ANC w Republice Południowej Afryki zaczyna poważnie słabnąć. Mieszkańcy kraju mają coraz większy żal do władz za narastające problemy z infrastrukturą.",
+        "W wielu regionach państwa obywatele zmagają się z regularnymi przerwami w dostawie prądu, brakiem wody oraz zaniedbanymi drogami, co bezpośrednio przekłada się na wyniki wyborcze partii.",
+        "Choć ugrupowanie przygotowuje się do wyboru nowego lidera, analitycy zauważają, że bez głębokich i szybkich reform dawny ruch wyzwoleńczy może bezpowrotnie stracić władzę na rzecz nowej fali politycznej."
+      ],
+      "read_time_min": 4,
+      "glossary": {
+        "term": "Apartheid",
+        "definition": "System rasowej segregacji i dyskryminacji, który oficjalnie panował w RPA do początku lat 90. XX wieku."
+      },
+      "url": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading",
+      "source": "The Guardian World",
+      "lang": "en"
+    },
+    {
+      "id": "polski-startup-walczy-z-wadami-serca-noworodkow",
+      "category": "gospodarka",
+      "title": "Sztuczna inteligencja z Polski może uratować życie noworodków",
+      "hook": "Innowacyjny polski startup tworzy system wspierający wczesne wykrywanie groźnych wad serca u najmłodszych pacjentów.",
+      "paragraphs": [
+        "Wrodzone wady serca stanowią jedną z najtrudniejszych diagnoz w medycynie dziecięcej i są drugą najczęstszą przyczyną śmierci noworodków. Niestety, obecna wykrywalność tych schorzeń w standardowych badaniach przesiewowych bywa bardzo niska i często nie przekracza połowy przypadków.",
+        "Naprzeciw temu problemowi wychodzi polski startup Ultra Echo Scan, który wykorzystuje algorytmy sztucznej inteligencji do wsparcia lekarzy w dokładniejszej i szybszej diagnostyce.",
+        "Rozwiązanie ma szansę zrewolucjonizować rynek medyczny na całym świecie, ułatwiając dostęp do specjalistycznych badań tam, gdzie brakuje doświadczonych kardiologów dziecięcych."
+      ],
+      "read_time_min": 4,
+      "glossary": {
+        "term": "Badania przesiewowe",
+        "definition": "Proste i bezpieczne badania wykonywane u osób bez objawów choroby w celu jej wczesnego wykrycia."
+      },
+      "url": "https://mamstartup.pl/ai-moze-pomoc-wykrywac-wady-serca-u-noworodkow-polski-startup-ultra-echo-scan-chce-zmienic-diagnostyke-na-calym-swiecie/",
+      "source": "MamStartup",
+      "lang": "pl"
+    },
+    {
+      "id": "demagog-podsumowuje-rok-dezinformacji",
+      "category": "kraj",
+      "title": "Ile razy politycy mijali się z prawdą w minionym roku?",
+      "hook": "Organizacje fact-checkingowe podsumowały dwanaście miesięcy walki z fałszywymi informacjami w polskiej przestrzeni publicznej.",
+      "paragraphs": [
+        "Rok 2026 upłynął pod znakiem intensywnej pracy fact-checkerów, którzy na bieżąco analizowali wypowiedzi osób publicznych, polityków oraz viralowe treści krążące w sieci.",
+        "Z opublikowanego raportu wynika, że zaledwie ułamek weryfikowanych wypowiedzi politycznych okazał się w pełni rzetelny. Reszta wymagała sprostowań lub zawierała elementy manipulacji i dezinformacji.",
+        "Eksperti podkreślają, że umiejętność krytycznego myślenia oraz sprawdzania źródeł staje się dziś absolutnie podstawową kompetencją każdego świadomego obywatela w świecie cyfrowych mediów."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "term": "Fact-checking",
+        "definition": "Proces weryfikacji faktów i sprawdzania prawdziwości twierdzeń pojawiających się w mediach lub wypowiedziach publicznych."
+      },
+      "url": "https://demagog.org.pl/analizy_i_raporty/demagog-w-liczbach-ile-razy-politycy-mijali-sie-z-prawda-w-2026-roku/",
+      "source": "Demagog",
+      "lang": "pl"
+    },
+    {
+      "id": "wieczne-chemikalia-w-winie",
+      "category": "ekologia",
+      "title": "Niepokojące odkrycie: w popularnym winie przybywa „wiecznych chemikaliów”",
+      "hook": "Badacze przeanalizowali roczniki win sprzed lat i odkryli drastyczny wzrost stężenia substancji, które praktycznie nie rozpadają się w środowisku.",
+      "paragraphs": [
+        "Substancje znane jako PFAS, czyli tzw. wieczne chemikalia, od lat budzą niepokój naukowców ze względu na swoją niezwykłą trwałość i zdolność do kumulowania się w przyrodzie oraz ludzkim organizmie.",
+        "Nowe analizy próbek wina z różnych lat pokazały alarmujący trend. Podczas gdy w butelkach sprzed 1988 roku zanieczyszczeń tych praktycznie nie było, w rocznikach z ostatnich lat ich stężenie drastycznie wzrosło.",
+        "Problem dotyczy nie tylko alkoholu, ale również podstawowych produktów żywnościowych, co zmusza unijnych regulatorów do zaostrzania przepisów dotyczących ochrony zdrowia i środowiska."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "term": "PFAS",
+        "definition": "Grupa syntetycznych związków chemicznych, które są niezwykle odporne na wysokie temperatury i rozad pad, przez co latami zalegają w ekosystemach."
+      },
+      "url": "https://smoglab.pl/toast-z-wiecznymi-chemikaliami-w-winie-przybywa-ich-z-roku-na-rok/",
+      "source": "SmogLab",
+      "lang": "pl"
+    },
+    {
+      "id": "europejski-pomnik-totalitaryzmu-w-brukseli",
+      "category": "historia",
+      "title": "Europie bliżej do upamiętnienia ofiar totalitaryzmów",
+      "hook": "W sercu Brukseli ma powstać miejsce pamięci przypominające o milionach ofiar reżimów XX wieku.",
+      "paragraphs": [
+        "W dynamicznym pejzażu Brukseli, niedaleko budynków Parlamentu Europejskiego, coraz realniejsze staje się powstanie monumentalnego miejsca pamięci poświęconego ofiarom totalitaryzmów w Europie.",
+        "Projekt ma połączyć refleksję nad mroczną historią kontynentu z edukacją młodszych pokoleń, dla których wydarzenia te stają się coraz bardziej odległą przeszłością.",
+        "Inicjatywa opiera się na osobistych historiach, takich jak poruszające listy pisane przez więźniów politycznych przed egzekucją, co nadaje projektowi niezwykle emocjonalny i uniwersalny wymiar."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "term": "Totalitaryzm",
+        "definition": "System polityczny, w którym państwo kontroluje absolutnie wszystkie dziedziny życia obywateli, nie tolerując żadnej opozycji."
+      },
+      "url": "https://www.theguardian.com/world/2026/dec/31/never-break-love-into-crumbs-an-extraordinary-letter-from-a-mother-to-her-daughter-on-the-eve-of-her-execution",
+      "source": "The Guardian Europe",
+      "lang": "en"
+    }
+  ]
+}
