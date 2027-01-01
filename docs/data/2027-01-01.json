@@ -1,0 +1,136 @@
+{
+  "date": "2027-01-01",
+  "editorial_note": "Nowy rok witamy mocną siódemką tematów — od kosmicznych technologii i sekretów przyrody po geopolitykę i ekologię, bez nudy i trudnego żargonu.",
+  "articles": [
+    {
+      "id": "truskawkowe-liscie-przeciw-parkinsonowi",
+      "category": "nauka",
+      "title": "Liście truskawek nową bronią w walce z chorobą Parkinsona?",
+      "hook": "Okazuje się, że niepozorne odpady z krzaczków truskawek mogą skrywać klucz do ochrony ludzkiego mózgu.",
+      "paragraphs": [
+        "Naukowcy od dawna badają substancje pochodzenia roślinnego pod kątem ich właściwości leczniczych. Z najnowszych badań wynika, że liście truskawek zawierają znacznie więcej antyoksydacyjnych polifenoli niż same owoce, którymi zajadamy się latem. To właśnie te związki chemiczne mogą odgrywać kluczową rolę w ochronie komórek mózgowych przed uszkodzeniami.",
+        "W testach laboratoryjnych przeprowadzonych na myszach z objawami przypominającymi chorobę Parkinsona, ekstrakt z liści truskawek przyniósł zaskakująco dobre rezultaty. Zwierzęta po podaniu preparatu wykazywały poprawę koordynacji ruchowej, a badania tkanki nerwowej wykazały mniejsze uszkodzenia komórek.",
+        "Choć do testów na ludzih jeszcze daleka droga, odkrycie to pokazuje, jak wielki potencjał medyczny drzemie w rzeczach, które na co dzień uznajemy za bezużyteczne odpadki rolnicze."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "term": "Polifenole",
+        "definition": "Naturalne związki chemiczne występujące w roślinach, które działają jako silne przeciwutleniacze, chroniąc komórki przed starzeniem i uszkodzeniami."
+      },
+      "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
+      "source": "ScienceDaily",
+      "lang": "en"
+    },
+    {
+      "id": "trump-tajwan-wojna-chipowa",
+      "category": "technologia",
+      "title": "Wojna o chipy: Donald Trump ostrzega przed konfliktem, sam eskaluje napięcie",
+      "hook": "Światowa gospodarka wisi na włosku z powodu malutkich układów scalonych, bez których nie ruszy żaden nowoczesny gadżet.",
+      "paragraphs": [
+        "Półprzewodniki, czyli popularne chipy, to obecnie najważniejszy zasób strategiczny na świecie. Znajdują się wszędzie — od smartfonów w naszych kieszeniach, przez samochody, aż po zaawansowane systemy sztucznej inteligencji i wojskowy sprzęt.",
+        "Większość najbardziej zaawansowanych procesorów na Ziemi powstaje w jednej fabryce na Tajwanie. Taka koncentracja produkcji w regionie o napiętej sytuacji geopolitycznej sprawia, że politycy w Waszyngtonie i Pekinie grają o bardzo wysoką stawkę.",
+        "Donald Trump otwarcie ostrzega, że walka o dominację technologiczną może doprowadzić do globalnego konfliktu. Jednocześnie amerykańska administracja podejmuje kolejne kroki, które zacieśniają pętlę wokół chińskiego przemysłu technologicznego, napędzając spiralę wzajemnych nieufności."
+      ],
+      "read_time_min": 4,
+      "glossary": {
+        "term": "Półprzewodnik",
+        "definition": "Materiał (najczęściej krzem), z którego buduje się mikroprocesory stanowiące 'mózg' każdego urządzenia elektronicznego."
+      },
+      "url": "https://spidersweb.pl/2027/01/trump-tajwan-chiny-wojna-procesory.html",
+      "source": "Spider's Web",
+      "lang": "pl"
+    },
+    {
+      "id": "koniec-z-rosyjskim-lng-w-ue",
+      "category": "swiat",
+      "title": "Europa zamyka kurek. Koniec z importem rosyjskiego gazu skroplonego",
+      "hook": "Unia Europejska robi kolejny zdecydowany krok, by odciąć Kreml od funduszy finansujących wojnę.",
+      "paragraphs": [
+        "Od początku Nowego Roku w całej Unii Europejskiej wchodzi w życie całkowity zakaz importu rosyjskiego skroplonego gazu ziemnego, czyli LNG. Przez lata surowce energetyczne z Rosji stanowiły jedno z najważniejszych źródeł dochodów tamtejszego budżetu.",
+        "Choć państwa członkowskie już wcześniej drastycznie ograniczyły zakup gazu przesyłanego rurociągami, wersja transportowana drogą morską w specjalnych zbiornikowcach wciąż znajdowała nabywców. Nowe regulacje ostatecznie zamykają tę furtkę.",
+        "Transformacja energetyczna Starego Kontynentu nie jest łatwa ani tania, ale unijni liderzy konsekwentnie dążą do pełnego uniezależnienia się od surowców z Rosji, zmieniając globalną mapę handlu energią."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "term": "LNG",
+        "definition": "Gaz ziemny schłodzony do temperatury około -162°C, w wyniku czego zmienia stan skupienia na ciekły, co ułatwia jego transport statkami na duże odległości."
+      },
+      "url": "https://oko.press/na-zywo/na-zywo-relacja/koniec-z-rosyjskim-lng-w-ue-europa-odcina-kolejne-zrodlo-finansowania-wojny-putina",
+      "source": "OKO.press",
+      "lang": "pl"
+    },
+    {
+      "id": "polacy-chca-oszczedzals-w-2027",
+      "category": "gospodarka",
+      "title": "Zaciskanie pasa w Nowym Roku. Jak Polacy planują swoje finanse?",
+      "hook": "Wchodzimy w 2027 rok z portfelami trzymanymi krócej na wodzy i dużą dozą finansowej ostrożności.",
+      "paragraphs": [
+        "Z najnowszych badań opinii publicznej wynika, że aż 43 procent Polaków zamierza w nowym roku ostro przykręcić kurki z wydatkami i ograniczyć impulsywne zakupy. Inflacja i niepewna sytuacja sprawiają, że domowe budżety wymagają dokładniejszego planowania.",
+        "Mimo dobrych chęci oszczędzania, rzeczywistość bywa skomplikowana. Zaledwie co dziesiąty ankietowany deklaruje, że w najbliższym czasie uda mu się całkowicie spłacić zaległe długi. Co czwarty Polak obawia się pogorszenia swojej sytuacji materialnej.",
+        "Optymistów wierzących w poprawę finansów jest niewielu — zaledwie 17 procent. Większość woli dmuchać na zimne, rezygnując z niepotrzebnych zachcianek na rzecz finansowego bezpieczeństwa."
+      ],
+      "read_time_min": 3,
+      "glossary": null,
+      "url": "https://300gospodarka.pl/news/polacy-chca-wydawac-mniej-z-odkladaniem-pieniedzy-jest-jednak-pewien-problem",
+      "source": "300Gospodarka",
+      "lang": "pl"
+    },
+    {
+      "id": "wyrok-w-sprawie-szczepien-kalisz",
+      "category": "kraj",
+      "title": "Sąd w Kaliszu orzeka ws. powikłań poszczepiennych. Eksperci studzą emocje",
+      "hook": "Nieprawomocny wyrok polskiego sądu wywołał burzę w internecie, ale specjaliści przypominają, co naprawdę mówią fakty medyczne.",
+      "paragraphs": [
+        "W mediach społecznościowych głośno zrobiło się o orzeczeniu Sądu Okręgowego w Kaliszu, który uznał, że Skarb Państwa ponosi odpowiedzialność za poważne powikłania neurologiczne kobiety po przyjęciu szczepionki przeciwko COVID-19.",
+        "Warto pamiętać, że wyrok jest wstępny i nieprawomocny, co oznacza, że sprawa będzie miała swój dalszy ciąg w instancjach wyższych. Organizacje fact-checkingowe zwracają jednak uwagę, że w uzasadnieniu sędzi pojawiło się wiele tez niezgodnych z aktualną wiedzą medyczną.",
+        "Temat szczepień wciąż budzi ogromne emocje i bywa polem do szerzenia dezinformacji. Eksperci apelują, by w ocenie takich spraw opierać się na badaniach naukowych, a nie sensacyjnych nagłówkach."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "term": "Wyrok nieprawomocny",
+        "definition": "Orzeczenie sądu pierwszej instancji, od którego przysługuje odwołanie do sądu wyższej instancji i które nie weszło jeszcze ostatecznie w życie."
+      },
+      "url": "https://demagog.org.pl/analizy_i_raporty/wyrok-w-sprawie-szczepien-przeciw-covid-19-sprawdzamy-argumenty-sedzi/",
+      "source": "Demagog",
+      "lang": "pl"
+    },
+    {
+      "id": "efekt-sylwestra-smoglab",
+      "category": "ekologia",
+      "title": "Co fajerwerki robią z powietrzem? Naukowcy zbadali „efekt sylwestra”",
+      "hook": "Huk fajerwerków płoszy zwierzęta, ale to, co dzieje się w tym czasie z atmosferą, stanowi ciche zagrożenie dla naszych płuc.",
+      "paragraphs": [
+        "Debata na temat sylwestrowych pokazów sztucznych ogni zazwyczaj kręci się wokół stresu, jaki przeżywają domowe zwierzęta i dzikie ptaki. Okazuje się jednak, że fajerwerki mają też drugie, mroczne oblicze bezpośrednio związane z ekologią i zdrowiem człowieka.",
+        "Naukowcy postanowili dokładnie przeanalizować, jak po wybięciu północy zmienia się skład powietrza w dużych miastach, biorąc pod lupę Warszawę. Wyniki pokazują drastyczny skok stężenia pyłów zawieszonych i toksycznych substancji chemicznych.",
+        "Krótkotrwały, ale potężny wyrzut zanieczyszczeń sprawia, że przez kilka godzin oddychamy koktajlem metali ciężkich i pyłów. Pokazuje to, że tradycyjny powitanie nowego roku ma znacznie większą cenę środowiskową, niż nam się wydaje."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "term": "Pyły zawieszone",
+        "definition": "Mieszanina malutkich cząsteczek unoszących się w powietrzu, które wnikają głęboko do układu oddechowego, szkodząc zdrowiu."
+      },
+      "url": "https://smoglab.pl/wybija-polnoc-przybywa-zanieczyszczen-zbadali-efekt-sylwestra/",
+      "source": "SmogLab",
+      "lang": "pl"
+    },
+    {
+      "id": "jak-naprawic-klimat-do-2050",
+      "category": "swiat",
+      "title": "Czy możemy uratować klimat do 2050 roku? Eksperci kreślą plan",
+      "hook": "Naukowcy przekonują, że ludzkość wciąż ma szansę odwrócić negatywne trendy klimatyczne, ale wymaga to drastycznych zmian.",
+      "paragraphs": [
+        "Wyobraź sobie rok 2050: ludzkość ostatecznie zrywa z wielowiekowym uzależnieniem od paliw kopalnych. Planeta jest cieplejsza niż w czasach przedprzemysłowych, ale dzięki zdecydowanym działaniom udało się zatrzymać katastrofalny wzrost temperatur, który obecnie nam zagraża.",
+        "Aby osiągnąć ten cel, konieczna jest rewolucja w energetyce, transporcie oraz sposobie produkowania żywności. Kluczem nie jest tylko zatrzymanie emisji, ale też opracowanie technologii pozwalających aktywnie wyciągać dwutlenek węgla z atmosfery.",
+        "Choć wyzwanie wydaje się gigantyczne, eksperci podkreślają, że scenariusz ten wciąż jest w zasięgu naszych rąk. Największą niewiadomą nie jest technologia, lecz determinacja polityczna globalnych liderów."
+      ],
+      "read_time_min": 4,
+      "glossary": {
+        "term": "Paliwa kopalne",
+        "definition": "Surowce energetyczne powstałe ze szczątków organizmów żywych na przestrzeni milionów lat, takie jak węgiel, ropa naftowa i gaz ziemny."
+      },
+      "url": "https://www.theguardian.com/environment/2027/jan/01/could-we-fix-the-climate-crisis-by-2050-what-it-would-take",
+      "source": "The Guardian Environment",
+      "lang": "en"
+    }
+  ]
+}
