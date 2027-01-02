@@ -1,0 +1,132 @@
+{
+  "date": "2027-01-02",
+  "editorial_note": "Nowy rok zaczynamy dawką świetnych tematów – od ukrytego życia Marsa po kosmiczną matematyku i kulisy globalnej gospodarki.",
+  "articles": [
+    {
+      "id": "zycie-na-marsie-pod-powierzchnia",
+      "category": "nauka",
+      "title": "Życie na Marsie może skrywać się tuż pod naszymi stopami",
+      "hook": "Naukowcy wskazują, że marsjańskie drobnoustroje mogą przetrwać w milimetrowych szczelinach tuż pod powierzchnią planety.",
+      "paragraphs": [
+        "Choć Czerwona Planeta wydaje się jałowa, nowe analizy sugerują, że warunki do przetrwania prostych form życia mogą istnieć zaledwie kilka milimetrów pod powierzchnią gruntu. Badacze wyznaczyli pięć kluczowych strategii przetrwania, które mogą pomóc w przyszłych misjach kosmicznych.",
+        "Kluczem do sukcesu marsjańskich mikrobów mogłoby być pozyskiwanie śladowych ilości wody bezpośrednio z atmosfery. Dzięki temu organizmy te potrafiłyby przez niemal cały marsjański rok pozostawać w stanie uśpienia, aktywując się tylko wtedy, gdy warunki na to pozwolą.",
+        "Odkrycie to całkowicie zmienia perspektywę poszukiwania śladów życia przez łaziki. Zamiast głębokich odwiertów, naukowcy muszą skupić się na badaniu płytkiej warstwy pyłu i skał, gdzie mikroskopijni mieszkańcy kosmosu mogliby się ukrywać przed zabójczym promieniowaniem słonecznym."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "mikroby": "Mikroskopijne organizmy żywe, takie jak bakterie czy jednokomórkowe grzyby."
+      },
+      "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
+      "source": "ScienceDaily",
+      "lang": "en"
+    },
+    {
+      "id": "polimerowa-katoda-baterie",
+      "category": "technologia",
+      "title": "Rewolucja w bateriach: polimerowa katoda wydłuża ich żywotność pięciokrotnie",
+      "hook": "Amerykańscy naukowcy znaleźli sposób na obejście problemów z tradycyjnymi akumulatorami litowymi.",
+      "paragraphs": [
+        "Akumulatory litowo-jonowe rządzą światem elektroniki od 1991 roku, ale ich produkcja wiąże się z ogromnymi ograniczeniami surowcowymi. Lit jest rzadkim pierwiastkiem w skorupie ziemskiej, a same baterie z czasem tracą swoją sprawność i ulegają degradacji.",
+        "Przełomowy wynalazek z UMass Amherst polega na zastosowaniu specjalnej polimerowej katody w bateriach halogenkowych. Dzięki temu rozwiązaniu udało się całkowicie zapobiec procesom samozniszczenia materiału podczas ładowania i rozładowywania.",
+        "W efekcie nowa technologia pozwala na pięciokrotne wydłużenie żywotności akumulatorów w porównaniu do obecnych standardów. To krok milowy nie tylko dla producentów smartfonów, ale przede wszystkim dla rozwoju samochodów elektrycznych."
+      ],
+      "read_time_min": 4,
+      "glossary": {
+        "katoda": "Elektroda dodatnia w ogniwie elektrycznym, do której podczas rozładowywania płyną elektrony."
+      },
+      "url": "https://www.chip.pl/2027/01/polimerowa-katoda-ratuje-baterie-halogenkowe-przed-samozniszczeniem-przelom-z-umass-amherst-wydluza-ich-zywotnosc-pieciokrotnie",
+      "source": "Chip.pl",
+      "lang": "pl"
+    },
+    {
+      "id": "napi-cia-bliski-wschod-iran",
+      "category": "swiat",
+      "title": "Eskalacja konfliktu na Bliskim Wschodzie: Iran odpowiada na ataki",
+      "hook": "Po potężnych nalotach USA i Izraela w rejonie Teheranu sytuacja w regionie stała się niezwykle napięta.",
+      "paragraphs": [
+        "Ostatnie uderzenia militarne przeprowadzone przez Stany Zjednoczone i Izrael na terytorium Iranu wywołały natychmiastową reakcję ze strony władz w Teheranie. W całym kraju zgłoszono serie potężnych eksplozji.",
+        "W odpowiedzi na operację, w ramach której użyto m.in. niezwykle potężnych konwencjonalnych ładunków wybuchowych, Iran wystrzelił salwę rakiet w kierunku Izraela oraz państw regionu Zatoki Perskiej.",
+        "Społeczność międzynarodowa z niepokojem obserwuje rozwój wydarzeń. Kraje europejskie apelują o natychmiastowe wstrzymanie działań zbrojnych i powrót do dyplomacji, obawiając się otwartej wojny na szeroką skalę."
+      ],
+      "read_time_min": 4,
+      "glossary": {
+        "eskalacja": "Narastanie konfliktu, gwałtowne pogłębianie się kryzysu i rozszerzanie działań zbrojnych."
+      },
+      "url": "https://www.dw.com/en/iran-retaliates-after-us-israel-launch-new-strikes/live-80333504?maca=en-rss-en-top-1022-rdf",
+      "source": "DW Top Stories",
+      "lang": "en"
+    },
+    {
+      "id": "ksef-fikcyjne-faktury",
+      "category": "gospodarka",
+      "title": "Miliardy w fikcyjnych fakturach. Cyfryzacja zmienia reguły gry w podatkach",
+      "hook": "Wartość fałszywych dokumentów wykrytych w ciągu dziewięciu miesięcy przekroczyła 10 miliardów złotych.",
+      "paragraphs": [
+        "Przestępczość podatkowa ewoluuje, a państwo próbuje dotrzymać jej kroku za pomocą nowoczesnych technologii. Statystyki pokazują gigantyczną skalę procederu wystawiania fikcyjnych faktur, które służą do wyłudzania zwrotów podatku VAT.",
+        "Mimo że liczba fałszywych dokumentów rośnie, eksperci zauważają ciekawą zmianę w strukturze tych oszustw. Przestępcy muszą działać ostrożniej, ponieważ systemy kontroli stają się coraz bardziej szczelne i bezwzględne dla nieuczciwych firm.",
+        "Kluczowym narzędziem w tej walce ma być Krajowy System e-Faktur. Cyfryzacja obiegu dokumentów sprawi, że tradycyjne metody wyłudzeń staną się niemal niemożliwe do ukrycia, co całkowicie zmieni realia polskiej gospodarki."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "KSeF": "Krajowy System e-Faktur – centralna platforma ministerstwa finansów do wystawiania i odbierania faktur w formie elektronicznej."
+      },
+      "url": "https://300gospodarka.pl/news/ponad-10-mld-zl-w-fikcyjnych-fakturach-ksef-moze-zmienic-ekonomie-oszustw-podatkowych",
+      "source": "300Gospodarka",
+      "lang": "pl"
+    },
+    {
+      "id": "dlaczego-energia-drozeje",
+      "category": "kraj",
+      "title": "Rachunki za prąd wciąż rosną. Jak nie dać się nabrać na manipulacje w sieci?",
+      "hook": "Choć oszczędzamy energię i zmieniamy nawyki, opłaty idą w górę – sprawdzamy, co jest tego prawdziwą przyczyną.",
+      "paragraphs": [
+        "Temat rosnących rachunków za prąd regularnie rozpala emocje w mediach społecznościowych. W internecie łatwo natknąć się na proste grafiki, które winą za drożyznę obarczają wybrane czynniki, często pomijając złożoność całego mechanizmu rynkowego.",
+        "Eksperci od fact-checkingowych portali punktują liczne manipulacje i uproszczenia w takich przekazach. W rzeczywistości na ostateczną cenę energii wpływają globalne koszty surowców, transformacja energetyczna oraz inwestycje w nowoczesne sieci przesyłowe.",
+        "Zrozumienie tych procesów pozwala spojrzeć na problem trzeźwo, zamiast wierzyć w chwytliwe hasła obiecujące proste rozwiązania skomplikowanych problemów gospodarczych."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "fact-checking": "Proces weryfikacji faktów i sprawdzania prawdziwości informacji pojawiających się w przestrzeni publicznej."
+      },
+      "url": "https://demagog.org.pl/fake_news/energia-drozeje-ale-dlaczego-zmanipulowane-dane-na-grafice/",
+      "source": "Demagog",
+      "lang": "pl"
+    },
+    {
+      "id": "elektryfikacja-transportu-koszty",
+      "category": "ekologia",
+      "title": "Firmy transportowe liczą koszty: elektryfikacja jako tarcza przed kryzysem",
+      "hook": "Drożejące paliwa i niestabilna sytuacja na świecie sprawiają, że branża logistyczna szuka ratunku w prądzie.",
+      "paragraphs": [
+        "Globalne zawirowania geopolityczne oraz ciągłe wahania cen ropy naftowej mocno uderzają w firmy transportowe, dla których koszty paliwa stanowią główny składnik budżetu.",
+        "Według analiz Polskiej Izby Rozwoju Elektromobilności przechodzenie na floty elektryczne przestaje być wyłącznie kwestią dbania o klimat, a staje się realnym narzędziem budowania bezpieczeństwa biznesowego.",
+        "Główną zaletą aut elektrycznych w logistyce jest większa przewidywalność kosztów eksploatacji oraz uniezależnienie się od nagłych skoków cen paliw kopalnych na rynkach światowych."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "elektromobilność": "Wykorzystanie pojazdów napędzanych energią elektryczną pobieraną z akumulatorów lub ogniw paliwowych."
+      },
+      "url": "https://smoglab.pl/firmy-transportowe-licza-koszty-elektryfikacja-zmniejsza-ryzyko/",
+      "source": "SmogLab",
+      "lang": "pl"
+    },
+    {
+      "id": "wybory-prezydenckie-serbia",
+      "category": "historia",
+      "title": "Polityczne trzęsienie ziemi w Serbii: studencki ruch wygrywa wybory",
+      "hook": "Antykorupcyjna lista młodych aktywistów odniosła miażdżące zwycięstwo w przedterminowych wyborach prezydenckich.",
+      "paragraphs": [
+        "Na serbskiej scenie politycznej doszło do historycznego przełomu. W przedterminowych wyborach prezydenckich w pierwszej turze zwyciężył Radomir Saičić, zdobywając miażdżące poparcie obywateli.",
+        "Nowy prezydent wywodzi się ze Studenckiej Listy – ugrupowania, które wyrósło z protestów społecznych i zyskało ogromną popularność dzięki bezkompromisowej walce z korupcją oraz przestarzałymi układami politycznymi.",
+        "Zwycięstwo to pokazuje, jak ogromną siłę napędową w zmianie państwowych struktur mogą stanowić młodzi ludzie, którzy zdecydowali się wziąć odpowiedzialność za przyszłość swojego kraju."
+      ],
+      "read_time_min": 3,
+      "glossary": {
+        "korupcja": "Nadużycie stanowiska publicznego lub prywatnego w celu uzyskania osobistych korzyści."
+      },
+      "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-30/wybory-prezydenckie-w-serbii-pewna-wygrana-kandydata-studenckiej",
+      "source": "OSW",
+      "lang": "pl"
+    }
+  ]
+}
